@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Method · Ambler</title>
+<meta name="description" content="Walk a 48 ft crosswalk in real time, at the average pace of women 65 and over. Then check your own and send the numbers to your city.">
+<meta name="darkreader-lock">
+<meta name="color-scheme" content="only dark">
+<meta name="theme-color" content="#1f130e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ambler">
+<meta property="og:title" content="WALK never says how fast.">
+<meta property="og:description" content="Walk a 48 ft crosswalk in real time, at the average pace of women 65 and over. Then check your own.">
+<meta property="og:image" content="https://praywallah.github.io/ambler/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A crosswalk from above. Footprints stop short of the far curb; the road left is marked in orange.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Zodiak.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hero.css">
+<noscript><style>#go,#led,#scrub{display:none!important}</style></noscript>
+<link rel="stylesheet" href="css/story.css">
+</head>
+<body>
+<a class="pill main skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="Ambler, home"><img src="icon.svg" width="26" height="26" alt="">Ambler</a>
+  <a class="link" href="method.html">Method</a>
+</header>
+<main id="main" tabindex="-1">
+<section class="wrap st-top" aria-labelledby="mT">
+  <h1 id="mT">Street width divided by pace.</h1>
+  <p class="st-lead">That is the whole method. If the walk takes longer than the seconds that are left, the person is still on the road when time is up. Here is the math for Ruth and a 48 ft street.</p>
+</section>
+
+<section class="wrap st-sec" id="example" aria-labelledby="exT">
+  <div class="st-head">
+    <h2 id="exT">Ruth needs more time than she gets.</h2>
+    <p class="st-lead">She puts a foot on the road in the last instant of WALK. Her pace is one example: many women her age walk faster. From then on she has the flashing hand and the steady hand, nothing else.</p>
+  </div>
+  <dl class="st-sum">
+    <div><dt>Flashing hand</dt><dd class="how">48 ft ÷ <span data-m="design">3.5</span> ft/s = <span data-m="raw">13.7</span> s, rounded up</dd><dd class="val">14 s</dd></div>
+    <div><dt>Steady hand after the countdown</dt><dd class="how">an example value, each city sets its own</dd><dd class="val">3 s</dd></div>
+    <div><dt>Time she has</dt><dd class="how">14 s + 3 s</dd><dd class="val">17 s</dd></div>
+    <div><dt>Her pace</dt><dd class="how"><span data-m="mps">0.8</span> m/s, the average for women 65 and over</dd><dd class="val"><span data-m="fps">2.62</span> ft/s</dd></div>
+    <div><dt>Time she needs</dt><dd class="how">48 ft ÷ <span data-m="fps">2.62</span> ft/s</dd><dd class="val"><span data-m="need">18.3</span> s</dd></div>
+    <div class="last"><dt>Road left when time is up</dt><dd class="how">she is 1.3 s late</dd><dd class="val">3.4 ft</dd></div>
+  </dl>
+</section>
+
+<section class="wrap st-sec st-split" id="crowd" aria-labelledby="crT">
+  <div class="st-text">
+    <h2 id="crT">Then the same math for 100 women.</h2>
+    <p class="st-lead" style="margin-top:24px">Nobody is exactly average. Ambler spreads a group around its published average on a bell curve and asks each person the same question.</p>
+    <p class="st-lead" style="margin-top:16px">To cover 48 ft in 17 seconds you need <span data-m="must">2.82</span> ft/s. About 58 in 100 women of 65 and over walk slower than that. If they step off as soon as WALK lights, about 26 in 100 are late. The <a href="#widths">table below</a> has the same numbers for other widths and groups.</p>
+  </div>
+  <figure class="st-crowd" id="crowdFig">
+    <div role="img" aria-label="One hundred modelled women of 65 and over, sorted by walking speed. About 58 are too slow to finish in 17 seconds."><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 354"><rect x="2" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="30" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="30" y="266" width="24" height="24" fill="var(--hot)"></rect><rect x="58" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="58" y="266" width="24" height="24" fill="var(--hot)"></rect><rect x="86" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="86" y="266" width="24" height="24" fill="var(--hot)"></rect><rect x="86" y="238" width="24" height="24" fill="var(--hot)"></rect><rect x="86" y="210" width="24" height="24" fill="var(--hot)"></rect><rect x="114" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="114" y="266" width="24" height="24" fill="var(--hot)"></rect><rect x="114" y="238" width="24" height="24" fill="var(--hot)"></rect><rect x="114" y="210" width="24" height="24" fill="var(--hot)"></rect><rect x="114" y="182" width="24" height="24" fill="var(--hot)"></rect><rect x="142" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="142" y="266" width="24" height="24" fill="var(--hot)"></rect><rect x="142" y="238" width="24" height="24" fill="var(--hot)"></rect><rect x="142" y="210" width="24" height="24" fill="var(--hot)"></rect><rect x="142" y="182" width="24" height="24" fill="var(--hot)"></rect><rect x="142" y="154" width="24" height="24" fill="var(--hot)"></rect><rect x="170" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="170" y="266" width="24" height="24" fill="var(--hot)"></rect><rect x="170" y="238" width="24" height="24" fill="var(--hot)"></rect><rect x="170" y="210" width="24" height="24" fill="var(--hot)"></rect><rect x="170" y="182" width="24" height="24" fill="var(--hot)"></rect><rect x="170" y="154" width="24" height="24" fill="var(--hot)"></rect><rect x="170" y="126" width="24" height="24" fill="var(--hot)"></rect><rect x="170" y="98" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="266" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="238" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="210" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="182" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="154" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="126" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="98" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="70" width="24" height="24" fill="var(--hot)"></rect><rect x="198" y="42" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="266" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="238" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="210" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="182" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="154" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="126" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="98" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="70" width="24" height="24" fill="var(--hot)"></rect><rect x="226" y="42" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="294" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="266" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="238" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="210" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="182" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="154" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="126" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="98" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="70" width="24" height="24" fill="var(--hot)"></rect><rect x="254" y="42" width="24" height="24" fill="var(--hot)"></rect><rect x="282" y="294" width="24" height="24" fill="var(--ink)"></rect><rect x="282" y="266" width="24" height="24" fill="var(--ink)"></rect><rect x="282" y="238" width="24" height="24" fill="var(--ink)"></rect><rect x="282" y="210" width="24" height="24" fill="var(--ink)"></rect><rect x="282" y="182" width="24" height="24" fill="var(--ink)"></rect><rect x="282" y="154" width="24" height="24" fill="var(--ink)"></rect><rect x="282" y="126" width="24" height="24" fill="var(--ink)"></rect><rect x="282" y="98" width="24" height="24" fill="var(--ink)"></rect><rect x="282" y="70" width="24" height="24" fill="var(--ink)"></rect><rect x="310" y="294" width="24" height="24" fill="var(--ink)"></rect><rect x="310" y="266" width="24" height="24" fill="var(--ink)"></rect><rect x="310" y="238" width="24" height="24" fill="var(--ink)"></rect><rect x="310" y="210" width="24" height="24" fill="var(--ink)"></rect><rect x="310" y="182" width="24" height="24" fill="var(--ink)"></rect><rect x="310" y="154" width="24" height="24" fill="var(--ink)"></rect><rect x="310" y="126" width="24" height="24" fill="var(--ink)"></rect><rect x="310" y="98" width="24" height="24" fill="var(--ink)"></rect><rect x="310" y="70" width="24" height="24" fill="var(--ink)"></rect><rect x="338" y="294" width="24" height="24" fill="var(--ink)"></rect><rect x="338" y="266" width="24" height="24" fill="var(--ink)"></rect><rect x="338" y="238" width="24" height="24" fill="var(--ink)"></rect><rect x="338" y="210" width="24" height="24" fill="var(--ink)"></rect><rect x="338" y="182" width="24" height="24" fill="var(--ink)"></rect><rect x="338" y="154" width="24" height="24" fill="var(--ink)"></rect><rect x="338" y="126" width="24" height="24" fill="var(--ink)"></rect><rect x="366" y="294" width="24" height="24" fill="var(--ink)"></rect><rect x="366" y="266" width="24" height="24" fill="var(--ink)"></rect><rect x="366" y="238" width="24" height="24" fill="var(--ink)"></rect><rect x="366" y="210" width="24" height="24" fill="var(--ink)"></rect><rect x="366" y="182" width="24" height="24" fill="var(--ink)"></rect><rect x="366" y="154" width="24" height="24" fill="var(--ink)"></rect><rect x="394" y="294" width="24" height="24" fill="var(--ink)"></rect><rect x="394" y="266" width="24" height="24" fill="var(--ink)"></rect><rect x="394" y="238" width="24" height="24" fill="var(--ink)"></rect><rect x="394" y="210" width="24" height="24" fill="var(--ink)"></rect><rect x="422" y="294" width="24" height="24" fill="var(--ink)"></rect><rect x="422" y="266" width="24" height="24" fill="var(--ink)"></rect><rect x="422" y="238" width="24" height="24" fill="var(--ink)"></rect><rect x="450" y="294" width="24" height="24" fill="var(--ink)"></rect><rect x="450" y="266" width="24" height="24" fill="var(--ink)"></rect><rect x="478" y="294" width="24" height="24" fill="var(--ink)"></rect><rect x="534" y="294" width="24" height="24" fill="var(--ink)"></rect><line x1="280" x2="280" y1="26" y2="328" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="1.5 4" stroke-linecap="round"></line><text x="280" y="14" text-anchor="middle" style="fill:var(--ink)">2.82 ft/s needed</text><line x1="0" x2="560" y1="320.75" y2="320.75" stroke="var(--line)" stroke-width="1.5"></line><text x="0" y="346">0.3 ft/s</text><text x="560" y="346" text-anchor="end">5.3 ft/s</text></svg></div>
+    <figcaption>1 square = 1 of 100 modelled women of 65 and over. Orange: still on the road when time is up. These are not 100 measured people. They come from the average and the spread below.</figcaption>
+  </figure>
+</section>
+
+<section class="wrap st-sec" id="widths" aria-labelledby="wiT">
+  <div class="st-head">
+    <h2 id="wiT">The same math for other widths.</h2>
+    <p class="st-lead">Women of 80 to 89 do better here than women of 65 and over. The first group is people who could walk without an aid. The second comes from a survey of ordinary homes.</p>
+  </div>
+  <div class="st-scroll" id="numTable" tabindex="0" role="region" aria-label="Late share by street width"><table><caption>People out of 100 still on the road when time is up. First number: they step off as WALK lights. Second: in its last instant.</caption><thead><tr><th scope="col">Width</th><th scope="col">Women 65 and over, England</th><th scope="col">Men 65 and over, England</th><th scope="col">Women 80 to 89, no walking aid, Rotterdam</th><th scope="col">Men 50 to 59, Rotterdam</th><th scope="col">Women 90 and over, with a cane, US</th><th scope="col">Men 90 and over, with a cane, US</th><th scope="col">Women 90 and over, with a walker, US</th><th scope="col">Men 90 and over, with a walker, US</th></tr></thead><tbody><tr><th scope="row">24 ft</th><td>10 <i>then</i> 41</td><td>6 <i>then</i> 29</td><td>&lt; 1 <i>then</i> 12</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>50 <i>then</i> 97</td><td>47 <i>then</i> 97</td><td>67 <i>then</i> &gt; 99</td><td>52 <i>then</i> 94</td></tr><tr><th scope="row">30 ft</th><td>14 <i>then</i> 45</td><td>8 <i>then</i> 32</td><td>&lt; 1 <i>then</i> 15</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>62 <i>then</i> 98</td><td>61 <i>then</i> 98</td><td>79 <i>then</i> &gt; 99</td><td>63 <i>then</i> 96</td></tr><tr><th scope="row">36 ft</th><td>17 <i>then</i> 48</td><td>10 <i>then</i> 35</td><td>1 <i>then</i> 18</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>72 <i>then</i> 99</td><td>71 <i>then</i> 99</td><td>86 <i>then</i> &gt; 99</td><td>70 <i>then</i> 97</td></tr><tr><th scope="row">40 ft</th><td>20 <i>then</i> 51</td><td>12 <i>then</i> 38</td><td>2 <i>then</i> 21</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>78 <i>then</i> &gt; 99</td><td>78 <i>then</i> &gt; 99</td><td>90 <i>then</i> &gt; 99</td><td>76 <i>then</i> 98</td></tr><tr><th scope="row">48 ft</th><td>26 <i>then</i> 58</td><td>16 <i>then</i> 45</td><td>4 <i>then</i> 28</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>87 <i>then</i> &gt; 99</td><td>87 <i>then</i> &gt; 99</td><td>95 <i>then</i> &gt; 99</td><td>83 <i>then</i> 99</td></tr><tr><th scope="row">60 ft</th><td>31 <i>then</i> 59</td><td>20 <i>then</i> 46</td><td>6 <i>then</i> 30</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>92 <i>then</i> &gt; 99</td><td>92 <i>then</i> &gt; 99</td><td>97 <i>then</i> &gt; 99</td><td>88 <i>then</i> 99</td></tr><tr><th scope="row">72 ft</th><td>38 <i>then</i> 65</td><td>26 <i>then</i> 52</td><td>10 <i>then</i> 38</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>96 <i>then</i> &gt; 99</td><td>96 <i>then</i> &gt; 99</td><td>99 <i>then</i> &gt; 99</td><td>93 <i>then</i> &gt; 99</td></tr><tr><th scope="row">84 ft</th><td>43 <i>then</i> 69</td><td>31 <i>then</i> 56</td><td>14 <i>then</i> 44</td><td>&lt; 1 <i>then</i> 1</td><td>98 <i>then</i> &gt; 99</td><td>98 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>96 <i>then</i> &gt; 99</td></tr><tr><th scope="row">96 ft</th><td>46 <i>then</i> 68</td><td>33 <i>then</i> 56</td><td>16 <i>then</i> 43</td><td>&lt; 1 <i>then</i> 1</td><td>98 <i>then</i> &gt; 99</td><td>99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>96 <i>then</i> &gt; 99</td></tr><tr><th scope="row">108 ft</th><td>50 <i>then</i> 71</td><td>37 <i>then</i> 59</td><td>20 <i>then</i> 48</td><td>&lt; 1 <i>then</i> 2</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>97 <i>then</i> &gt; 99</td></tr><tr><th scope="row">120 ft</th><td>51 <i>then</i> 70</td><td>38 <i>then</i> 58</td><td>21 <i>then</i> 47</td><td>&lt; 1 <i>then</i> 1</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>98 <i>then</i> &gt; 99</td></tr></tbody></table></div>
+  <p class="st-notes" id="numNote">Example timing for every width: WALK 7 s, flashing hand = width ÷ 3.5 ft/s rounded up, then 3 s of steady hand. Small dips come from the rounding. See <a href="method.html#spread">where the spread comes from</a>. People of 90 and over who use a cane or a walker are in the last columns: when they step off as WALK ends, at least 94 in 100 are late at every width.</p>
+</section>
+
+<section class="wrap st-sec" id="assumptions" aria-labelledby="asT">
+  <div class="st-head">
+    <h2 id="asT">The signal gets the benefit of the doubt.</h2>
+    <p class="st-lead">The example timing and the moment of the first step are the kinder ones. If people are late here, a tighter signal can only leave more of them behind.</p>
+  </div>
+  <ul class="st-src">
+    <li><h3>A more generous signal</h3><div><p>State manuals ask for at least <span data-m="minBuffer">2</span> seconds of steady hand. The example has 3. The manuals also let it count toward the crossing time, so a flashing hand of 11 s would be enough for 48 ft. The example shows 14 s and adds the steady hand on top. With 11 s, the share of women 65 and over who are late goes from 58 to <span data-m="tight">79</span> in 100.</p></div></li>
+    <li><h3>A foot already on the road</h3><div><p>The clock starts with a foot on the road, inside WALK. No second is added for noticing the light or stepping down. Real people need that second, so the real result can only be worse.</p></div></li>
+    <li><h3>One steady pace</h3><div><p>Everybody walks in a straight line and never slows down. Nobody in the model is slower than <span data-m="lo">0.2</span> or faster than <span data-m="hi">7.2</span> ft/s.</p></div></li>
+    <li><h3>The slowest people are missing</h3><div><p>The 65 and over groups were timed in private homes in England. 8% of the women and 6% of the men could not do the walking test safely or at all, so their speeds are not in the numbers. The real groups are slower. That makes this estimate mild: with everybody counted, more people would be late.</p></div></li>
+    <li><h3>Two different kinds of groups</h3><div><p>The Rotterdam study left out everybody who needs a walking aid, so its groups are faster than people of that age in general. It matters which group you pick: for <span data-m="otherName">women of 80 to 89 in the Rotterdam group</span> the late share is <span data-m="otherLate">28</span> in 100.</p></div></li>
+  </ul>
+</section>
+
+<section class="wrap st-sec st-split" id="spread" aria-labelledby="spT">
+  <div class="st-text">
+    <h2 id="spT">The spread comes from the study’s own table.</h2>
+    <p class="st-lead" style="margin-top:24px">The England study prints no spread, but it prints percentiles. On a bell curve the 5th and the 95th are 3.29 spreads apart. For women 65 and over they are <span data-m="p5">0.3</span> and <span data-m="p95">1.3</span> m/s, so one spread is <span data-m="wide">0.30</span>. The middle half, from <span data-m="p25">0.6</span> to <span data-m="p75">1.0</span>, gives <span data-m="narrow">0.30</span>.</p>
+    <p class="st-lead" style="margin-top:16px">Ambler uses <span data-m="sd">0.30</span>. The printed percentiles are rounded, so the real figure can lie between <span data-m="sdLo">0.27</span> and <span data-m="sdHi">0.33</span>. The table shows what that changes on the 48 ft street, stepping off as WALK ends. The other studies print their own spread.</p>
+  </div>
+  <div class="st-scroll st-short" id="spreadTable" tabindex="0" role="region" aria-label="Late share for three spreads"><table><thead><tr><th scope="col">Spread</th><th scope="col">Women 65 and over, England</th><th scope="col">Men 65 and over, England</th></tr></thead><tbody><tr><th scope="row">0.27 m/s</th><td>59 in 100</td><td>44 in 100</td></tr><tr><th scope="row">0.30 m/s, used</th><td>58 in 100</td><td>45 in 100</td></tr><tr><th scope="row">0.33 m/s</th><td>57 in 100</td><td>45 in 100</td></tr></tbody></table></div>
+</section>
+
+<section class="wrap st-sec st-split" id="not-shown" aria-labelledby="nsT">
+  <h2 id="nsT">What the numbers can’t show you.</h2>
+  <ul class="st-list">
+    <li><b>It does not tell you when to cross.</b> It is for a talk with your city about the signal, and the city may decide to change nothing. On the street, trust your eyes and the sign.</li>
+    <li><b>Some people and some crossings are not covered.</b> There is no number for children or for people who use a wheelchair. A crossing with an island in the middle, a push button or a sensor can be timed in another way.</li>
+    <li><b>You can’t see the end of the signal from the curb.</b> The steady hand holds cross traffic for a few seconds, and nothing on the sign counts them. Ambler takes 3 seconds. The city knows the real figure.</li>
+    <li><b>A single timing can be off.</b> A person can have a slow day, and one signal cycle can differ from the next. So the check takes up to three tries of each and uses the middle one.</li>
+    <li><b>Many women of 81 walk faster than Ruth.</b> Some younger people walk slower. She stands for one pace, not for her age.</li>
+    <li><b>The cane and walker speeds come from people of 90 and over.</b> They belong to one US health system. Younger people with a cane may be faster.</li>
+    <li><b>Being late here does not mean being hit by a car.</b> It means still being on the road when time is up. Ambler says nothing about crashes.</li>
+  </ul>
+</section>
+
+<section class="wrap st-sec" id="sources" aria-labelledby="soT">
+  <div class="st-head">
+    <h2 id="soT">Every number from outside has a line you can check.</h2>
+    <p class="st-lead">Quotation marks mean copied word for word. The national signal manual would not open when this was checked, so its rules are quoted from the Indiana and Wisconsin copies.</p>
+  </div>
+  <ul class="st-src" id="sourceList"><li><div><h3>Women and men, 65 and over</h3><p>The average pace of Ruth’s group. 3,145 people in England, timed over 8 ft at home in 2005.</p></div><div><blockquote>“the mean walking speed was 0.9 m/s in men and 0.8 m/s in women; 84% of men and 93% of women ≥65 years had walking impairment.”</blockquote><p><a href="https://doi.org/10.1093/ageing/afs076">Asher et al., 2012, Age and Ageing</a></p></div></li>
+<li><div><h3>Adults who walk without an aid</h3><p>Rotterdam Study, indoor walkway. Each row gives the number of people, the average and the spread in m/s.</p></div><div><blockquote>Table 3, men, 50–59: 501 1.31 (0.16)</blockquote><blockquote>Table 3, women, 80–89: 282 0.98 (0.21)</blockquote><p><a href="https://doi.org/10.1016/j.exger.2021.111646">Dommershuijsen et al., 2022, Experimental Gerontology</a></p></div></li>
+<li><div><h3>People of 90 and over with a cane or a walker</h3><p>Members of one US health system. Average and spread in m/s. Not everybody who uses a cane or a walker.</p></div><div><blockquote>Table 2, usual gait speed (m/s), women, cane (all ages, 90+), n=45: 0.43 (0.16)</blockquote><blockquote>Table 2, usual gait speed (m/s), men, cane (all ages, 90+), n=25: 0.44 (0.15)</blockquote><blockquote>Table 2, usual gait speed (m/s), women, walker (all ages, 90+), n=96: 0.36 (0.15)</blockquote><blockquote>Table 2, usual gait speed (m/s), men, walker (all ages, 90+), n=37: 0.41 (0.20)</blockquote><p><a href="https://doi.org/10.1519/JPT.0000000000000416">Colcord et al., 2024, Journal of Geriatric Physical Therapy</a></p></div></li>
+<li><div><h3>Where the England spread comes from</h3><p>One row of the table in the authors’ manuscript, in m/s.</p></div><div><blockquote>Table 1, women, all 65+: 5th centile 0.3, 25th 0.6, 50th 0.8, 75th 1.0, 95th 1.3</blockquote><p><a href="https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf">Asher et al., 2012, manuscript, page 5</a></p></div></li>
+<li><div><h3>The countdown speed</h3><p>Where 3.5 ft/s comes from. The same words stand in both state manuals.</p></div><div><blockquote>“Except as provided in Paragraph 8 of this Section, the pedestrian clearance time should be sufficient to allow a pedestrian crossing in the crosswalk who left the curb or edge of pavement at the end of the WALKING PERSON (symbolizing WALK) signal indication to travel at a walking speed of 3.5 feet per second to at least the far side of the traveled way or to a median of sufficient width for pedestrians to wait.”</blockquote><p><a href="https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1">Indiana MUTCD, page 724</a> · <a href="https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf">Wisconsin DOT, page 91</a></p></div></li>
+<li><div><h3>The steady hand</h3><p>How long it has to be, and why it may be counted into the crossing time.</p></div><div><blockquote>“Following the pedestrian change interval, a buffer interval consisting of a steady UPRAISED HAND (symbolizing DONT WALK) signal indication shall be displayed for at least 2 seconds prior to the release of any conflicting vehicular movement.”</blockquote><blockquote>“The Buffer Interval, which shall always be provided and displayed, may be used to help satisfy the calculated pedestrian clearance time, or may begin after the calculated pedestrian clearance time has ended.”</blockquote><p><a href="https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1">Indiana MUTCD, pages 723 and 724</a></p></div></li>
+<li><div><h3>Slower walkers</h3><p>The same manuals already leave room for a longer countdown.</p></div><div><blockquote>“Where pedestrians who walk slower than 3.5 feet per second, or pedestrians who use wheelchairs, routinely use the crosswalk, a walking speed of less than 3.5 feet per second should be considered in determining the pedestrian clearance time.”</blockquote><p><a href="https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1">Indiana MUTCD, page 725</a> · <a href="https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf">Wisconsin DOT, page 91</a></p></div></li></ul>
+  <ul class="st-src">
+    <li><div><h3>Women and men, 85 and over, Japan</h3><p>Volunteers who walked barefoot without a cane and were independent in daily life, so faster than people of that age in general. Average and spread in m/s.</p></div><div><blockquote>Table 3, women, gait speed, m/s, ≥85 (n=48): 1.06 ± 0.22</blockquote><blockquote>Table 2, men, gait speed, m/s, ≥85 (n=44): 1.08 ± 0.23</blockquote><p><a href="https://doi.org/10.2147/CIA.S213216">Kawai et al., 2019, Clinical Interventions in Aging</a></p></div></li>
+    <li><div><h3>Women and men, 76 and over, 2021 study</h3><p>Volunteers who walked barefoot on a 10.5 m walkway. Average and spread in m/s.</p></div><div><blockquote>Table 1, gait speed (m/s), ≥ 76 years, women: 0.98 (0.30)</blockquote><blockquote>Table 1, gait speed (m/s), ≥ 76 years, men: 1.10 (0.23)</blockquote><p><a href="https://doi.org/10.2147/CIA.S290071">Normative Data for Gait Speed and Height Norm Speed, 2021, Clinical Interventions in Aging</a></p></div></li>
+  </ul>
+</section>
+
+<section class="wrap st-sec st-split" id="checks" aria-labelledby="chT">
+  <h2 id="chT">The math holds up. No street has tested it yet.</h2>
+  <ul class="st-list st-plain">
+    <li>The 48 ft example was worked out by hand. Every late share in the chart was recalculated in a separate program. They match.</li>
+    <li>The formula was compared with 200,000 simulated walkers. The late shares agree to within half a person in 100.</li>
+    <li>More seconds never leave more people on the road, and a wider street never leaves fewer for the same seconds. This is tested for every group, up to 300 ft.</li>
+    <li>Wrong input gets a plain message, never a made-up number.</li>
+    <li><b>Nobody has compared Ambler with people on a real crosswalk.</b> Until somebody does, it is a reason to ask the city to look, not a finding.</li>
+  </ul>
+</section>
+
+<section class="st-final wrap" aria-labelledby="mfT">
+  <h2 id="mfT">Try it with your own seconds.</h2>
+  <p><a class="pill main" href="index.html#check">Check your crosswalk</a></p>
+</section>
+</main>
+<footer class="foot">
+  <a class="link" href="./">Ambler</a>
+  <a class="link" href="method.html">Method</a>
+  <p>Estimates, not measurements. Ruth is fictional.</p>
+</footer>
+<script type="module" src="js/method.js"></script>
+</body>
+</html>

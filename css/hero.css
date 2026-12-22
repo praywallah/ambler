@@ -1,0 +1,55 @@
+/* First screen, page header and footer. Tokens and .pill/.tag live in base.css.
+   The first screen has one button. Nothing here is smaller than 1rem except the one disclaimer (.note, .foot p). */
+.top{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;padding:0 var(--pad)}
+.brand{display:flex;min-height:44px;align-items:center;gap:8px;font:500 1.3125rem/1 var(--display);letter-spacing:-.01em;text-decoration:none}
+.brand:hover{color:var(--ink)}
+.link{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;color:var(--dim);text-decoration:none;transition:color .2s}
+.link:hover{color:var(--ink)}
+main:focus{outline:0}
+
+.hero{min-height:calc(100svh - 72px);display:flex;flex-direction:column;min-width:0}
+.stage{position:relative;flex:1 1 320px;min-width:0;overflow:hidden}
+#road{position:absolute;inset:0;width:100%;height:100%}
+.stage .tag{position:absolute;left:0;top:0;padding:3px 11px;font-size:1rem;pointer-events:none}
+#tYou{background:var(--ink);color:var(--bg)}
+.led{position:absolute;left:0;top:0;padding:6px;background:#150c08;border-radius:12px;pointer-events:none}
+.led canvas{display:block}
+/* the walker can be moved by mouse, finger or arrows; on a phone only this strip takes the finger, the rest of the road scrolls the page */
+.scrub{position:absolute;left:0;top:0;cursor:grab;touch-action:pan-y}
+.scrub:active{cursor:grabbing}
+.scrub.tall{touch-action:none}
+.scrub:focus-visible{border-radius:0;outline-offset:0}
+.still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+
+/* The answer takes the place of the headline: both stand in the same cell, so nothing moves when the walk begins. */
+#words{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:28px;padding:24px var(--pad) 40px}
+.intro,.now{grid-area:1/1/2/-1;align-self:start;min-width:0}
+#words.live .intro,#words:not(.live) .now{visibility:hidden}
+#words h1{font-size:max(3rem,7.1vw);line-height:1;letter-spacing:-.04em;margin-left:-.04em}
+.big{display:flex;align-items:flex-end;text-wrap:balance;min-height:max(3rem,7.1vw);font:400 max(2.5rem,5.8vw)/1.04 var(--display);letter-spacing:-.035em;font-variant-numeric:lining-nums tabular-nums}
+.lead,.small{margin-top:16px;font-size:1.375rem;line-height:1.4;color:var(--dim);text-wrap:balance}
+.small{min-height:1.4em;color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+#go{min-width:15.5rem;min-height:56px;margin-top:26px;font-size:1.125rem}
+.note{margin-top:26px;font-size:.9375rem;line-height:1.4;color:var(--dim)}
+
+.foot{display:flex;align-items:center;gap:8px 28px;min-height:88px;padding:18px var(--pad);border-top:1.5px dotted var(--line);color:var(--dim)}
+.foot p{margin-left:auto;font-size:.9375rem}
+
+@media (min-width:120em){#words h1{font-size:8.5rem} .big{min-height:8.5rem;font-size:7rem}}
+@media (max-height:800px) and (min-width:47.5625em){
+  .top{min-height:60px} .hero{min-height:calc(100svh - 60px)} .stage{flex-basis:260px}
+  #words{padding:14px var(--pad) 26px} #words h1{font-size:max(3rem,5.8vw)} .big{min-height:max(3rem,5.8vw);font-size:max(2.5rem,5vw)}
+  .lead,.small{margin-top:10px;font-size:1.25rem} #go,.note{margin-top:18px}
+}
+@media (max-width:47.5em){
+  .top{min-height:60px} .hero{min-height:calc(100svh - 60px)}
+  .stage{flex-basis:400px}
+  #words{grid-template-columns:minmax(0,1fr);padding:16px var(--pad) 18px}
+  #words h1{font-size:clamp(2.25rem,11vw,2.875rem);max-width:9ch}
+  .big{display:block;min-height:0;font-size:clamp(2rem,10vw,2.625rem);line-height:1.08}
+  .lead,.small{margin-top:10px;font-size:1.0625rem}
+  #go{width:100%;min-width:0;margin-top:18px} .note{margin-top:12px;font-size:.875rem;text-align:center}
+  .foot{flex-wrap:wrap} .foot p{margin:0;width:100%}
+}
+#top{scroll-margin-top:72px}
+@media (max-width:47.5em){.still{object-position:84% 50%}}

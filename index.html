@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ambler</title>
+<meta name="description" content="Walk a 48 ft crosswalk in real time, at the average pace of women 65 and over. Then check your own and send the numbers to your city.">
+<meta name="darkreader-lock">
+<meta name="color-scheme" content="only dark">
+<meta name="theme-color" content="#1f130e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ambler">
+<meta property="og:title" content="WALK never says how fast.">
+<meta property="og:description" content="Walk a 48 ft crosswalk in real time, at the average pace of women 65 and over. Then check your own.">
+<meta property="og:image" content="https://praywallah.github.io/ambler/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A crosswalk from above. Footprints stop short of the far curb; the road left is marked in orange.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Zodiak.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hero.css">
+<noscript><style>#go,#led,#scrub{display:none!important}</style></noscript>
+<link rel="stylesheet" href="css/check.css">
+<link rel="stylesheet" href="css/story.css">
+</head>
+<body>
+<a class="pill main skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="Ambler, home"><img src="icon.svg" width="26" height="26" alt="">Ambler</a>
+  <a class="link" href="method.html">Method</a>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero" id="top" aria-labelledby="heroT">
+  <div class="stage" id="stage">
+    <canvas id="road" aria-hidden="true"></canvas>
+    <div class="led" id="led" aria-hidden="true"><canvas id="signal"></canvas></div>
+    <p class="tag" id="tGap" hidden></p>
+    <p class="tag" id="tGhost" hidden></p>
+    <p class="tag" id="tYou" hidden></p>
+    <div id="scrub" class="scrub" role="slider" tabindex="0" aria-label="Move the walker along the crossing" aria-valuemin="0" aria-valuemax="48" aria-valuenow="0"></div>
+    <noscript><img class="still" src="crossing.png" width="1440" height="428" alt="A 48 ft crosswalk from above. Footprints cross it, turn orange, and stop 3.4 ft before the far curb."></noscript>
+  </div>
+  <div class="words" id="words">
+    <div class="intro">
+      <h1 id="heroT">WALK never says how fast.</h1>
+      <p class="lead">Does your crosswalk give enough time?</p>
+    </div>
+    <div class="now">
+      <p class="big" id="nowBig"></p>
+      <p class="small" id="nowSmall"></p>
+    </div>
+    <button type="button" class="pill main" id="go">Cross the street</button>
+    <p class="note" id="note">Ruth is fictional. An estimate, not a measurement.</p>
+  </div>
+  <p class="sr" id="live" aria-live="polite"></p>
+</section>
+<section class="wrap st-sec" id="how" aria-labelledby="howT">
+  <h2 id="howT">WALK is only the time to start.</h2>
+  <ol class="st-steps">
+    <li>
+      <div class="st-say"><canvas class="st-led" role="img" aria-label="WALK sign"></canvas><p>Two people step off together.</p></div>
+      <div class="st-road" data-at="walk"><canvas aria-hidden="true"></canvas></div>
+    </li>
+    <li>
+      <div class="st-say"><canvas class="st-led" role="img" aria-label="Flashing hand with a countdown"></canvas><p>The countdown is made for the faster one.</p></div>
+      <div class="st-road" data-at="hand"><canvas aria-hidden="true"></canvas></div>
+    </li>
+    <li>
+      <div class="st-say"><canvas class="st-led" role="img" aria-label="Steady hand"></canvas><p>The steady hand adds a few seconds.</p></div>
+      <div class="st-road" data-at="end"><canvas aria-hidden="true"></canvas></div>
+    </li>
+  </ol>
+</section>
+<section class="check" id="check" aria-labelledby="ck-title">
+  <div class="wrap">
+    <h2 id="ck-title">Check your crosswalk.</h2>
+    <noscript><p class="ck-nojs">To time your crosswalk and draft the letter, turn on JavaScript.</p></noscript>
+
+    <div class="ck-split is-part" id="ck-split" hidden>
+      <div class="ck-steps" id="ck-steps">
+        <div class="ck-prog">
+          <button type="button" data-to="signal"><i>1</i>Signal</button>
+          <button type="button" data-to="street"><i>2</i>Street</button>
+          <button type="button" data-to="person"><i>3</i>Person</button>
+        </div>
+
+        <section id="ck-signal">
+          <h3 class="sr" tabindex="-1">Step 1 of 3, the signal</h3>
+          <div class="ck-timer" id="ck-t1" data-mode="watch">
+            <button type="button" class="ck-tap">
+              <span class="ck-led" aria-hidden="true"><canvas></canvas></span>
+              <span class="ck-say"><span class="ck-do">Tap when WALK lights up</span><span class="ck-clock" aria-hidden="true"></span></span>
+            </button>
+            <p class="ck-note" role="status"></p>
+          </div>
+          <div class="ck-fields" data-mode="type" hidden>
+            <label for="ck-walk"><span>WALK, seconds</span><input id="ck-walk" data-k="walkSec" inputmode="decimal" autocomplete="off" aria-describedby="ck-e1"></label>
+            <label for="ck-hand"><span>Flashing hand, seconds</span><input id="ck-hand" data-k="handSec" inputmode="decimal" autocomplete="off" aria-describedby="ck-e1"></label>
+          </div>
+          <p class="ck-err" id="ck-e1" role="alert"></p>
+          <button type="button" class="pill main ck-next">Next</button>
+          <p class="ck-quiet ck-redo"><button type="button" class="ck-link ck-undo" hidden>Undo last tap</button><button type="button" class="ck-link ck-again" hidden>Time it again</button></p>
+          <p class="ck-quiet ck-ways"><span>Stay on the sidewalk.</span><button type="button" class="ck-link" data-way="type">Type the seconds</button><button type="button" class="ck-link" data-way="watch" hidden>Use the stopwatch</button></p>
+        </section>
+
+        <section id="ck-street" hidden>
+          <h3 class="sr" tabindex="-1">Step 2 of 3, the street</h3>
+          <label class="ck-big" for="ck-width"><span>Curb to curb, ft</span><input id="ck-width" data-k="widthFt" inputmode="decimal" autocomplete="off" aria-describedby="ck-e2 ck-lanehelp"></label>
+          <p class="ck-err" id="ck-e2" role="alert"></p>
+          <button type="button" class="pill main ck-next">Next</button>
+          <p class="ck-quiet ck-lanes"><span>Or count lanes:</span><button type="button" class="ck-link" data-lanes="2">2</button><button type="button" class="ck-link" data-lanes="3">3</button><button type="button" class="ck-link" data-lanes="4">4</button><button type="button" class="ck-link" data-lanes="5">5</button><button type="button" class="ck-link" data-lanes="6">6</button></p>
+          <p class="ck-note" id="ck-lanehelp" role="status"></p>
+        </section>
+
+        <section id="ck-person" hidden>
+          <h3 class="sr" tabindex="-1">Step 3 of 3, the person</h3>
+          <div data-mode="watch type">
+            <p class="ck-safe">Mark 20 ft on a sidewalk, never the road.</p>
+            <label class="ck-line" for="ck-who"><span>Who walks?</span><input id="ck-who" maxlength="24" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Mom"></label>
+          </div>
+          <div class="ck-timer" id="ck-t2" data-mode="watch">
+            <button type="button" class="ck-tap">
+              <span class="ck-led" aria-hidden="true"><canvas></canvas></span>
+              <span class="ck-say"><span class="ck-do">Tap at the first mark</span><span class="ck-clock" aria-hidden="true"></span></span>
+            </button>
+            <p class="ck-note" role="status"></p>
+          </div>
+          <div class="ck-fields" data-mode="type" hidden>
+            <label for="ck-feet"><span>Distance, ft</span><input id="ck-feet" value="20" inputmode="decimal" autocomplete="off" aria-describedby="ck-e3"></label>
+            <label for="ck-secs"><span>Seconds</span><input id="ck-secs" inputmode="decimal" autocomplete="off" aria-describedby="ck-e3"></label>
+          </div>
+          <label class="ck-big" for="ck-other" data-mode="group" hidden><span>Published average</span><select id="ck-other"><option value="">Choose a group</option></select></label>
+          <p class="ck-err" id="ck-e3" role="alert"></p>
+          <button type="button" class="pill main ck-next">See the answer</button>
+          <p class="ck-quiet ck-redo"><button type="button" class="ck-link ck-undo" hidden>Undo last tap</button><button type="button" class="ck-link ck-again" hidden>Time it again</button></p>
+          <p class="ck-quiet ck-ways"><button type="button" class="ck-link" data-way="type">Type the seconds</button><button type="button" class="ck-link" data-way="watch" hidden>Use the stopwatch</button><button type="button" class="ck-link" data-way="group">Use an average</button></p>
+        </section>
+      </div>
+
+      <div class="ck-answer" id="ck-answer" aria-labelledby="ck-said" role="region" tabindex="-1">
+        <p class="ck-err" id="ck-notice" role="status"></p>
+        <p class="ck-quiet ck-top"><span id="ck-which"></span><button type="button" class="ck-link" id="ck-change">Change</button></p>
+        <div class="ck-road" id="ck-road" aria-hidden="true">
+          <canvas id="ck-canvas"></canvas>
+          <p class="tag" id="ck-tagyou"></p>
+          <p class="tag hot" id="ck-taggap"></p>
+        </div>
+        <p class="ck-said" id="ck-said"></p>
+        <div class="ck-when">
+          <div class="ck-bar" id="ck-bar"><input type="range" id="ck-step" aria-label="Start of the crossing, seconds after WALK lights" min="0" step="0.1"></div>
+          <p class="ck-keys"><span class="k-walk"></span><span class="k-late">too late to finish</span><span class="k-hand"></span><span class="k-buf"></span></p>
+        </div>
+        <dl class="ck-facts" id="ck-facts"></dl>
+        <div class="ck-go">
+          <button type="button" class="pill thin" id="ck-cross">Play it full size</button>
+          <button type="button" class="ck-link" id="ck-link">Copy the link</button>
+        </div>
+        <p class="ck-note" id="ck-linknote" role="status"></p>
+        <p class="ck-sub" id="ck-sub"></p>
+        <p class="sr" id="ck-live" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="ck-letter" id="ck-letter" hidden>
+      <div class="ck-lside">
+        <h3 id="ck-lh"></h3>
+        <button type="button" class="ck-link" id="ck-anyway" hidden>Write one anyway</button>
+        <div class="ck-blanks" id="ck-blanks">
+          <label for="ck-lstreet"><span>Corner</span><input id="ck-lstreet" data-d="street" maxlength="80" autocomplete="off" placeholder="Alder St and Example Ave"></label>
+          <label for="ck-lwhen"><span>Day</span><input id="ck-lwhen" data-d="observedAt" maxlength="60" autocomplete="off" placeholder="Dec 22, 5:40 PM"></label>
+        </div>
+      </div>
+      <div class="ck-sheet" id="ck-sheet">
+        <div class="ck-paper" id="ck-paper" role="group" aria-label="Draft of the letter"></div>
+        <div class="ck-go" id="ck-lgo">
+          <button type="button" class="pill main" id="ck-copy">Copy the letter</button>
+          <button type="button" class="pill thin" id="ck-save">Download</button>
+          <button type="button" class="pill thin" id="ck-print">Print it</button>
+          <button type="button" class="pill thin" id="ck-whole" aria-expanded="false" aria-controls="ck-paper">Read the whole letter</button>
+        </div>
+        <p class="ck-note" id="ck-copynote" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="wrap st-sec" id="numbers" aria-labelledby="numT">
+  <div class="st-head">
+    <h2 id="numT">Wide streets leave more people behind.</h2>
+    <p class="st-lead" id="numSay" aria-live="polite">A wider street gets a longer countdown, and still more people are late.</p>
+  </div>
+  <div class="st-chart" id="numChart">
+    <fieldset class="st-when">
+      <legend>Step off</legend>
+      <label><input type="radio" name="numWhen" value="walkStart"><span>as WALK lights</span></label>
+      <label><input type="radio" name="numWhen" value="walkEnd" checked><span>as WALK ends</span></label>
+    </fieldset>
+    <div class="st-plot" id="numPlot">
+      <canvas id="numCanvas" aria-hidden="true"></canvas>
+      <div class="st-hit" id="numHit" role="slider" tabindex="0" aria-label="Street width in feet" aria-valuemin="24" aria-valuemax="120" aria-valuenow="96"></div>
+    </div>
+    <p class="st-from" id="numFrom">Estimate from published walking speeds: <a href="https://doi.org/10.1093/ageing/afs076">Asher et al., 2012</a> and <a href="https://doi.org/10.1016/j.exger.2021.111646">Dommershuijsen et al., 2022</a>.</p>
+    <details class="st-details">
+      <summary>All the numbers</summary>
+      <div class="st-scroll" id="numTable" tabindex="0" role="region" aria-label="Late share by street width"><table><caption>People out of 100 still on the road when time is up. First number: they step off as WALK lights. Second: in its last instant.</caption><thead><tr><th scope="col">Width</th><th scope="col">Women 65 and over, England</th><th scope="col">Men 65 and over, England</th><th scope="col">Women 80 to 89, no walking aid, Rotterdam</th><th scope="col">Men 50 to 59, Rotterdam</th><th scope="col">Women 90 and over, with a cane, US</th><th scope="col">Men 90 and over, with a cane, US</th><th scope="col">Women 90 and over, with a walker, US</th><th scope="col">Men 90 and over, with a walker, US</th></tr></thead><tbody><tr><th scope="row">24 ft</th><td>10 <i>then</i> 41</td><td>6 <i>then</i> 29</td><td>&lt; 1 <i>then</i> 12</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>50 <i>then</i> 97</td><td>47 <i>then</i> 97</td><td>67 <i>then</i> &gt; 99</td><td>52 <i>then</i> 94</td></tr><tr><th scope="row">30 ft</th><td>14 <i>then</i> 45</td><td>8 <i>then</i> 32</td><td>&lt; 1 <i>then</i> 15</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>62 <i>then</i> 98</td><td>61 <i>then</i> 98</td><td>79 <i>then</i> &gt; 99</td><td>63 <i>then</i> 96</td></tr><tr><th scope="row">36 ft</th><td>17 <i>then</i> 48</td><td>10 <i>then</i> 35</td><td>1 <i>then</i> 18</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>72 <i>then</i> 99</td><td>71 <i>then</i> 99</td><td>86 <i>then</i> &gt; 99</td><td>70 <i>then</i> 97</td></tr><tr><th scope="row">40 ft</th><td>20 <i>then</i> 51</td><td>12 <i>then</i> 38</td><td>2 <i>then</i> 21</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>78 <i>then</i> &gt; 99</td><td>78 <i>then</i> &gt; 99</td><td>90 <i>then</i> &gt; 99</td><td>76 <i>then</i> 98</td></tr><tr><th scope="row">48 ft</th><td>26 <i>then</i> 58</td><td>16 <i>then</i> 45</td><td>4 <i>then</i> 28</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>87 <i>then</i> &gt; 99</td><td>87 <i>then</i> &gt; 99</td><td>95 <i>then</i> &gt; 99</td><td>83 <i>then</i> 99</td></tr><tr><th scope="row">60 ft</th><td>31 <i>then</i> 59</td><td>20 <i>then</i> 46</td><td>6 <i>then</i> 30</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>92 <i>then</i> &gt; 99</td><td>92 <i>then</i> &gt; 99</td><td>97 <i>then</i> &gt; 99</td><td>88 <i>then</i> 99</td></tr><tr><th scope="row">72 ft</th><td>38 <i>then</i> 65</td><td>26 <i>then</i> 52</td><td>10 <i>then</i> 38</td><td>&lt; 1 <i>then</i> &lt; 1</td><td>96 <i>then</i> &gt; 99</td><td>96 <i>then</i> &gt; 99</td><td>99 <i>then</i> &gt; 99</td><td>93 <i>then</i> &gt; 99</td></tr><tr><th scope="row">84 ft</th><td>43 <i>then</i> 69</td><td>31 <i>then</i> 56</td><td>14 <i>then</i> 44</td><td>&lt; 1 <i>then</i> 1</td><td>98 <i>then</i> &gt; 99</td><td>98 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>96 <i>then</i> &gt; 99</td></tr><tr><th scope="row">96 ft</th><td>46 <i>then</i> 68</td><td>33 <i>then</i> 56</td><td>16 <i>then</i> 43</td><td>&lt; 1 <i>then</i> 1</td><td>98 <i>then</i> &gt; 99</td><td>99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>96 <i>then</i> &gt; 99</td></tr><tr><th scope="row">108 ft</th><td>50 <i>then</i> 71</td><td>37 <i>then</i> 59</td><td>20 <i>then</i> 48</td><td>&lt; 1 <i>then</i> 2</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>97 <i>then</i> &gt; 99</td></tr><tr><th scope="row">120 ft</th><td>51 <i>then</i> 70</td><td>38 <i>then</i> 58</td><td>21 <i>then</i> 47</td><td>&lt; 1 <i>then</i> 1</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>&gt; 99 <i>then</i> &gt; 99</td><td>98 <i>then</i> &gt; 99</td></tr></tbody></table></div>
+    </details>
+  </div>
+</section>
+<section class="wrap st-sec st-split" id="limits" aria-labelledby="limT">
+  <div class="st-side">
+    <h2 id="limT">Ambler has never seen your street.</h2>
+  </div>
+  <ul class="st-list">
+    <li><b>It can’t tell you when to cross.</b> On the street, trust your eyes and the sign.</li>
+    <li><b>The slowest walkers are not counted.</b> They could not do the walking test.</li>
+    <li><b>Children and wheelchair users are missing.</b> Ambler has no speed for them yet.</li>
+  </ul>
+</section>
+<section class="st-final" id="final" aria-labelledby="finT">
+  <canvas id="corner" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 id="finT">Now stand at your own corner.</h2>
+    <p><a class="pill main" href="#check">Time my crosswalk</a></p>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <a class="link" href="./">Ambler</a>
+  <a class="link" href="method.html">Method</a>
+  <p>Estimates, not measurements. Ruth is fictional.</p>
+</footer>
+<script type="module" src="js/hero.js"></script>
+<script type="module" src="js/check.js"></script>
+<script type="module" src="js/numbers.js"></script>
+</body>
+</html>
