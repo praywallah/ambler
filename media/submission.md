@@ -6,7 +6,7 @@
 
 **Track:** Healthcare & Environmental
 
-**Links:** Site: https://praywallah.github.io/ambler/ · Code: https://github.com/praywallah/ambler · Video: VIDEO_URL
+**Links:** Site: https://praywallah.github.io/ambler/ · Code: https://github.com/praywallah/ambler · Video: added with the submission
 
 ---
 
