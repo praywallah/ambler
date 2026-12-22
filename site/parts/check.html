@@ -92,20 +92,20 @@
       <div class="ck-lside">
         <h3 id="ck-lh"></h3>
         <button type="button" class="ck-link" id="ck-anyway" hidden>Write one anyway</button>
-        <div class="ck-go" id="ck-lgo">
-          <button type="button" class="pill main" id="ck-copy">Copy the letter</button>
-          <button type="button" class="pill thin" id="ck-save">Download</button>
-          <button type="button" class="pill thin" id="ck-print">Print</button>
-        </div>
-        <p class="ck-note" id="ck-copynote" role="status"></p>
-      </div>
-      <div class="ck-sheet" id="ck-sheet">
-        <div class="ck-blanks">
+        <div class="ck-blanks" id="ck-blanks">
           <label for="ck-lstreet"><span>Corner</span><input id="ck-lstreet" data-d="street" maxlength="80" autocomplete="off" placeholder="Alder St and Example Ave"></label>
           <label for="ck-lwhen"><span>Day</span><input id="ck-lwhen" data-d="observedAt" maxlength="60" autocomplete="off" placeholder="Dec 22, 5:40 PM"></label>
         </div>
+      </div>
+      <div class="ck-sheet" id="ck-sheet">
         <div class="ck-paper" id="ck-paper" role="group" aria-label="Draft of the letter"></div>
-        <button type="button" class="pill thin" id="ck-whole" aria-expanded="false" aria-controls="ck-paper">Read the whole letter</button>
+        <div class="ck-go" id="ck-lgo">
+          <button type="button" class="pill main" id="ck-copy">Copy the letter</button>
+          <button type="button" class="pill thin" id="ck-save">Download</button>
+          <button type="button" class="pill thin" id="ck-print">Print it</button>
+          <button type="button" class="pill thin" id="ck-whole" aria-expanded="false" aria-controls="ck-paper">Read the whole letter</button>
+        </div>
+        <p class="ck-note" id="ck-copynote" role="status"></p>
       </div>
     </div>
   </div>

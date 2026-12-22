@@ -393,15 +393,22 @@ const blanks = [...document.querySelectorAll("#check [data-d]")];
 const details = () => ({ ...auto, ...Object.fromEntries(blanks.map((i) => [i.dataset.d, i.value.trim()]).filter(([, v]) => v)), signalTries: signalWatch.count() || undefined, walks: watch.count() || undefined }); // typed numbers have no tries
 const SENDS = "This page sends nothing.";
 let full = "";
+/* Folded, the paper shows the subject and goes straight to the list with this street's numbers. Copy, download and print take `full`. */
+function page() {
+  const parts = full.split("\n\n"), noted = parts.findIndex((x) => x.includes("\n- "));
+  const text = $("paper").classList.contains("is-whole") || noted < 1 ? full : [parts[0], ...parts.slice(noted, noted + 2)].join("\n\n");
+  if ($("paper").textContent !== text) $("paper").textContent = text;
+}
 function letter(s, r, all, example) {
   const late = s.person.kind === "timed" ? !r.across : !r.across || r.shares.find((g) => g.chosen).atEnd > 0.05, on = all && (late || anyway);
-  $("letter").hidden = !all; $("sheet").hidden = $("lgo").hidden = $("copynote").hidden = !on; $("anyway").hidden = on;
+  $("letter").hidden = !all; $("sheet").hidden = $("blanks").hidden = !on; $("anyway").hidden = on;
   if (!all) return;
   $("lh").textContent = late || anyway ? "Ask the city to look." : "No letter needed here.";
   if (!on) return;
   const d = details(), sam = example && draft({ ...d, widthFt: s.widthFt, walkSec: s.walkSec, flashSec: s.handSec, timedFps: s.person.fps, madeUp: ["widthFt", "walkSec", "flashSec", "person"] });
   const text = sam ? `Subject: ${sam.subject}\n\n${sam.body}` : letterText(s, d); $("copy").textContent = example ? "Copy the example letter" : "Copy the letter";
-  if (full !== text) { full = text; $("paper").textContent = text; $("copynote").textContent = SENDS; }
+  if (full !== text) { full = text; $("copynote").textContent = SENDS; }
+  page();
 }
 $("anyway").onclick = () => { anyway = true; render(); };
 for (const i of blanks) i.addEventListener("input", render);
@@ -413,8 +420,7 @@ $("copy").onclick = async () => {
   $("copynote").textContent = done ? "Copied. Nothing was sent." : "Clipboard is closed. The letter is selected: press Ctrl+C or Cmd+C.";
 };
 
-/* The sheet opens folded: its first lines and one button for the rest. */
-const unfold = (on) => { $("paper").classList.toggle("is-whole", on); $("whole").setAttribute("aria-expanded", String(on)); $("whole").textContent = on ? "Show less" : "Read the whole letter"; };
+const unfold = (on) => { $("paper").classList.toggle("is-whole", on); $("whole").setAttribute("aria-expanded", String(on)); $("whole").textContent = on ? "Show less" : "Read the whole letter"; page(); };
 $("whole").onclick = () => { const on = !$("paper").classList.contains("is-whole"); unfold(on); if (!on) $("sheet").scrollIntoView({ behavior: smooth(), block: "nearest" }); };
 $("save").onclick = () => { // a plain text file: it opens anywhere and can be edited before sending
   if (!answered()) return;

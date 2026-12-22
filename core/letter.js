@@ -3,7 +3,7 @@
 import { rule, shareLateAt, neededFlash, outcome, groups, defaults, FT_TO_M } from "./core.js";
 import { FORMAT, tries } from "./format.js";
 
-const { num: n1, sec, feet, fps: pace, share: inHundred } = FORMAT;
+const { sec, feet, fps: pace, latest: start, share: inHundred } = FORMAT;
 
 export const EXAMPLE = Object.freeze({
   fictional: true, street: "Alder Street and Example Avenue", city: "Chicago", widthFt: 48, walkSec: 7, flashSec: 14, bufferSec: 3,
@@ -78,25 +78,40 @@ export function letter(input) {
   const numbers = { fps, feetLeft: last.feetLeft, secondsShort: last.secondsShort, usualFlashSec: usual.clearanceSec, flashAt3Fps: slower.clearanceSec, neededFlashSec: needed };
   const usualFits = usual.clearanceExact <= left + 1e-9;
 
-  /* What happens to one walker at this pace, from the last instant of WALK. The whole letter stays near 130 words. */
+  const enough = needed <= flashSec, streetFake = STREET.every(([k]) => fake.has(k)), walker = fakePerson ? "this walker" : "the person I timed";
+
+  /* What happens to one walker at this pace, from the last instant of WALK. */
   const story = last.across
     ? `they reach the far curb ${left - crossing < 0.05 ? "just in time" : `with ${sec(left - crossing)} to spare`}.`
-    : `they still have ${feet(last.feetLeft)} to go when the steady hand ends.${latest < 0 ? ` Stepping off as WALK lights is too late as well: ${feet(first.feetLeft)} to go.` : ""}`;
-  let shows;
-  if (timed) shows = `${fakePerson ? "Take a made-up walker with a pace of" : "I timed one person walking at"} ${pace(fps)}. If ${fakePerson ? "this walker" : "the person I timed"} steps off in the last instant of WALK, ${story}`;
-  else {
+    : `they still have ${feet(last.feetLeft)} to go when the steady hand ends. ${latest < 0 ? `Stepping off as WALK lights is too late as well: ${feet(first.feetLeft)} to go.` : `The latest start that still fits the time is ${start(latest)} after WALK lights.`}`;
+  let shows, slowerHelp = "", neededText = "";
+  if (timed) {
+    shows = `${fakePerson ? "Take a made-up walker with a pace of" : "I timed one person walking at their usual pace:"} ${pace(fps)}. At that pace ${feet(widthFt)} takes ${sec(crossing)}. If ${walker} steps off in the last instant of WALK, ${story}`;
+    neededText = `By this estimate, ${sec(needed)} of flashing hand would let ${walker} finish even from the last instant of WALK.`;
+  } else { // no neededText: for a group those seconds hang on its few slowest people, too shaky to send to an engineer
     const [early, any, late] = ["walkStart", "uniform", "walkEnd"].map((moment) => shareLateAt(id, signal, moment).share);
     Object.assign(numbers, { lateWalkStart: early, lateUniform: any, lateWalkEnd: late, targetShare: defaults.targetShare });
-    shows = `One published group, “${g.label}” (${g.source.name}), averages ${pace(fps)}. If someone at that pace steps off in the last instant of WALK, ${story} Of the whole group, ${inHundred(late)} would still be on the road.`;
+    shows = [
+      `What the estimate shows for one published group: ${g.label}, average walking speed ${g.meanMps} m/s, or ${pace(fps)} (${g.source.name}).`,
+      `If someone at that average pace steps off in the last instant of WALK, ${story}`,
+      "People in the group differ. Still on the road when the steady hand ends:",
+      `- stepping off as WALK lights: ${inHundred(early)};`,
+      `- at any moment of WALK: ${inHundred(any)};`,
+      `- in the last instant of WALK: ${inHundred(late)}.`
+    ].join("\n");
+    const lastSlower = shareLateAt(id, { ...signal, flashSec: Math.max(flashSec, slower.clearanceSec) }, "walkEnd").share;
+    if (lastSlower < late - 0.005) slowerHelp = ` With a flashing hand that long, the share for the last instant of WALK would change from ${inHundred(late)} to ${inHundred(lastSlower)}.`;
   }
-  const basis = timed ? (fakePerson ? "a made-up pace" : tries(walks, "walk")) : "published walking speeds";
+  const limits = timed
+    ? `Please read this as an estimate, not a measurement of the crosswalk. It rests on ${fakePerson ? "a made-up pace, and a real" : `${tries(walks, "walk")}, and a`} pace can change with the day, the weather and the crowd.`
+    : `Please read this as an estimate, not a measurement of the crosswalk. It uses published walking speeds, not the people who cross here, and a spread of ${g.sdMps} m/s around the average, ${g.sdDerived ? "worked out from the percentiles printed in the same study" : "printed in the same study"}.`;
 
   const paragraphs = [
     notice,
     `To the street department${f.city ? `, ${f.city}` : ""}`,
-    `Please check the crossing time at ${place || "a crosswalk"}${f.city ? ` in ${f.city}` : place ? "" : " in your city"}. ${f.story}`.trim(),
+    `I am asking for an engineering check of the crossing time at ${place ? `the crosswalk at ${place}` : "a crosswalk"}${f.city ? ` in ${f.city}` : place ? "" : " in your city"}. ${f.story}`.trim(),
     [
-      example ? "The example street:" : "What I noted:",
+      streetFake ? "The example street:" : "What I noted:",
       `- Crosswalk width: ${feet(widthFt)}${mark("widthFt") || (f.widthMethod && !fake.has("widthFt") ? ` (${f.widthMethod})` : "")}.`,
       `- WALK: ${sec(walkSec)}${mark("walkSec")}.`,
       `- Flashing hand: ${sec(flashSec)}${mark("flashSec")}.`,
@@ -104,12 +119,19 @@ export function letter(input) {
       f.direction && `- Direction: ${end(f.direction)}`,
       f.observedAt && `- Observed: ${end(when(f.observedAt))}`,
       cycles && `- Signal cycles timed: ${cycles}.`,
-      signalTries > 1 && `- The times are ${tries(signalTries, "cycle")}.`
+      signalTries > 1 && `- The times are ${tries(signalTries, "cycle")}.`,
+      own && "Please correct these numbers if yours differ."
     ].filter(Boolean).join("\n"),
     shows,
-    usualFits || !own ? "" : "Even at the common design speed of 3.5 feet per second the time is short, so I may have timed it wrong. Please check that first.",
-    "Which walking speed is this signal timed for, and does it suit people who cross here?",
-    `This is an estimate from ${basis}, not a measurement, so please check on site.`,
+    `For reference, a walker at the common design speed of 3.5 feet per second needs ${sec(usual.clearanceExact)} for this width. By ${own ? "my" : "these"} numbers the flashing hand and the steady hand together last ${sec(left)}, ${usualFits ? "which is enough at that speed. My question is about people who walk slower." : `which is less.${own ? " I may have timed it wrong, so please check this first." : ""}`}`,
+    [
+      "What I am asking for:",
+      "1. Please have the crosswalk checked on site: the width, the signal times, and how long the people who use it take to cross.",
+      "2. Please tell me which walking speed the present timing is based on, and whether that speed suits the people who cross here.",
+      !enough && "3. If your check finds that some people need longer, please tell me which options would fit this intersection, for example a longer crossing on request."
+    ].filter(Boolean).join("\n"),
+    enough ? "" : `For the check: at 3 feet per second, the crossing time comes to ${sec(slower.clearanceSec)}${slower.clearanceSec > flashSec ? `.${slowerHelp}` : ", which the flashing hand already covers."} ${neededText}`.trim(),
+    `${limits} The clock starts with a foot already on the road, so a late first step would only make it worse. I am not saying that the signal is set wrongly, and I am not asking for a particular number of seconds. I am asking you to look.`,
     f.sender ? `Thank you,\n${f.sender}` : "Thank you."
   ];
   return {
