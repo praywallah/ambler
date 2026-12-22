@@ -1,0 +1,9 @@
+{
+  "name": "ambler-core",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "widths": "node scripts/widths.js"
+  }
+}

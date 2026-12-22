@@ -1,0 +1,215 @@
+{
+  "about": "Signal timing numbers. The federal MUTCD file did not open, so the text was read in two state manuals. Do not present these quotes as the federal text and do not put the section number on the page until the federal file is checked.",
+  "checkedOn": "2026-12-22",
+  "rules": {
+    "clearanceSpeedFps": {
+      "value": 3.5,
+      "unit": "ft/s",
+      "verified": true,
+      "source": {
+        "name": "State highway manuals of Indiana and Wisconsin, same words in both",
+        "paragraph": "07",
+        "quote": "Except as provided in Paragraph 8 of this Section, the pedestrian clearance time should be sufficient to allow a pedestrian crossing in the crosswalk who left the curb or edge of pavement at the end of the WALKING PERSON (symbolizing WALK) signal indication to travel at a walking speed of 3.5 feet per second to at least the far side of the traveled way or to a median of sufficient width for pedestrians to wait.",
+        "copies": [
+          {
+            "name": "Indiana MUTCD, 11th Edition, December 2025, Section 4I.06",
+            "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+            "printedPage": "724"
+          },
+          {
+            "name": "Wisconsin DOT, WMUTCD Part 4, Section 4I.06",
+            "url": "https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf",
+            "printedPage": "91"
+          }
+        ]
+      },
+      "federalOriginalRead": false,
+      "level": "Guidance"
+    },
+    "totalSpeedFps": {
+      "value": 3,
+      "unit": "ft/s",
+      "verified": true,
+      "source": {
+        "name": "State highway manuals of Indiana and Wisconsin, same words in both",
+        "paragraph": "14",
+        "quote": "The total of the walk interval and pedestrian clearance time should be sufficient to allow a pedestrian crossing in the crosswalk who left the pedestrian detector (or, if no pedestrian detector is present, a location 6 feet behind the face of the curb or 6 feet behind the edge of the pavement) at the beginning of the WALKING PERSON (symbolizing WALK) signal indication to travel at a walking speed of 3 feet per second to the far side of the traveled way being crossed or to the median if a two-stage pedestrian crossing sequence is used.",
+        "copies": [
+          {
+            "name": "Indiana MUTCD, 11th Edition, December 2025, Section 4I.06",
+            "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+            "printedPage": "725"
+          },
+          {
+            "name": "Wisconsin DOT, WMUTCD Part 4, Section 4I.06",
+            "url": "https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf",
+            "printedPage": "92"
+          }
+        ]
+      },
+      "federalOriginalRead": false,
+      "level": "Guidance"
+    },
+    "setbackFt": {
+      "value": 6,
+      "unit": "ft",
+      "verified": true,
+      "source": {
+        "name": "State highway manuals of Indiana and Wisconsin, same words in both",
+        "paragraph": "14",
+        "quote": "The total of the walk interval and pedestrian clearance time should be sufficient to allow a pedestrian crossing in the crosswalk who left the pedestrian detector (or, if no pedestrian detector is present, a location 6 feet behind the face of the curb or 6 feet behind the edge of the pavement) at the beginning of the WALKING PERSON (symbolizing WALK) signal indication to travel at a walking speed of 3 feet per second to the far side of the traveled way being crossed or to the median if a two-stage pedestrian crossing sequence is used.",
+        "copies": [
+          {
+            "name": "Indiana MUTCD, 11th Edition, December 2025, Section 4I.06",
+            "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+            "printedPage": "725"
+          },
+          {
+            "name": "Wisconsin DOT, WMUTCD Part 4, Section 4I.06",
+            "url": "https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf",
+            "printedPage": "92"
+          }
+        ]
+      },
+      "federalOriginalRead": false,
+      "level": "Guidance",
+      "note": "Used when there is no push button. With a push button the real distance from it applies."
+    },
+    "minWalkSec": {
+      "value": 7,
+      "unit": "s",
+      "verified": true,
+      "source": {
+        "name": "State highway manuals of Indiana and Wisconsin, same words in both",
+        "paragraph": "11",
+        "quote": "Except as provided in Paragraph 12 of this Section, the walk interval should be at least 7 seconds in length so that pedestrians will have adequate opportunity to leave the curb or shoulder before the pedestrian clearance time begins.",
+        "copies": [
+          {
+            "name": "Indiana MUTCD, 11th Edition, December 2025, Section 4I.06",
+            "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+            "printedPage": "725"
+          },
+          {
+            "name": "Wisconsin DOT, WMUTCD Part 4, Section 4I.06",
+            "url": "https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf",
+            "printedPage": "92"
+          }
+        ]
+      },
+      "federalOriginalRead": false,
+      "level": "Guidance",
+      "note": "Paragraph 12 allows walk intervals as short as 4 seconds where a 7-second walk is not needed."
+    },
+    "minBufferSec": {
+      "value": 2,
+      "unit": "s",
+      "verified": true,
+      "source": {
+        "name": "State highway manuals of Indiana and Wisconsin, same words in both",
+        "paragraph": "04",
+        "quote": "Following the pedestrian change interval, a buffer interval consisting of a steady UPRAISED HAND (symbolizing DONT WALK) signal indication shall be displayed for at least 2 seconds prior to the release of any conflicting vehicular movement. The sum of the time of the pedestrian change interval and the buffer interval shall not be less than the calculated pedestrian clearance time (see Paragraphs 7 through 16 of this Section).",
+        "copies": [
+          {
+            "name": "Indiana MUTCD, 11th Edition, December 2025, Section 4I.06",
+            "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+            "printedPage": "723"
+          },
+          {
+            "name": "Wisconsin DOT, WMUTCD Part 4, Section 4I.06",
+            "url": "https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf",
+            "printedPage": "90"
+          }
+        ]
+      },
+      "federalOriginalRead": false,
+      "level": "Standard",
+      "note": "At least 2 seconds in the current 11th Edition. The 2009 Edition asked for 3. The buffer may count toward the clearance time, so the flashing hand alone can be shorter than width / 3.5."
+    },
+    "slowerSpeed": {
+      "value": null,
+      "unit": null,
+      "verified": true,
+      "source": {
+        "name": "State highway manuals of Indiana and Wisconsin, same words in both",
+        "paragraph": "10",
+        "quote": "Where pedestrians who walk slower than 3.5 feet per second, or pedestrians who use wheelchairs, routinely use the crosswalk, a walking speed of less than 3.5 feet per second should be considered in determining the pedestrian clearance time.",
+        "copies": [
+          {
+            "name": "Indiana MUTCD, 11th Edition, December 2025, Section 4I.06",
+            "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+            "printedPage": "725"
+          },
+          {
+            "name": "Wisconsin DOT, WMUTCD Part 4, Section 4I.06",
+            "url": "https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf",
+            "printedPage": "91"
+          }
+        ]
+      },
+      "federalOriginalRead": false,
+      "level": "Guidance"
+    }
+  },
+  "example": {
+    "widthFt": {
+      "value": 48,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Example street, not a real one."
+    },
+    "walkSec": {
+      "value": 7,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Example setting."
+    },
+    "bufferSec": {
+      "value": 3,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Example setting, our assumption. It is not the minimum: that is at least 2 seconds. The real buffer cannot be seen from the sidewalk, ask the city."
+    }
+  },
+  "limits": {
+    "minWidthFt": {
+      "value": 6,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Our own input limit."
+    },
+    "maxWidthFt": {
+      "value": 300,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Our own input limit."
+    },
+    "maxSeconds": {
+      "value": 600,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Our own input limit for any time."
+    },
+    "maxPeople": {
+      "value": 500000,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Our own limit for a modelled crowd."
+    }
+  },
+  "target": {
+    "lateShare": {
+      "value": 0.05,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Our own choice: at most 5 in 100 of the group are late. No standard sets it."
+    }
+  }
+}

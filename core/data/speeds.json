@@ -1,0 +1,421 @@
+{
+  "about": "Every number the model takes from outside. verified is true only when the number was read in the source named next to it. derived is true when we worked it out from printed numbers: formula and inputs say how. Change numbers here, not in core.js.",
+  "checkedOn": "2026-12-22",
+  "model": {
+    "minMps": {
+      "value": 0.05,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Speeds below this are cut off. Nobody in the model is slower. It was 0.2 before: that cut away real people. The England study prints 0.3 m/s as the 5th centile for women 65+, the 90+ study 0.15 m/s for walker users."
+    },
+    "maxMps": {
+      "value": 2.2,
+      "verified": false,
+      "assumption": true,
+      "source": null,
+      "note": "Speeds above this are cut off. Nobody in the model is faster."
+    }
+  },
+  "groups": [
+    {
+      "id": "men50",
+      "label": "Men, 50 to 59, Rotterdam",
+      "sex": "men",
+      "ages": "50-59",
+      "main": true,
+      "n": 501,
+      "meanMps": {
+        "value": 1.31,
+        "verified": true,
+        "source": {
+          "name": "Dommershuijsen et al., 2022, Experimental Gerontology",
+          "doi": "10.1016/j.exger.2021.111646",
+          "url": "https://pure.rug.nl/ws/portalfiles/portal/198987579/Gait_speed_reference_values_in_community_dwelling_older_adults_Cross_sectional_analysis_from_the_Rotterdam_Study.pdf",
+          "readAs": "full text, Table 3",
+          "quote": "Table 3, men, 50–59: 501 1.31 (0.16)"
+        }
+      },
+      "sdMps": {
+        "value": 0.16,
+        "verified": true,
+        "source": {
+          "name": "Dommershuijsen et al., 2022, Experimental Gerontology",
+          "doi": "10.1016/j.exger.2021.111646",
+          "url": "https://pure.rug.nl/ws/portalfiles/portal/198987579/Gait_speed_reference_values_in_community_dwelling_older_adults_Cross_sectional_analysis_from_the_Rotterdam_Study.pdf",
+          "readAs": "full text, Table 3",
+          "quote": "Table 3, men, 50–59: 501 1.31 (0.16)"
+        }
+      },
+      "note": "Rotterdam Study, 2009 to 2016, indoor walkway. People who needed a walking aid were left out, so faster than everybody of that age."
+    },
+    {
+      "id": "men65",
+      "label": "Men, 65 and over, England",
+      "sex": "men",
+      "ages": "65+",
+      "main": true,
+      "meanMps": {
+        "value": 0.9,
+        "verified": true,
+        "source": {
+          "name": "Asher et al., 2012, Age and Ageing",
+          "doi": "10.1093/ageing/afs076",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf",
+          "readAs": "author manuscript, Table 1, p. 5",
+          "quote": "the mean walking speed was 0.9 m/s in men and 0.8 m/s in women; 84% of men and 93% of women ≥65 years had walking impairment."
+        }
+      },
+      "sdMps": {
+        "value": 0.3,
+        "verified": false,
+        "derived": true,
+        "formula": "SD = average of (p95 - p5) / 3.29 and (p75 - p25) / 1.349, rounded to 0.01. On a bell curve the 5th and 95th centiles are 3.29 SD apart, the 25th and 75th are 1.349 SD apart.",
+        "inputs": {
+          "p5": 0.4,
+          "p25": 0.7,
+          "p50": 0.9,
+          "p75": 1.1,
+          "p95": 1.4
+        },
+        "range": [
+          0.27,
+          0.33
+        ],
+        "source": {
+          "name": "Asher et al., 2012, Age and Ageing",
+          "doi": "10.1093/ageing/afs076",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf",
+          "readAs": "author manuscript, Table 1, p. 5",
+          "quote": "Table 1, men, all 65+: 5th centile 0.4, 25th 0.7, 50th 0.9, 75th 1.1, 95th 1.4"
+        },
+        "note": "The table prints centiles and standard errors, no SD. The centiles are rounded to 0.1 m/s, so the SD from the 5th and 95th could be 0.27 to 0.33."
+      },
+      "note": "Private households in England in 2005, timed over 8 feet at home. 6% could not do the walk and are not in these speeds, so the real group is slower."
+    },
+    {
+      "id": "women80",
+      "label": "Women, 80 to 89, no walking aid, Rotterdam",
+      "sex": "women",
+      "ages": "80-89",
+      "main": true,
+      "n": 282,
+      "meanMps": {
+        "value": 0.98,
+        "verified": true,
+        "source": {
+          "name": "Dommershuijsen et al., 2022, Experimental Gerontology",
+          "doi": "10.1016/j.exger.2021.111646",
+          "url": "https://pure.rug.nl/ws/portalfiles/portal/198987579/Gait_speed_reference_values_in_community_dwelling_older_adults_Cross_sectional_analysis_from_the_Rotterdam_Study.pdf",
+          "readAs": "full text, Table 3",
+          "quote": "Table 3, women, 80–89: 282 0.98 (0.21)"
+        }
+      },
+      "sdMps": {
+        "value": 0.21,
+        "verified": true,
+        "source": {
+          "name": "Dommershuijsen et al., 2022, Experimental Gerontology",
+          "doi": "10.1016/j.exger.2021.111646",
+          "url": "https://pure.rug.nl/ws/portalfiles/portal/198987579/Gait_speed_reference_values_in_community_dwelling_older_adults_Cross_sectional_analysis_from_the_Rotterdam_Study.pdf",
+          "readAs": "full text, Table 3",
+          "quote": "Table 3, women, 80–89: 282 0.98 (0.21)"
+        }
+      },
+      "note": "Rotterdam Study, 2009 to 2016, indoor walkway. People who needed a walking aid were left out, so faster than everybody of that age."
+    },
+    {
+      "id": "women65",
+      "label": "Women, 65 and over, England",
+      "sex": "women",
+      "ages": "65+",
+      "main": true,
+      "meanMps": {
+        "value": 0.8,
+        "verified": true,
+        "source": {
+          "name": "Asher et al., 2012, Age and Ageing",
+          "doi": "10.1093/ageing/afs076",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf",
+          "readAs": "author manuscript, Table 1, p. 5",
+          "quote": "the mean walking speed was 0.9 m/s in men and 0.8 m/s in women; 84% of men and 93% of women ≥65 years had walking impairment."
+        }
+      },
+      "sdMps": {
+        "value": 0.3,
+        "verified": false,
+        "derived": true,
+        "formula": "SD = average of (p95 - p5) / 3.29 and (p75 - p25) / 1.349, rounded to 0.01. On a bell curve the 5th and 95th centiles are 3.29 SD apart, the 25th and 75th are 1.349 SD apart.",
+        "inputs": {
+          "p5": 0.3,
+          "p25": 0.6,
+          "p50": 0.8,
+          "p75": 1.0,
+          "p95": 1.3
+        },
+        "range": [
+          0.27,
+          0.33
+        ],
+        "source": {
+          "name": "Asher et al., 2012, Age and Ageing",
+          "doi": "10.1093/ageing/afs076",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf",
+          "readAs": "author manuscript, Table 1, p. 5",
+          "quote": "Table 1, women, all 65+: 5th centile 0.3, 25th 0.6, 50th 0.8, 75th 1.0, 95th 1.3"
+        },
+        "note": "The table prints centiles and standard errors, no SD. The centiles are rounded to 0.1 m/s, so the SD from the 5th and 95th could be 0.27 to 0.33."
+      },
+      "note": "Private households in England in 2005, timed over 8 feet at home. 8% could not do the walk and are not in these speeds, so the real group is slower."
+    },
+    {
+      "id": "cane_women90",
+      "label": "Women, 90 and over, with a cane, US",
+      "sex": "women",
+      "ages": "90+",
+      "main": false,
+      "n": 45,
+      "meanMps": {
+        "value": 0.43,
+        "verified": true,
+        "source": {
+          "name": "Colcord et al., 2024, Journal of Geriatric Physical Therapy",
+          "doi": "10.1519/JPT.0000000000000416",
+          "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+          "readAs": "full text, Table 2",
+          "quote": "Table 2, usual gait speed (m/s), women, cane (all ages, 90+), n=45: 0.43 (0.16)"
+        }
+      },
+      "sdMps": {
+        "value": 0.16,
+        "verified": true,
+        "source": {
+          "name": "Colcord et al., 2024, Journal of Geriatric Physical Therapy",
+          "doi": "10.1519/JPT.0000000000000416",
+          "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+          "readAs": "full text, Table 2",
+          "quote": "Table 2, usual gait speed (m/s), women, cane (all ages, 90+), n=45: 0.43 (0.16)"
+        }
+      },
+      "note": "LifeAfter90: members of one US health system, 90 or older, no dementia diagnosis. Usual pace over 4 m from a standing start. Not all people who use a cane."
+    },
+    {
+      "id": "cane_men90",
+      "label": "Men, 90 and over, with a cane, US",
+      "sex": "men",
+      "ages": "90+",
+      "main": false,
+      "n": 25,
+      "meanMps": {
+        "value": 0.44,
+        "verified": true,
+        "source": {
+          "name": "Colcord et al., 2024, Journal of Geriatric Physical Therapy",
+          "doi": "10.1519/JPT.0000000000000416",
+          "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+          "readAs": "full text, Table 2",
+          "quote": "Table 2, usual gait speed (m/s), men, cane (all ages, 90+), n=25: 0.44 (0.15)"
+        }
+      },
+      "sdMps": {
+        "value": 0.15,
+        "verified": true,
+        "source": {
+          "name": "Colcord et al., 2024, Journal of Geriatric Physical Therapy",
+          "doi": "10.1519/JPT.0000000000000416",
+          "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+          "readAs": "full text, Table 2",
+          "quote": "Table 2, usual gait speed (m/s), men, cane (all ages, 90+), n=25: 0.44 (0.15)"
+        }
+      },
+      "note": "LifeAfter90: members of one US health system, 90 or older, no dementia diagnosis. Usual pace over 4 m from a standing start. Not all people who use a cane."
+    },
+    {
+      "id": "walker_women90",
+      "label": "Women, 90 and over, with a walker, US",
+      "sex": "women",
+      "ages": "90+",
+      "main": false,
+      "n": 96,
+      "meanMps": {
+        "value": 0.36,
+        "verified": true,
+        "source": {
+          "name": "Colcord et al., 2024, Journal of Geriatric Physical Therapy",
+          "doi": "10.1519/JPT.0000000000000416",
+          "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+          "readAs": "full text, Table 2",
+          "quote": "Table 2, usual gait speed (m/s), women, walker (all ages, 90+), n=96: 0.36 (0.15)"
+        }
+      },
+      "sdMps": {
+        "value": 0.15,
+        "verified": true,
+        "source": {
+          "name": "Colcord et al., 2024, Journal of Geriatric Physical Therapy",
+          "doi": "10.1519/JPT.0000000000000416",
+          "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+          "readAs": "full text, Table 2",
+          "quote": "Table 2, usual gait speed (m/s), women, walker (all ages, 90+), n=96: 0.36 (0.15)"
+        }
+      },
+      "note": "LifeAfter90: members of one US health system, 90 or older, no dementia diagnosis. Usual pace over 4 m from a standing start. Not all people who use a walker."
+    },
+    {
+      "id": "walker_men90",
+      "label": "Men, 90 and over, with a walker, US",
+      "sex": "men",
+      "ages": "90+",
+      "main": false,
+      "n": 37,
+      "meanMps": {
+        "value": 0.41,
+        "verified": true,
+        "source": {
+          "name": "Colcord et al., 2024, Journal of Geriatric Physical Therapy",
+          "doi": "10.1519/JPT.0000000000000416",
+          "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+          "readAs": "full text, Table 2",
+          "quote": "Table 2, usual gait speed (m/s), men, walker (all ages, 90+), n=37: 0.41 (0.20)"
+        }
+      },
+      "sdMps": {
+        "value": 0.2,
+        "verified": true,
+        "source": {
+          "name": "Colcord et al., 2024, Journal of Geriatric Physical Therapy",
+          "doi": "10.1519/JPT.0000000000000416",
+          "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+          "readAs": "full text, Table 2",
+          "quote": "Table 2, usual gait speed (m/s), men, walker (all ages, 90+), n=37: 0.41 (0.20)"
+        }
+      },
+      "note": "LifeAfter90: members of one US health system, 90 or older, no dementia diagnosis. Usual pace over 4 m from a standing start. Not all people who use a walker."
+    },
+    {
+      "id": "jp_men85",
+      "label": "Men, 85 and over, Japan, no cane",
+      "sex": "men",
+      "ages": "85+",
+      "main": false,
+      "meanMps": {
+        "value": 1.08,
+        "verified": true,
+        "source": {
+          "name": "Kawai et al., 2019, Clinical Interventions in Aging",
+          "doi": "10.2147/CIA.S213216",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6636431/",
+          "readAs": "full text",
+          "quote": "Table 2, men, gait speed, m/s, ≥85 (n=44): 1.08 ± 0.23"
+        }
+      },
+      "sdMps": {
+        "value": 0.23,
+        "verified": true,
+        "source": {
+          "name": "Kawai et al., 2019, Clinical Interventions in Aging",
+          "doi": "10.2147/CIA.S213216",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6636431/",
+          "readAs": "full text",
+          "quote": "Table 2, men, gait speed, m/s, ≥85 (n=44): 1.08 ± 0.23"
+        }
+      },
+      "note": "Volunteers in Japan who walked barefoot without a cane and were independent in daily life, so faster than the general population."
+    },
+    {
+      "id": "jp_women85",
+      "label": "Women, 85 and over, Japan, no cane",
+      "sex": "women",
+      "ages": "85+",
+      "main": false,
+      "meanMps": {
+        "value": 1.06,
+        "verified": true,
+        "source": {
+          "name": "Kawai et al., 2019, Clinical Interventions in Aging",
+          "doi": "10.2147/CIA.S213216",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6636431/",
+          "readAs": "full text",
+          "quote": "Table 3, women, gait speed, m/s, ≥85 (n=48): 1.06 ± 0.22"
+        }
+      },
+      "sdMps": {
+        "value": 0.22,
+        "verified": true,
+        "source": {
+          "name": "Kawai et al., 2019, Clinical Interventions in Aging",
+          "doi": "10.2147/CIA.S213216",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6636431/",
+          "readAs": "full text",
+          "quote": "Table 3, women, gait speed, m/s, ≥85 (n=48): 1.06 ± 0.22"
+        }
+      },
+      "note": "Volunteers in Japan who walked barefoot without a cane and were independent in daily life, so faster than the general population."
+    },
+    {
+      "id": "men76",
+      "label": "Men, 76 and over, 2021 study",
+      "sex": "men",
+      "ages": "76+",
+      "main": false,
+      "meanMps": {
+        "value": 1.1,
+        "verified": true,
+        "source": {
+          "name": "Normative Data for Gait Speed and Height Norm Speed in ≥ 60-Year-Old Men and Women, 2021, Clinical Interventions in Aging",
+          "doi": "10.2147/CIA.S290071",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869711/",
+          "readAs": "full text",
+          "quote": "Table 1, gait speed (m/s), ≥ 76 years, men: 1.10 (0.23)"
+        }
+      },
+      "sdMps": {
+        "value": 0.23,
+        "verified": true,
+        "source": {
+          "name": "Normative Data for Gait Speed and Height Norm Speed in ≥ 60-Year-Old Men and Women, 2021, Clinical Interventions in Aging",
+          "doi": "10.2147/CIA.S290071",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869711/",
+          "readAs": "full text",
+          "quote": "Table 1, gait speed (m/s), ≥ 76 years, men: 1.10 (0.23)"
+        }
+      },
+      "note": "Volunteers aged 60 and over who walked barefoot on a 10.5 m walkway."
+    },
+    {
+      "id": "women76",
+      "label": "Women, 76 and over, 2021 study",
+      "sex": "women",
+      "ages": "76+",
+      "main": false,
+      "meanMps": {
+        "value": 0.98,
+        "verified": true,
+        "source": {
+          "name": "Normative Data for Gait Speed and Height Norm Speed in ≥ 60-Year-Old Men and Women, 2021, Clinical Interventions in Aging",
+          "doi": "10.2147/CIA.S290071",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869711/",
+          "readAs": "full text",
+          "quote": "Table 1, gait speed (m/s), ≥ 76 years, women: 0.98 (0.30)"
+        }
+      },
+      "sdMps": {
+        "value": 0.3,
+        "verified": true,
+        "source": {
+          "name": "Normative Data for Gait Speed and Height Norm Speed in ≥ 60-Year-Old Men and Women, 2021, Clinical Interventions in Aging",
+          "doi": "10.2147/CIA.S290071",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869711/",
+          "readAs": "full text",
+          "quote": "Table 1, gait speed (m/s), ≥ 76 years, women: 0.98 (0.30)"
+        }
+      },
+      "note": "Volunteers aged 60 and over who walked barefoot on a 10.5 m walkway."
+    }
+  ],
+  "missing": [
+    "Children: no primary source read yet.",
+    "Wheelchair users: only an all-day average at home was found, not a crossing speed, so there is no group.",
+    "Adults under 50 with a printed spread: the study did not open."
+  ]
+}

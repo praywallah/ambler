@@ -1,0 +1,104 @@
+<section class="wrap st-top" aria-labelledby="mT">
+  <h1 id="mT">Street width divided by pace.</h1>
+  <p class="st-lead">That is the whole method. If the walk takes longer than the seconds that are left, the person is still on the road when {{timeUpLower}}. Here is the math for Ruth and a {{widthFt}} ft street.</p>
+</section>
+
+<section class="wrap st-sec" id="example" aria-labelledby="exT">
+  <div class="st-head">
+    <h2 id="exT">Ruth needs more time than she gets.</h2>
+    <p class="st-lead">She puts a foot on the road in the last instant of WALK. Her pace is one example: many women her age walk faster. From then on she has the flashing hand and the steady hand, nothing else.</p>
+  </div>
+  <dl class="st-sum">
+    <div><dt>Flashing hand</dt><dd class="how">{{widthFt}} ft ÷ <span data-m="design">3.5</span> ft/s = <span data-m="raw">…</span> s, rounded up</dd><dd class="val">{{handSec}} s</dd></div>
+    <div><dt>Steady hand after the countdown</dt><dd class="how">an example value, each city sets its own</dd><dd class="val">{{bufferSec}} s</dd></div>
+    <div><dt>Time she has</dt><dd class="how">{{handSec}} s + {{bufferSec}} s</dd><dd class="val">{{leftSec}} s</dd></div>
+    <div><dt>Her pace</dt><dd class="how"><span data-m="mps">…</span> m/s, the average for women 65 and over</dd><dd class="val"><span data-m="fps">{{ruthFps}}</span> ft/s</dd></div>
+    <div><dt>Time she needs</dt><dd class="how">{{widthFt}} ft ÷ <span data-m="fps">{{ruthFps}}</span> ft/s</dd><dd class="val"><span data-m="need">…</span> s</dd></div>
+    <div class="last"><dt>Road left when {{timeUpLower}}</dt><dd class="how">she is {{ruthLateSec}} s late</dd><dd class="val">{{ruthShortFt}} ft</dd></div>
+  </dl>
+</section>
+
+<section class="wrap st-sec st-split" id="crowd" aria-labelledby="crT">
+  <div class="st-text">
+    <h2 id="crT">Then the same math for 100 women.</h2>
+    <p class="st-lead" style="margin-top:24px">Nobody is exactly average. Ambler spreads a group around its published average on a bell curve and asks each person the same question.</p>
+    <p class="st-lead" style="margin-top:16px">To cover {{widthFt}} ft in {{leftSec}} seconds you need <span data-m="must">…</span> ft/s. About {{womenAtEnd}} in 100 women of 65 and over walk slower than that. If they step off as soon as WALK lights, about {{womenAtStart}} in 100 are late. The <a href="#widths">table below</a> has the same numbers for other widths and groups.</p>
+  </div>
+  <figure class="st-crowd" id="crowdFig">
+    <div role="img" aria-label="One hundred modelled women of 65 and over, sorted by walking speed. About {{womenAtEnd}} are too slow to finish in {{leftSec}} seconds."></div>
+    <figcaption>1 square = 1 of 100 modelled women of 65 and over. Orange: still on the road when {{timeUpLower}}. These are not 100 measured people. They come from the average and the spread below.</figcaption>
+  </figure>
+</section>
+
+<section class="wrap st-sec" id="widths" aria-labelledby="wiT">
+  <div class="st-head">
+    <h2 id="wiT">The same math for other widths.</h2>
+    <p class="st-lead">Women of 80 to 89 do better here than women of 65 and over. The first group is people who could walk without an aid. The second comes from a survey of ordinary homes.</p>
+  </div>
+  <div class="st-scroll" id="numTable" tabindex="0" role="region" aria-label="Late share by street width"></div>
+  <p class="st-notes" id="numNote"></p>
+</section>
+
+<section class="wrap st-sec" id="assumptions" aria-labelledby="asT">
+  <div class="st-head">
+    <h2 id="asT">The signal gets the benefit of the doubt.</h2>
+    <p class="st-lead">The example timing and the moment of the first step are the kinder ones. If people are late here, a tighter signal can only leave more of them behind.</p>
+  </div>
+  <ul class="st-src">
+    <li><h3>A more generous signal</h3><div><p>State manuals ask for at least <span data-m="minBuffer">2</span> seconds of steady hand. The example has {{bufferSec}}. The manuals also let it count toward the crossing time, so a flashing hand of {{minHandSec}} s would be enough for {{widthFt}} ft. The example shows {{handSec}} s and adds the steady hand on top. With {{minHandSec}} s, the share of women 65 and over who are late goes from {{womenAtEnd}} to <span data-m="tight">…</span> in 100.</p></div></li>
+    <li><h3>A foot already on the road</h3><div><p>The clock starts with a foot on the road, inside WALK. No second is added for noticing the light or stepping down. Real people need that second, so the real result can only be worse.</p></div></li>
+    <li><h3>One steady pace</h3><div><p>Everybody walks in a straight line and never slows down. Nobody in the model is slower than <span data-m="lo">…</span> or faster than <span data-m="hi">…</span> ft/s.</p></div></li>
+    <li><h3>The slowest people are missing</h3><div><p>The 65 and over groups were timed in private homes in England. 8% of the women and 6% of the men could not do the walking test safely or at all, so their speeds are not in the numbers. The real groups are slower. That makes this estimate mild: with everybody counted, more people would be late.</p></div></li>
+    <li><h3>Two different kinds of groups</h3><div><p>The Rotterdam study left out everybody who needs a walking aid, so its groups are faster than people of that age in general. It matters which group you pick: for <span data-m="otherName">a healthier group</span> the late share is <span data-m="otherLate">…</span> in 100.</p></div></li>
+  </ul>
+</section>
+
+<section class="wrap st-sec st-split" id="spread" aria-labelledby="spT">
+  <div class="st-text">
+    <h2 id="spT">The spread comes from the study’s own table.</h2>
+    <p class="st-lead" style="margin-top:24px">The England study prints no spread, but it prints percentiles. On a bell curve the 5th and the 95th are 3.29 spreads apart. For women 65 and over they are <span data-m="p5">…</span> and <span data-m="p95">…</span> m/s, so one spread is <span data-m="wide">…</span>. The middle half, from <span data-m="p25">…</span> to <span data-m="p75">…</span>, gives <span data-m="narrow">…</span>.</p>
+    <p class="st-lead" style="margin-top:16px">Ambler uses <span data-m="sd">…</span>. The printed percentiles are rounded, so the real figure can lie between <span data-m="sdLo">…</span> and <span data-m="sdHi">…</span>. The table shows what that changes on the {{widthFt}} ft street, stepping off as WALK ends. The other studies print their own spread.</p>
+  </div>
+  <div class="st-scroll st-short" id="spreadTable" tabindex="0" role="region" aria-label="Late share for three spreads"></div>
+</section>
+
+<section class="wrap st-sec st-split" id="not-shown" aria-labelledby="nsT">
+  <h2 id="nsT">What the numbers can’t show you.</h2>
+  <ul class="st-list">
+    <li><b>It does not tell you when to cross.</b> It is for a talk with your city about the signal, and the city may decide to change nothing. On the street, trust your eyes and the sign.</li>
+    <li><b>Some people and some crossings are not covered.</b> There is no number for children or for people who use a wheelchair. A crossing with an island in the middle, a push button or a sensor can be timed in another way.</li>
+    <li><b>You can’t see the end of the signal from the curb.</b> The steady hand holds cross traffic for a few seconds, and nothing on the sign counts them. Ambler takes {{bufferSec}} seconds. The city knows the real figure.</li>
+    <li><b>A single timing can be off.</b> A person can have a slow day, and one signal cycle can differ from the next. So the check takes up to three tries of each and uses the middle one.</li>
+    <li><b>Many women of 81 walk faster than Ruth.</b> Some younger people walk slower. She stands for one pace, not for her age.</li>
+    <li><b>The cane and walker speeds come from people of 90 and over.</b> They belong to one US health system. Younger people with a cane may be faster.</li>
+    <li><b>Being late here does not mean being hit by a car.</b> It means still being on the road when {{timeUpLower}}. Ambler says nothing about crashes.</li>
+  </ul>
+</section>
+
+<section class="wrap st-sec" id="sources" aria-labelledby="soT">
+  <div class="st-head">
+    <h2 id="soT">Every number from outside has a line you can check.</h2>
+    <p class="st-lead">Quotation marks mean copied word for word. The national signal manual would not open when this was checked, so its rules are quoted from the Indiana and Wisconsin copies.</p>
+  </div>
+  <ul class="st-src" id="sourceList"></ul>
+  <ul class="st-src">
+    <li><div><h3>Women and men, 85 and over, Japan</h3><p>Volunteers who walked barefoot without a cane and were independent in daily life, so faster than people of that age in general. Average and spread in m/s.</p></div><div><blockquote>Table 3, women, gait speed, m/s, ≥85 (n=48): 1.06 ± 0.22</blockquote><blockquote>Table 2, men, gait speed, m/s, ≥85 (n=44): 1.08 ± 0.23</blockquote><p><a href="https://doi.org/10.2147/CIA.S213216">Kawai et al., 2019, Clinical Interventions in Aging</a></p></div></li>
+    <li><div><h3>Women and men, 76 and over, 2021 study</h3><p>Volunteers who walked barefoot on a 10.5 m walkway. Average and spread in m/s.</p></div><div><blockquote>Table 1, gait speed (m/s), ≥ 76 years, women: 0.98 (0.30)</blockquote><blockquote>Table 1, gait speed (m/s), ≥ 76 years, men: 1.10 (0.23)</blockquote><p><a href="https://doi.org/10.2147/CIA.S290071">Normative Data for Gait Speed and Height Norm Speed, 2021, Clinical Interventions in Aging</a></p></div></li>
+  </ul>
+</section>
+
+<section class="wrap st-sec st-split" id="checks" aria-labelledby="chT">
+  <h2 id="chT">The math holds up. No street has tested it yet.</h2>
+  <ul class="st-list st-plain">
+    <li>The {{widthFt}} ft example was worked out by hand. Every late share in the chart was recalculated in a separate program. They match.</li>
+    <li>The formula was compared with 200,000 simulated walkers. The late shares agree to within half a person in 100.</li>
+    <li>More seconds never leave more people on the road, and a wider street never leaves fewer for the same seconds. This is tested for every group, up to 300 ft.</li>
+    <li>Wrong input gets a plain message, never a made-up number.</li>
+    <li><b>Nobody has compared Ambler with people on a real crosswalk.</b> Until somebody does, it is a reason to ask the city to look, not a finding.</li>
+  </ul>
+</section>
+
+<section class="st-final wrap" aria-labelledby="mfT">
+  <h2 id="mfT">Try it with your own seconds.</h2>
+  <p><a class="pill main" href="index.html#check">Check your crosswalk</a></p>
+</section>

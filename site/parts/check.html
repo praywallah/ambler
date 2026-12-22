@@ -1,0 +1,112 @@
+<section class="check" id="check" aria-labelledby="ck-title">
+  <div class="wrap">
+    <h2 id="ck-title">Check your crosswalk.</h2>
+    <noscript><p class="ck-nojs">To time your crosswalk and draft the letter, turn on JavaScript.</p></noscript>
+
+    <div class="ck-split is-part" id="ck-split" hidden>
+      <div class="ck-steps" id="ck-steps">
+        <div class="ck-prog">
+          <button type="button" data-to="signal"><i>1</i>Signal</button>
+          <button type="button" data-to="street"><i>2</i>Street</button>
+          <button type="button" data-to="person"><i>3</i>Person</button>
+        </div>
+
+        <section id="ck-signal">
+          <h3 class="sr" tabindex="-1">Step 1 of 3, the signal</h3>
+          <div class="ck-timer" id="ck-t1" data-mode="watch">
+            <button type="button" class="ck-tap">
+              <span class="ck-led" aria-hidden="true"><canvas></canvas></span>
+              <span class="ck-say"><span class="ck-do">Tap when WALK lights up</span><span class="ck-clock" aria-hidden="true"></span></span>
+            </button>
+            <p class="ck-note" role="status"></p>
+          </div>
+          <div class="ck-fields" data-mode="type" hidden>
+            <label for="ck-walk"><span>WALK, seconds</span><input id="ck-walk" data-k="walkSec" inputmode="decimal" autocomplete="off" aria-describedby="ck-e1"></label>
+            <label for="ck-hand"><span>Flashing hand, seconds</span><input id="ck-hand" data-k="handSec" inputmode="decimal" autocomplete="off" aria-describedby="ck-e1"></label>
+          </div>
+          <p class="ck-err" id="ck-e1" role="alert"></p>
+          <button type="button" class="pill main ck-next">Next</button>
+          <p class="ck-quiet ck-redo"><button type="button" class="ck-link ck-undo" hidden>Undo last tap</button><button type="button" class="ck-link ck-again" hidden>Time it again</button></p>
+          <p class="ck-quiet ck-ways"><span>Stay on the sidewalk.</span><button type="button" class="ck-link" data-way="type">Type the seconds</button><button type="button" class="ck-link" data-way="watch" hidden>Use the stopwatch</button></p>
+        </section>
+
+        <section id="ck-street" hidden>
+          <h3 class="sr" tabindex="-1">Step 2 of 3, the street</h3>
+          <label class="ck-big" for="ck-width"><span>Curb to curb, ft</span><input id="ck-width" data-k="widthFt" inputmode="decimal" autocomplete="off" aria-describedby="ck-e2 ck-lanehelp"></label>
+          <p class="ck-err" id="ck-e2" role="alert"></p>
+          <button type="button" class="pill main ck-next">Next</button>
+          <p class="ck-quiet ck-lanes"><span>Or count lanes:</span><button type="button" class="ck-link" data-lanes="2">2</button><button type="button" class="ck-link" data-lanes="3">3</button><button type="button" class="ck-link" data-lanes="4">4</button><button type="button" class="ck-link" data-lanes="5">5</button><button type="button" class="ck-link" data-lanes="6">6</button></p>
+          <p class="ck-note" id="ck-lanehelp" role="status"></p>
+        </section>
+
+        <section id="ck-person" hidden>
+          <h3 class="sr" tabindex="-1">Step 3 of 3, the person</h3>
+          <div data-mode="watch type">
+            <p class="ck-safe">Mark 20 ft on a sidewalk, never the road.</p>
+            <label class="ck-line" for="ck-who"><span>Who walks?</span><input id="ck-who" maxlength="24" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Mom"></label>
+          </div>
+          <div class="ck-timer" id="ck-t2" data-mode="watch">
+            <button type="button" class="ck-tap">
+              <span class="ck-led" aria-hidden="true"><canvas></canvas></span>
+              <span class="ck-say"><span class="ck-do">Tap at the first mark</span><span class="ck-clock" aria-hidden="true"></span></span>
+            </button>
+            <p class="ck-note" role="status"></p>
+          </div>
+          <div class="ck-fields" data-mode="type" hidden>
+            <label for="ck-feet"><span>Distance, ft</span><input id="ck-feet" value="20" inputmode="decimal" autocomplete="off" aria-describedby="ck-e3"></label>
+            <label for="ck-secs"><span>Seconds</span><input id="ck-secs" inputmode="decimal" autocomplete="off" aria-describedby="ck-e3"></label>
+          </div>
+          <label class="ck-big" for="ck-other" data-mode="group" hidden><span>Published average</span><select id="ck-other"><option value="">Choose a group</option></select></label>
+          <p class="ck-err" id="ck-e3" role="alert"></p>
+          <button type="button" class="pill main ck-next">See the answer</button>
+          <p class="ck-quiet ck-redo"><button type="button" class="ck-link ck-undo" hidden>Undo last tap</button><button type="button" class="ck-link ck-again" hidden>Time it again</button></p>
+          <p class="ck-quiet ck-ways"><button type="button" class="ck-link" data-way="type">Type the seconds</button><button type="button" class="ck-link" data-way="watch" hidden>Use the stopwatch</button><button type="button" class="ck-link" data-way="group">Use an average</button></p>
+        </section>
+      </div>
+
+      <div class="ck-answer" id="ck-answer" aria-labelledby="ck-said" role="region" tabindex="-1">
+        <p class="ck-err" id="ck-notice" role="status"></p>
+        <p class="ck-quiet ck-top"><span id="ck-which"></span><button type="button" class="ck-link" id="ck-change">Change</button></p>
+        <div class="ck-road" id="ck-road" aria-hidden="true">
+          <canvas id="ck-canvas"></canvas>
+          <p class="tag" id="ck-tagyou"></p>
+          <p class="tag hot" id="ck-taggap"></p>
+        </div>
+        <p class="ck-said" id="ck-said"></p>
+        <div class="ck-when">
+          <div class="ck-bar" id="ck-bar"><input type="range" id="ck-step" aria-label="Start of the crossing, seconds after WALK lights" min="0" step="0.1"></div>
+          <p class="ck-keys"><span class="k-walk"></span><span class="k-late">too late to finish</span><span class="k-hand"></span><span class="k-buf"></span></p>
+        </div>
+        <dl class="ck-facts" id="ck-facts"></dl>
+        <div class="ck-go">
+          <button type="button" class="pill thin" id="ck-cross">Play it full size</button>
+          <button type="button" class="ck-link" id="ck-link">Copy the link</button>
+        </div>
+        <p class="ck-note" id="ck-linknote" role="status"></p>
+        <p class="ck-sub" id="ck-sub"></p>
+        <p class="sr" id="ck-live" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="ck-letter" id="ck-letter" hidden>
+      <div class="ck-lside">
+        <h3 id="ck-lh"></h3>
+        <button type="button" class="ck-link" id="ck-anyway" hidden>Write one anyway</button>
+        <div class="ck-go" id="ck-lgo">
+          <button type="button" class="pill main" id="ck-copy">Copy the letter</button>
+          <button type="button" class="pill thin" id="ck-save">Download</button>
+          <button type="button" class="pill thin" id="ck-print">Print</button>
+        </div>
+        <p class="ck-note" id="ck-copynote" role="status"></p>
+      </div>
+      <div class="ck-sheet" id="ck-sheet">
+        <div class="ck-blanks">
+          <label for="ck-lstreet"><span>Corner</span><input id="ck-lstreet" data-d="street" maxlength="80" autocomplete="off" placeholder="Alder St and Example Ave"></label>
+          <label for="ck-lwhen"><span>Day</span><input id="ck-lwhen" data-d="observedAt" maxlength="60" autocomplete="off" placeholder="Dec 22, 5:40 PM"></label>
+        </div>
+        <div class="ck-paper" id="ck-paper" role="group" aria-label="Draft of the letter"></div>
+        <button type="button" class="pill thin" id="ck-whole" aria-expanded="false" aria-controls="ck-paper">Read the whole letter</button>
+      </div>
+    </div>
+  </div>
+</section>

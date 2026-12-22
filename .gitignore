@@ -1,0 +1,10 @@
+node_modules/
+dist/
+video/
+docs/private/
+specs/
+design/
+.env*
+
+# Zodiak is free to use on a site but not ours to hand out: npm run fonts downloads it
+site/fonts/Zodiak.woff2

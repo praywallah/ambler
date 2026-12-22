@@ -1,0 +1,24 @@
+<section class="hero" id="top" aria-labelledby="heroT">
+  <div class="stage" id="stage">
+    <canvas id="road" aria-hidden="true"></canvas>
+    <div class="led" id="led" aria-hidden="true"><canvas id="signal"></canvas></div>
+    <p class="tag" id="tGap" hidden></p>
+    <p class="tag" id="tGhost" hidden></p>
+    <p class="tag" id="tYou" hidden></p>
+    <div id="scrub" class="scrub" role="slider" tabindex="0" aria-label="Move the walker along the crossing" aria-valuemin="0" aria-valuemax="{{widthFt}}" aria-valuenow="0"></div>
+    <noscript><img class="still" src="crossing.png" width="1440" height="428" alt="A {{widthFt}} ft crosswalk from above. Footprints cross it, turn orange, and stop {{ruthShortFt}} ft before the far curb."></noscript>
+  </div>
+  <div class="words" id="words">
+    <div class="intro">
+      <h1 id="heroT">WALK never says how fast.</h1>
+      <p class="lead">Does your crosswalk give enough time?</p>
+    </div>
+    <div class="now">
+      <p class="big" id="nowBig"></p>
+      <p class="small" id="nowSmall"></p>
+    </div>
+    <button type="button" class="pill main" id="go">Cross the street</button>
+    <p class="note" id="note">Ruth is fictional. An estimate, not a measurement.</p>
+  </div>
+  <p class="sr" id="live" aria-live="polite"></p>
+</section>

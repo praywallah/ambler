@@ -1,0 +1,498 @@
+[
+  {
+    "id": "mutcd-federal-11",
+    "claim": "Federal text of Section 4I.06",
+    "value": null,
+    "unit": null,
+    "population": null,
+    "quote": null,
+    "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf",
+    "page": null,
+    "checkedOn": "2026-12-22",
+    "status": "not-opened",
+    "note": "Connection timed out from this server, with curl and with the web reader."
+  },
+  {
+    "id": "mutcd-federal-11-dr",
+    "claim": "Federal text of Section 4I.06",
+    "value": null,
+    "unit": null,
+    "population": null,
+    "quote": null,
+    "url": "https://mutcd-dr.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf",
+    "page": null,
+    "checkedOn": "2026-12-22",
+    "status": "not-opened",
+    "note": "Connection timed out from this server, with curl and with the web reader."
+  },
+  {
+    "id": "mutcd-federal-11-r1",
+    "claim": "Federal text of Section 4I.06",
+    "value": null,
+    "unit": null,
+    "population": null,
+    "quote": null,
+    "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/part4r1.pdf",
+    "page": null,
+    "checkedOn": "2026-12-22",
+    "status": "not-opened",
+    "note": "Connection timed out from this server, with curl and with the web reader."
+  },
+  {
+    "id": "clearance-speed",
+    "claim": "Pedestrian clearance time: design walking speed",
+    "value": 3.5,
+    "unit": "ft/s",
+    "population": "design pedestrian, not a measured group",
+    "quote": "Except as provided in Paragraph 8 of this Section, the pedestrian clearance time should be sufficient to allow a pedestrian crossing in the crosswalk who left the curb or edge of pavement at the end of the WALKING PERSON (symbolizing WALK) signal indication to travel at a walking speed of 3.5 feet per second to at least the far side of the traveled way or to a median of sufficient width for pedestrians to wait.",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 724, Wisconsin p. 91, Section 4I.06 paragraph 07 (Guidance)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Checked word for word in two state manuals that adopt the 11th Edition: Indiana (Dec 2025) and Wisconsin (https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf). The federal file did not open."
+  },
+  {
+    "id": "slower-speed",
+    "claim": "A slower speed should be considered where slower walkers or wheelchair users routinely cross",
+    "value": null,
+    "unit": null,
+    "population": "people slower than 3.5 ft/s and wheelchair users",
+    "quote": "Where pedestrians who walk slower than 3.5 feet per second, or pedestrians who use wheelchairs, routinely use the crosswalk, a walking speed of less than 3.5 feet per second should be considered in determining the pedestrian clearance time.",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 725, Wisconsin p. 91, Section 4I.06 paragraph 10 (Guidance)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Checked word for word in two state manuals that adopt the 11th Edition: Indiana (Dec 2025) and Wisconsin (https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf). The federal file did not open."
+  },
+  {
+    "id": "walk-min",
+    "claim": "Minimum WALK",
+    "value": 7,
+    "unit": "s",
+    "population": null,
+    "quote": "Except as provided in Paragraph 12 of this Section, the walk interval should be at least 7 seconds in length so that pedestrians will have adequate opportunity to leave the curb or shoulder before the pedestrian clearance time begins.",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 725, Wisconsin p. 92, Section 4I.06 paragraph 11 (Guidance)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Checked word for word in two state manuals that adopt the 11th Edition: Indiana (Dec 2025) and Wisconsin (https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf). The federal file did not open. The word is 'should', not 'shall'."
+  },
+  {
+    "id": "walk-min-short",
+    "claim": "Shorter WALK allowed",
+    "value": 4,
+    "unit": "s",
+    "population": null,
+    "quote": "If pedestrian volumes and characteristics do not require a 7-second walk interval, walk intervals as short as 4 seconds may be used.",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 725, Wisconsin p. 92, Section 4I.06 paragraph 12 (Option)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Checked word for word in two state manuals that adopt the 11th Edition: Indiana (Dec 2025) and Wisconsin (https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf). The federal file did not open."
+  },
+  {
+    "id": "buffer-min",
+    "claim": "Minimum buffer (steady hand), current 11th Edition wording",
+    "value": 2,
+    "unit": "s",
+    "population": null,
+    "quote": "Following the pedestrian change interval, a buffer interval consisting of a steady UPRAISED HAND (symbolizing DONT WALK) signal indication shall be displayed for at least 2 seconds prior to the release of any conflicting vehicular movement.",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 723, Wisconsin p. 90, Section 4I.06 paragraph 04 (Standard)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Checked word for word in two state manuals that adopt the 11th Edition: Indiana (Dec 2025) and Wisconsin (https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf). The federal file did not open. The 2 seconds are the length of the buffer itself: steady hand before conflicting traffic may be released. It is not an extra 2 s after a 3 s buffer."
+  },
+  {
+    "id": "buffer-min-2009",
+    "claim": "Minimum buffer in the older 2009 Edition",
+    "value": 3,
+    "unit": "s",
+    "population": null,
+    "quote": "New requirement in the 2009 MUTCD that the pedestrian change interval shall not extend into the red clearance interval and shall be followed by a buffer interval of at least 3 seconds (see Paragraph 4).",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2012-05-14/html/2012-11710.htm",
+    "page": "Compliance table, row 4E.06",
+    "checkedOn": "2026-12-22",
+    "status": "read-original",
+    "note": "Older edition. Federal Register 2012 summary of the 2009 rule, not the text of the section. Do not present 3 s as the current minimum."
+  },
+  {
+    "id": "change-plus-buffer",
+    "claim": "Flashing hand plus buffer must cover the calculated clearance time",
+    "value": null,
+    "unit": null,
+    "population": null,
+    "quote": "The sum of the time of the pedestrian change interval and the buffer interval shall not be less than the calculated pedestrian clearance time (see Paragraphs 7 through 16 of this Section).",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 723, Wisconsin p. 90, Section 4I.06 paragraph 04 (Standard)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Checked word for word in two state manuals that adopt the 11th Edition: Indiana (Dec 2025) and Wisconsin (https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf). The federal file did not open."
+  },
+  {
+    "id": "buffer-counts",
+    "claim": "The buffer may be counted toward the clearance time",
+    "value": null,
+    "unit": null,
+    "population": null,
+    "quote": "The Buffer Interval, which shall always be provided and displayed, may be used to help satisfy the calculated pedestrian clearance time, or may begin after the calculated pedestrian clearance time has ended.",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 724, Figure 4I-4, note ***",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Read only in the Indiana copy. In the Wisconsin file the figure text could not be extracted."
+  },
+  {
+    "id": "green-may-extend",
+    "claim": "The parallel green may last beyond the buffer, so cross traffic does not always start then",
+    "value": null,
+    "unit": null,
+    "population": null,
+    "quote": "Associated Green Interval extends beyond end of Buffer Interval",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 724, Figure 4I-4",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Read only in the Indiana copy. See also paragraph 25 of the section."
+  },
+  {
+    "id": "conflicting-red",
+    "claim": "Which traffic is held while WALK and the flashing hand are on",
+    "value": null,
+    "unit": null,
+    "population": null,
+    "quote": "a steady red signal indication shall be shown to any conflicting vehicular movement that is approaching the intersection or midblock location perpendicular or nearly perpendicular to the crosswalk.",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 722, Wisconsin p. 89, Section 4I.06 paragraph 02 (Standard)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Checked word for word in two state manuals that adopt the 11th Edition: Indiana (Dec 2025) and Wisconsin (https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf). The federal file did not open. Turning traffic from the parallel street is not covered by this sentence."
+  },
+  {
+    "id": "total-speed",
+    "claim": "WALK plus clearance time: second check",
+    "value": 3,
+    "unit": "ft/s",
+    "population": "design pedestrian starting at the detector, or 6 ft behind the curb if there is none",
+    "quote": "The total of the walk interval and pedestrian clearance time should be sufficient to allow a pedestrian crossing in the crosswalk who left the pedestrian detector (or, if no pedestrian detector is present, a location 6 feet behind the face of the curb or 6 feet behind the edge of the pavement) at the beginning of the WALKING PERSON (symbolizing WALK) signal indication to travel at a walking speed of 3 feet per second to the far side of the traveled way being crossed or to the median if a two-stage pedestrian crossing sequence is used. Any additional time that is required to satisfy the conditions of this paragraph should be added to the walk interval.",
+    "url": "https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf?language_id=1",
+    "page": "Indiana p. 725, Wisconsin p. 92, Section 4I.06 paragraph 14 (Guidance)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Checked word for word in two state manuals that adopt the 11th Edition: Indiana (Dec 2025) and Wisconsin (https://www.wisconsindot.gov/dtsdManuals/traffic-ops/manuals-and-standards/wmutcd/wmutcd-ch04.pdf). The federal file did not open."
+  },
+  {
+    "id": "asher-women-65",
+    "claim": "Walking speed, women 65+",
+    "value": {
+      "mean": 0.8,
+      "p5": 0.3,
+      "p25": 0.6,
+      "p50": 0.8,
+      "p75": 1.0,
+      "p95": 1.3
+    },
+    "unit": "m/s",
+    "population": "Women 65+, England, private households, Health Survey for England 2005; normal pace over 8 feet at home; only people who did the test",
+    "quote": "Women Unable to do test a (%) 5 5 7 14 17 8 Walking speed <1.2 m/s (%) 82 84 89 84 83 85 Total Walking impaired a (%) 87 89 96 98 100 93 Walking speed (metres/second) b Mean (SE) 0.9 (0.02) 0.9 (0.01) 0.8 (0.02) 0.7 (0.02) 0.5 (0.02) 0.8 (0.01) 5th centile 0.4 0.4 0.3 0.3 0.2 0.3 25th centile 0.7 0.7 0.5 0.4 0.4 0.6 50th centile 0.9 0.9 0.8 0.7 0.5 0.8 75th centile 1.1 1.1 0.9 0.9 0.7 1.0 95th centile 1.4 1.3 1.2 1.1 1.0 1.3",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf",
+    "page": "manuscript p. 5, Table 1; columns 65-69, 70-74, 75-79, 80-84, 85+, all 65+",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Author manuscript; the journal page answered 403. No SD is printed: the brackets are standard errors. SD worked out by us from the centiles: about 0.30 m/s ((1.3-0.3)/3.29 = 0.30; (1.0-0.6)/1.349 = 0.30). Centiles are printed to 0.1 m/s. Unable or unsafe to do the test and not in these speeds: 8%."
+  },
+  {
+    "id": "asher-men-65",
+    "claim": "Walking speed, men 65+",
+    "value": {
+      "mean": 0.9,
+      "p5": 0.4,
+      "p25": 0.7,
+      "p50": 0.9,
+      "p75": 1.1,
+      "p95": 1.4
+    },
+    "unit": "m/s",
+    "population": "Men 65+, England, private households, Health Survey for England 2005; normal pace over 8 feet at home; only people who did the test",
+    "quote": "5th centile 0.5 0.5 0.4 0.3 0.4 0.4 25th centile 0.8 0.8 0.7 0.6 0.5 0.7 50th centile 1.0 0.9 0.9 0.8 0.7 0.9 75th centile 1.2 1.1 1.1 1.0 0.9 1.1 95th centile 1.4 1.4 1.4 1.3 1.1 1.4",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf",
+    "page": "manuscript p. 5, Table 1; columns 65-69, 70-74, 75-79, 80-84, 85+, all 65+",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Author manuscript; the journal page answered 403. No SD is printed: the brackets are standard errors. SD worked out by us from the centiles: about 0.30 m/s ((1.4-0.4)/3.29 = 0.30; (1.1-0.7)/1.349 = 0.30). Centiles are printed to 0.1 m/s. Unable or unsafe to do the test and not in these speeds: 6%."
+  },
+  {
+    "id": "asher-women-80-84",
+    "claim": "Walking speed, women 80 to 84",
+    "value": {
+      "mean": 0.7,
+      "p5": 0.3,
+      "p25": 0.4,
+      "p50": 0.7,
+      "p75": 0.9,
+      "p95": 1.1
+    },
+    "unit": "m/s",
+    "population": "Women 80 to 84, England, private households, Health Survey for England 2005; normal pace over 8 feet at home; only people who did the test",
+    "quote": "Women Unable to do test a (%) 5 5 7 14 17 8 Walking speed <1.2 m/s (%) 82 84 89 84 83 85 Total Walking impaired a (%) 87 89 96 98 100 93 Walking speed (metres/second) b Mean (SE) 0.9 (0.02) 0.9 (0.01) 0.8 (0.02) 0.7 (0.02) 0.5 (0.02) 0.8 (0.01) 5th centile 0.4 0.4 0.3 0.3 0.2 0.3 25th centile 0.7 0.7 0.5 0.4 0.4 0.6 50th centile 0.9 0.9 0.8 0.7 0.5 0.8 75th centile 1.1 1.1 0.9 0.9 0.7 1.0 95th centile 1.4 1.3 1.2 1.1 1.0 1.3",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf",
+    "page": "manuscript p. 5, Table 1; columns 65-69, 70-74, 75-79, 80-84, 85+, all 65+",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Author manuscript; the journal page answered 403. No SD is printed: the brackets are standard errors. SD worked out by us from the centiles: 0.24 to 0.37 m/s, the two ways disagree, so use the centiles. Centiles are printed to 0.1 m/s. Unable or unsafe to do the test and not in these speeds: 14%."
+  },
+  {
+    "id": "asher-women-85",
+    "claim": "Walking speed, women 85+",
+    "value": {
+      "mean": 0.5,
+      "p5": 0.2,
+      "p25": 0.4,
+      "p50": 0.5,
+      "p75": 0.7,
+      "p95": 1.0
+    },
+    "unit": "m/s",
+    "population": "Women 85+, England, private households, Health Survey for England 2005; normal pace over 8 feet at home; only people who did the test",
+    "quote": "Women Unable to do test a (%) 5 5 7 14 17 8 Walking speed <1.2 m/s (%) 82 84 89 84 83 85 Total Walking impaired a (%) 87 89 96 98 100 93 Walking speed (metres/second) b Mean (SE) 0.9 (0.02) 0.9 (0.01) 0.8 (0.02) 0.7 (0.02) 0.5 (0.02) 0.8 (0.01) 5th centile 0.4 0.4 0.3 0.3 0.2 0.3 25th centile 0.7 0.7 0.5 0.4 0.4 0.6 50th centile 0.9 0.9 0.8 0.7 0.5 0.8 75th centile 1.1 1.1 0.9 0.9 0.7 1.0 95th centile 1.4 1.3 1.2 1.1 1.0 1.3",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf",
+    "page": "manuscript p. 5, Table 1; columns 65-69, 70-74, 75-79, 80-84, 85+, all 65+",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Author manuscript; the journal page answered 403. No SD is printed: the brackets are standard errors. SD worked out by us from the centiles: 0.22 to 0.24 m/s. Centiles are printed to 0.1 m/s. Unable or unsafe to do the test and not in these speeds: 17%."
+  },
+  {
+    "id": "asher-method",
+    "claim": "SD was calculated by the authors but the table prints centiles and SE",
+    "value": null,
+    "unit": null,
+    "population": "Asher 2012",
+    "quote": "Median, mean and standard deviation of walking speed, and the proportion of participants with a walking speed <1.2m/s were calculated.",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/1360042/1/Most_older_pedestrians_AandA_postprint_VERSION_A.pdf",
+    "page": "manuscript p. 2",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy"
+  },
+  {
+    "id": "rotterdam-men-80",
+    "claim": "Usual walking speed, men 80 to 89",
+    "value": {
+      "mean": 1.02,
+      "sd": 0.2,
+      "n": 231
+    },
+    "unit": "m/s",
+    "population": "Men 80 to 89, Rotterdam Study, 2009 to 2016; indoor walkway, first and last steps not timed; people who needed a walking aid were left out",
+    "quote": "80–89 231 1.02 (0.20) 282 0.98 (0.21)",
+    "url": "https://pure.rug.nl/ws/portalfiles/portal/198987579/Gait_speed_reference_values_in_community_dwelling_older_adults_Cross_sectional_analysis_from_the_Rotterdam_Study.pdf",
+    "page": "PDF p. 5, article p. 4, Table 3 (columns: men N, men speed, women N, women speed)",
+    "checkedOn": "2026-12-22",
+    "status": "read-original"
+  },
+  {
+    "id": "rotterdam-women-80",
+    "claim": "Usual walking speed, women 80 to 89",
+    "value": {
+      "mean": 0.98,
+      "sd": 0.21,
+      "n": 282
+    },
+    "unit": "m/s",
+    "population": "Women 80 to 89, Rotterdam Study, 2009 to 2016; indoor walkway, first and last steps not timed; people who needed a walking aid were left out",
+    "quote": "80–89 231 1.02 (0.20) 282 0.98 (0.21)",
+    "url": "https://pure.rug.nl/ws/portalfiles/portal/198987579/Gait_speed_reference_values_in_community_dwelling_older_adults_Cross_sectional_analysis_from_the_Rotterdam_Study.pdf",
+    "page": "PDF p. 5, article p. 4, Table 3 (columns: men N, men speed, women N, women speed)",
+    "checkedOn": "2026-12-22",
+    "status": "read-original"
+  },
+  {
+    "id": "rotterdam-men-50",
+    "claim": "Usual walking speed, men 50 to 59",
+    "value": {
+      "mean": 1.31,
+      "sd": 0.16,
+      "n": 501
+    },
+    "unit": "m/s",
+    "population": "Men 50 to 59, Rotterdam Study, 2009 to 2016; indoor walkway, first and last steps not timed; people who needed a walking aid were left out",
+    "quote": "50–59 501 1.31 (0.16) 651 1.26 (0.17)",
+    "url": "https://pure.rug.nl/ws/portalfiles/portal/198987579/Gait_speed_reference_values_in_community_dwelling_older_adults_Cross_sectional_analysis_from_the_Rotterdam_Study.pdf",
+    "page": "PDF p. 5, article p. 4, Table 3 (columns: men N, men speed, women N, women speed)",
+    "checkedOn": "2026-12-22",
+    "status": "read-original"
+  },
+  {
+    "id": "rotterdam-women-50",
+    "claim": "Usual walking speed, women 50 to 59",
+    "value": {
+      "mean": 1.26,
+      "sd": 0.17,
+      "n": 651
+    },
+    "unit": "m/s",
+    "population": "Women 50 to 59, Rotterdam Study, 2009 to 2016; indoor walkway, first and last steps not timed; people who needed a walking aid were left out",
+    "quote": "50–59 501 1.31 (0.16) 651 1.26 (0.17)",
+    "url": "https://pure.rug.nl/ws/portalfiles/portal/198987579/Gait_speed_reference_values_in_community_dwelling_older_adults_Cross_sectional_analysis_from_the_Rotterdam_Study.pdf",
+    "page": "PDF p. 5, article p. 4, Table 3 (columns: men N, men speed, women N, women speed)",
+    "checkedOn": "2026-12-22",
+    "status": "read-original"
+  },
+  {
+    "id": "rotterdam-no-aid",
+    "claim": "The study left out people who need a walking aid",
+    "value": null,
+    "unit": null,
+    "population": "Rotterdam Study",
+    "quote": "could walk without use of a walking aid were eligible for gait assessment.",
+    "url": "https://pure.rug.nl/ws/portalfiles/portal/198987579/Gait_speed_reference_values_in_community_dwelling_older_adults_Cross_sectional_analysis_from_the_Rotterdam_Study.pdf",
+    "page": "PDF p. 3, article p. 2",
+    "checkedOn": "2026-12-22",
+    "status": "read-original"
+  },
+  {
+    "id": "cane-women-90",
+    "claim": "Usual walking speed, women 90+ using a cane",
+    "value": {
+      "mean": 0.43,
+      "sd": 0.16,
+      "n": 45
+    },
+    "unit": "m/s",
+    "population": "Women 90+ using a cane, LifeAfter90, members of a US health system, no dementia diagnosis; usual pace over 4 m from a standing start",
+    "quote": "Cane (all ages) 45 0.43 (0.16)",
+    "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+    "page": "PDF p. 8, article p. 7, Table 2",
+    "checkedOn": "2026-12-22",
+    "status": "read-original",
+    "note": "The 2025 erratum (https://escholarship.org/content/qt5657r8np/qt5657r8np.pdf) was read: it corrects Table 1 only, not these speeds."
+  },
+  {
+    "id": "cane-men-90",
+    "claim": "Usual walking speed, men 90+ using a cane",
+    "value": {
+      "mean": 0.44,
+      "sd": 0.15,
+      "n": 25
+    },
+    "unit": "m/s",
+    "population": "Men 90+ using a cane, LifeAfter90, members of a US health system, no dementia diagnosis; usual pace over 4 m from a standing start",
+    "quote": "Cane (all ages) 25 0.44 (0.15)",
+    "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+    "page": "PDF p. 8, article p. 7, Table 2",
+    "checkedOn": "2026-12-22",
+    "status": "read-original",
+    "note": "The 2025 erratum (https://escholarship.org/content/qt5657r8np/qt5657r8np.pdf) was read: it corrects Table 1 only, not these speeds."
+  },
+  {
+    "id": "walker-women-90",
+    "claim": "Usual walking speed, women 90+ using a walker",
+    "value": {
+      "mean": 0.36,
+      "sd": 0.15,
+      "n": 96
+    },
+    "unit": "m/s",
+    "population": "Women 90+ using a walker, LifeAfter90, members of a US health system, no dementia diagnosis; usual pace over 4 m from a standing start",
+    "quote": "Walker (all ages) 96 0.36 (0.15)",
+    "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+    "page": "PDF p. 8, article p. 7, Table 2",
+    "checkedOn": "2026-12-22",
+    "status": "read-original",
+    "note": "The 2025 erratum (https://escholarship.org/content/qt5657r8np/qt5657r8np.pdf) was read: it corrects Table 1 only, not these speeds."
+  },
+  {
+    "id": "walker-men-90",
+    "claim": "Usual walking speed, men 90+ using a walker",
+    "value": {
+      "mean": 0.41,
+      "sd": 0.2,
+      "n": 37
+    },
+    "unit": "m/s",
+    "population": "Men 90+ using a walker, LifeAfter90, members of a US health system, no dementia diagnosis; usual pace over 4 m from a standing start",
+    "quote": "Walker (all ages) 37 0.41 (0.20)",
+    "url": "https://escholarship.org/content/qt8507g1nx/qt8507g1nx.pdf",
+    "page": "PDF p. 8, article p. 7, Table 2",
+    "checkedOn": "2026-12-22",
+    "status": "read-original",
+    "note": "The 2025 erratum (https://escholarship.org/content/qt5657r8np/qt5657r8np.pdf) was read: it corrects Table 1 only, not these speeds."
+  },
+  {
+    "id": "wheelchair",
+    "claim": "Manual wheelchair, average speed of everyday movement",
+    "value": {
+      "mean": 0.79,
+      "sd": 0.19,
+      "n": 52
+    },
+    "unit": "m/s",
+    "population": "52 manual wheelchair users, data logger on the chair for 13 or 20 days at home",
+    "quote": "We found that they traveled a mean +/- standard deviation of 2,457.0 +/- 1,195.7 m/d at a speed of 0.79 +/- 0.19 m/s for 8.3 +/- 3.3 h/d while using their primary wheelchair in the home environment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18247253/",
+    "page": "abstract, read through Europe PMC (MED 18247253)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "Everyday average, not a street crossing speed. Table 4 of the paper was not opened."
+  },
+  {
+    "id": "mckay-40-49",
+    "claim": "Walking speed at 40 to 49 (claimed: men 1.335 +/- 0.167, women 1.338 +/- 0.147)",
+    "value": null,
+    "unit": "m/s",
+    "population": "1000 Norms Project, healthy people, barefoot",
+    "quote": null,
+    "url": "https://hull-repository.worktribe.com/output/453988",
+    "page": null,
+    "checkedOn": "2026-12-22",
+    "status": "not-opened",
+    "note": "403 from the Hull repository. Only the abstract was read (doi 10.1016/j.gaitpost.2017.07.004) and it prints no speeds. Do not use the claimed numbers."
+  },
+  {
+    "id": "bohannon-range",
+    "claim": "Average speed, men 40 to 49 and women 80 to 99",
+    "value": {
+      "men40to49": 1.434,
+      "women80to99": 0.943
+    },
+    "unit": "m/s",
+    "population": "healthy people, 41 studies",
+    "quote": "The gait speed was homogeneous within strata and ranged from a mean of 143.4 cm/second for men aged 40 to 49 years to a mean of 94.3 cm/second for women aged 80 to 99 years.",
+    "url": "https://europepmc.org/article/MED/21820535",
+    "page": "abstract",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy",
+    "note": "The abstract gives no SD."
+  },
+  {
+    "id": "vietnam-80",
+    "claim": "Usual walking speed at 80+",
+    "value": {
+      "mean": 0.83,
+      "sd": 0.27,
+      "n": 364
+    },
+    "unit": "m/s",
+    "population": "People 80+, Soc Son district, Vietnam",
+    "quote": "The overall average walking speed was 0.83 ± 0.27 m/s.",
+    "url": "https://www.mdpi.com/1660-4601/19/16/9788",
+    "page": "abstract and Table 2, read through Europe PMC (PMC9407834)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy"
+  },
+  {
+    "id": "brazil-65",
+    "claim": "Usual walking speed at 65+",
+    "value": {
+      "mean": 1.11,
+      "sd": 0.27,
+      "n": 385
+    },
+    "unit": "m/s",
+    "population": "People 65+, Brazil, own walking aid allowed",
+    "quote": "Participants had a mean (SD) usual gait speed of 1.11 (0.27) m/s",
+    "url": "https://link.springer.com/article/10.1186/1471-2458-13-182",
+    "page": "abstract, read through Europe PMC (PMC3598989)",
+    "checkedOn": "2026-12-22",
+    "status": "read-copy"
+  }
+]

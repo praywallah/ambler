@@ -1,0 +1,11 @@
+{
+  "name": "ambler",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/fonts.mjs --optional && node scripts/build.mjs",
+    "fonts": "node scripts/fonts.mjs",
+    "test": "node --test core/test/*.test.js tests/*.test.mjs",
+    "widths": "node core/scripts/widths.js"
+  }
+}

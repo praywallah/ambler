@@ -1,0 +1,5797 @@
+{
+ "note": "Estimate from published walking speeds, not a measurement of this crosswalk.",
+ "settings": {
+  "clockStarts": "a foot already on the road",
+  "minMps": 0.05,
+  "maxMps": 2.2,
+  "moments": [
+   "walkStart",
+   "walkEnd",
+   "uniform"
+  ],
+  "targetShare": 0.05
+ },
+ "groups": {
+  "men50": {
+   "label": "Men, 50 to 59, Rotterdam",
+   "meanMps": 1.31,
+   "sdMps": 0.16,
+   "sdDerived": false,
+   "source": "Dommershuijsen et al., 2022, Experimental Gerontology"
+  },
+  "men65": {
+   "label": "Men, 65 and over, England",
+   "meanMps": 0.9,
+   "sdMps": 0.3,
+   "sdDerived": true,
+   "source": "Asher et al., 2012, Age and Ageing"
+  },
+  "women80": {
+   "label": "Women, 80 to 89, no walking aid, Rotterdam",
+   "meanMps": 0.98,
+   "sdMps": 0.21,
+   "sdDerived": false,
+   "source": "Dommershuijsen et al., 2022, Experimental Gerontology"
+  },
+  "women65": {
+   "label": "Women, 65 and over, England",
+   "meanMps": 0.8,
+   "sdMps": 0.3,
+   "sdDerived": true,
+   "source": "Asher et al., 2012, Age and Ageing"
+  },
+  "cane_women90": {
+   "label": "Women, 90 and over, with a cane, US",
+   "meanMps": 0.43,
+   "sdMps": 0.16,
+   "sdDerived": false,
+   "source": "Colcord et al., 2024, Journal of Geriatric Physical Therapy"
+  },
+  "cane_men90": {
+   "label": "Men, 90 and over, with a cane, US",
+   "meanMps": 0.44,
+   "sdMps": 0.15,
+   "sdDerived": false,
+   "source": "Colcord et al., 2024, Journal of Geriatric Physical Therapy"
+  },
+  "walker_women90": {
+   "label": "Women, 90 and over, with a walker, US",
+   "meanMps": 0.36,
+   "sdMps": 0.15,
+   "sdDerived": false,
+   "source": "Colcord et al., 2024, Journal of Geriatric Physical Therapy"
+  },
+  "walker_men90": {
+   "label": "Men, 90 and over, with a walker, US",
+   "meanMps": 0.41,
+   "sdMps": 0.2,
+   "sdDerived": false,
+   "source": "Colcord et al., 2024, Journal of Geriatric Physical Therapy"
+  },
+  "jp_men85": {
+   "label": "Men, 85 and over, Japan, no cane",
+   "meanMps": 1.08,
+   "sdMps": 0.23,
+   "sdDerived": false,
+   "source": "Kawai et al., 2019, Clinical Interventions in Aging"
+  },
+  "jp_women85": {
+   "label": "Women, 85 and over, Japan, no cane",
+   "meanMps": 1.06,
+   "sdMps": 0.22,
+   "sdDerived": false,
+   "source": "Kawai et al., 2019, Clinical Interventions in Aging"
+  },
+  "men76": {
+   "label": "Men, 76 and over, 2021 study",
+   "meanMps": 1.1,
+   "sdMps": 0.23,
+   "sdDerived": false,
+   "source": "Normative Data for Gait Speed and Height Norm Speed in ≥ 60-Year-Old Men and Women, 2021, Clinical Interventions in Aging"
+  },
+  "women76": {
+   "label": "Women, 76 and over, 2021 study",
+   "meanMps": 0.98,
+   "sdMps": 0.3,
+   "sdDerived": false,
+   "source": "Normative Data for Gait Speed and Height Norm Speed in ≥ 60-Year-Old Men and Women, 2021, Clinical Interventions in Aging"
+  }
+ },
+ "rows": [
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 24,
+   "walkSec": 7,
+   "flashSec": 7,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 6.8571,
+    "spareSecIfWalkStart": 10.1429,
+    "spareSecIfWalkEnd": 3.1429,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0,
+     "walkEnd": 0.00015,
+     "uniform": 0.000013
+    },
+    "men65": {
+     "walkStart": 0.056543,
+     "walkEnd": 0.285551,
+     "uniform": 0.132193
+    },
+    "women80": {
+     "walkStart": 0.004423,
+     "walkEnd": 0.118353,
+     "uniform": 0.030791
+    },
+    "women65": {
+     "walkStart": 0.103348,
+     "walkEnd": 0.406032,
+     "uniform": 0.210731
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.496343,
+     "walkEnd": 0.969988,
+     "uniform": 0.749185
+    },
+    "cane_men90": {
+     "walkStart": 0.471773,
+     "walkEnd": 0.973898,
+     "uniform": 0.74222
+    },
+    "walker_women90": {
+     "walkStart": 0.674042,
+     "walkEnd": 0.993241,
+     "uniform": 0.867237
+    },
+    "walker_men90": {
+     "walkStart": 0.523307,
+     "walkEnd": 0.944027,
+     "uniform": 0.736058
+    },
+    "jp_men85": {
+     "walkStart": 0.002362,
+     "walkEnd": 0.064866,
+     "uniform": 0.016381
+    },
+    "jp_women85": {
+     "walkStart": 0.002101,
+     "walkEnd": 0.067705,
+     "uniform": 0.016409
+    },
+    "men76": {
+     "walkStart": 0.001795,
+     "walkEnd": 0.054566,
+     "uniform": 0.013336
+    },
+    "women76": {
+     "walkStart": 0.032517,
+     "walkEnd": 0.202993,
+     "uniform": 0.085629
+    }
+   },
+   "neededFlashSec": {
+    "men50": 4,
+    "men65": 15,
+    "women80": 9,
+    "women65": 20
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 24,
+   "walkSec": 7,
+   "flashSec": 4,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 6.8571,
+    "spareSecIfWalkStart": 7.1429,
+    "spareSecIfWalkEnd": 0.1429,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0,
+     "walkEnd": 0.048854,
+     "uniform": 0.00354
+    },
+    "men65": {
+     "walkStart": 0.102077,
+     "walkEnd": 0.684883,
+     "uniform": 0.296617
+    },
+    "women80": {
+     "walkStart": 0.01468,
+     "walkEnd": 0.621588,
+     "uniform": 0.161969
+    },
+    "women65": {
+     "walkStart": 0.172356,
+     "walkEnd": 0.791675,
+     "uniform": 0.40415
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.715948,
+     "walkEnd": 0.999939,
+     "uniform": 0.916582
+    },
+    "cane_men90": {
+     "walkStart": 0.70751,
+     "walkEnd": 0.999972,
+     "uniform": 0.91758
+    },
+    "walker_women90": {
+     "walkStart": 0.857937,
+     "walkEnd": 0.999997,
+     "uniform": 0.966435
+    },
+    "walker_men90": {
+     "walkStart": 0.702445,
+     "walkEnd": 0.999223,
+     "uniform": 0.895783
+    },
+    "jp_men85": {
+     "walkStart": 0.007675,
+     "walkEnd": 0.439572,
+     "uniform": 0.099151
+    },
+    "jp_women85": {
+     "walkStart": 0.007278,
+     "walkEnd": 0.472871,
+     "uniform": 0.105511
+    },
+    "men76": {
+     "walkStart": 0.00602,
+     "walkEnd": 0.405549,
+     "uniform": 0.087261
+    },
+    "women76": {
+     "walkStart": 0.06273,
+     "walkEnd": 0.585416,
+     "uniform": 0.221127
+    }
+   },
+   "neededFlashSec": {
+    "men50": 4,
+    "men65": 15,
+    "women80": 9,
+    "women65": 20
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 24,
+   "walkSec": 7,
+   "flashSec": 8,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 6.8571,
+    "spareSecIfWalkStart": 11.1429,
+    "spareSecIfWalkEnd": 4.1429,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0,
+     "walkEnd": 0.000028,
+     "uniform": 0.000003
+    },
+    "men65": {
+     "walkStart": 0.047758,
+     "walkEnd": 0.214927,
+     "uniform": 0.104155
+    },
+    "women80": {
+     "walkStart": 0.003148,
+     "walkEnd": 0.066814,
+     "uniform": 0.018475
+    },
+    "women65": {
+     "walkStart": 0.089104,
+     "walkEnd": 0.322168,
+     "uniform": 0.172692
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.436424,
+     "walkEnd": 0.928437,
+     "uniform": 0.679874
+    },
+    "cane_men90": {
+     "walkStart": 0.408622,
+     "walkEnd": 0.932896,
+     "uniform": 0.668529
+    },
+    "walker_women90": {
+     "walkStart": 0.613984,
+     "walkEnd": 0.978582,
+     "uniform": 0.818219
+    },
+    "walker_men90": {
+     "walkStart": 0.473917,
+     "walkEnd": 0.895092,
+     "uniform": 0.675692
+    },
+    "jp_men85": {
+     "walkStart": 0.001698,
+     "walkEnd": 0.035591,
+     "uniform": 0.009725
+    },
+    "jp_women85": {
+     "walkStart": 0.001482,
+     "walkEnd": 0.036295,
+     "uniform": 0.009488
+    },
+    "men76": {
+     "walkStart": 0.00128,
+     "walkEnd": 0.029295,
+     "uniform": 0.007771
+    },
+    "women76": {
+     "walkStart": 0.026997,
+     "walkEnd": 0.14605,
+     "uniform": 0.065201
+    }
+   },
+   "neededFlashSec": {
+    "men50": 4,
+    "men65": 15,
+    "women80": 9,
+    "women65": 20
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 30,
+   "walkSec": 7,
+   "flashSec": 9,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 8.5714,
+    "spareSecIfWalkStart": 10.4286,
+    "spareSecIfWalkEnd": 3.4286,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0,
+     "walkEnd": 0.000307,
+     "uniform": 0.000032
+    },
+    "men65": {
+     "walkStart": 0.079269,
+     "walkEnd": 0.321197,
+     "uniform": 0.165345
+    },
+    "women80": {
+     "walkStart": 0.008771,
+     "walkEnd": 0.149609,
+     "uniform": 0.045989
+    },
+    "women65": {
+     "walkStart": 0.138666,
+     "walkEnd": 0.446164,
+     "uniform": 0.255326
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.622352,
+     "walkEnd": 0.980839,
+     "uniform": 0.826967
+    },
+    "cane_men90": {
+     "walkStart": 0.606542,
+     "walkEnd": 0.984016,
+     "uniform": 0.825101
+    },
+    "walker_women90": {
+     "walkStart": 0.786436,
+     "walkEnd": 0.996246,
+     "uniform": 0.920412
+    },
+    "walker_men90": {
+     "walkStart": 0.625751,
+     "walkEnd": 0.959335,
+     "uniform": 0.80385
+    },
+    "jp_men85": {
+     "walkStart": 0.004614,
+     "walkEnd": 0.083389,
+     "uniform": 0.024669
+    },
+    "jp_women85": {
+     "walkStart": 0.004259,
+     "walkEnd": 0.087779,
+     "uniform": 0.025058
+    },
+    "men76": {
+     "walkStart": 0.003568,
+     "walkEnd": 0.070838,
+     "uniform": 0.020299
+    },
+    "women76": {
+     "walkStart": 0.04729,
+     "walkEnd": 0.232978,
+     "uniform": 0.109957
+    }
+   },
+   "neededFlashSec": {
+    "men50": 6,
+    "men65": 20,
+    "women80": 12,
+    "women65": 26
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 30,
+   "walkSec": 7,
+   "flashSec": 6,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 8.5714,
+    "spareSecIfWalkStart": 7.4286,
+    "spareSecIfWalkEnd": 0.4286,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000002,
+     "walkEnd": 0.033068,
+     "uniform": 0.002979
+    },
+    "men65": {
+     "walkStart": 0.134766,
+     "walkEnd": 0.649696,
+     "uniform": 0.321781
+    },
+    "women80": {
+     "walkStart": 0.025869,
+     "walkEnd": 0.568055,
+     "uniform": 0.177008
+    },
+    "women65": {
+     "walkStart": 0.218276,
+     "walkEnd": 0.762766,
+     "uniform": 0.435835
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.810087,
+     "walkEnd": 0.999874,
+     "uniform": 0.94644
+    },
+    "cane_men90": {
+     "walkStart": 0.808775,
+     "walkEnd": 0.999938,
+     "uniform": 0.948708
+    },
+    "walker_women90": {
+     "walkStart": 0.919163,
+     "walkEnd": 0.999994,
+     "uniform": 0.981679
+    },
+    "walker_men90": {
+     "walkStart": 0.782496,
+     "walkEnd": 0.998732,
+     "uniform": 0.924966
+    },
+    "jp_men85": {
+     "walkStart": 0.013519,
+     "walkEnd": 0.390404,
+     "uniform": 0.106929
+    },
+    "jp_women85": {
+     "walkStart": 0.013192,
+     "walkEnd": 0.420739,
+     "uniform": 0.113823
+    },
+    "men76": {
+     "walkStart": 0.010783,
+     "walkEnd": 0.357473,
+     "uniform": 0.093722
+    },
+    "women76": {
+     "walkStart": 0.085769,
+     "walkEnd": 0.547333,
+     "uniform": 0.240445
+    }
+   },
+   "neededFlashSec": {
+    "men50": 6,
+    "men65": 20,
+    "women80": 12,
+    "women65": 26
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 30,
+   "walkSec": 7,
+   "flashSec": 10,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 8.5714,
+    "spareSecIfWalkStart": 11.4286,
+    "spareSecIfWalkEnd": 4.4286,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0,
+     "walkEnd": 0.000075,
+     "uniform": 0.000008
+    },
+    "men65": {
+     "walkStart": 0.067825,
+     "walkEnd": 0.254395,
+     "uniform": 0.134922
+    },
+    "women80": {
+     "walkStart": 0.006391,
+     "walkEnd": 0.093879,
+     "uniform": 0.029993
+    },
+    "women65": {
+     "walkStart": 0.121131,
+     "walkEnd": 0.369794,
+     "uniform": 0.215745
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.563666,
+     "walkEnd": 0.955855,
+     "uniform": 0.773145
+    },
+    "cane_men90": {
+     "walkStart": 0.543518,
+     "walkEnd": 0.960262,
+     "uniform": 0.76815
+    },
+    "walker_women90": {
+     "walkStart": 0.736398,
+     "walkEnd": 0.988749,
+     "uniform": 0.887338
+    },
+    "walker_men90": {
+     "walkStart": 0.578126,
+     "walkEnd": 0.926148,
+     "uniform": 0.755004
+    },
+    "jp_men85": {
+     "walkStart": 0.003383,
+     "walkEnd": 0.050764,
+     "uniform": 0.015863
+    },
+    "jp_women85": {
+     "walkStart": 0.00307,
+     "walkEnd": 0.052509,
+     "uniform": 0.015788
+    },
+    "men76": {
+     "walkStart": 0.002594,
+     "walkEnd": 0.042314,
+     "uniform": 0.012844
+    },
+    "women76": {
+     "walkStart": 0.039768,
+     "walkEnd": 0.177459,
+     "uniform": 0.087049
+    }
+   },
+   "neededFlashSec": {
+    "men50": 6,
+    "men65": 20,
+    "women80": 12,
+    "women65": 26
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 36,
+   "walkSec": 7,
+   "flashSec": 11,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 10.2857,
+    "spareSecIfWalkStart": 10.7143,
+    "spareSecIfWalkEnd": 3.7143,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0,
+     "walkEnd": 0.000503,
+     "uniform": 0.000061
+    },
+    "men65": {
+     "walkStart": 0.102077,
+     "walkEnd": 0.34772,
+     "uniform": 0.194368
+    },
+    "women80": {
+     "walkStart": 0.01468,
+     "walkEnd": 0.175039,
+     "uniform": 0.061506
+    },
+    "women65": {
+     "walkStart": 0.172356,
+     "walkEnd": 0.475171,
+     "uniform": 0.292935
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.715948,
+     "walkEnd": 0.986365,
+     "uniform": 0.876603
+    },
+    "cane_men90": {
+     "walkStart": 0.70751,
+     "walkEnd": 0.98899,
+     "uniform": 0.877661
+    },
+    "walker_women90": {
+     "walkStart": 0.857937,
+     "walkEnd": 0.99759,
+     "uniform": 0.949899
+    },
+    "walker_men90": {
+     "walkStart": 0.702445,
+     "walkEnd": 0.96803,
+     "uniform": 0.849041
+    },
+    "jp_men85": {
+     "walkStart": 0.007675,
+     "walkEnd": 0.098878,
+     "uniform": 0.033257
+    },
+    "jp_women85": {
+     "walkStart": 0.007278,
+     "walkEnd": 0.104631,
+     "uniform": 0.03411
+    },
+    "men76": {
+     "walkStart": 0.00602,
+     "walkEnd": 0.084578,
+     "uniform": 0.027587
+    },
+    "women76": {
+     "walkStart": 0.06273,
+     "walkEnd": 0.255811,
+     "uniform": 0.131884
+    }
+   },
+   "neededFlashSec": {
+    "men50": 8,
+    "men65": 24,
+    "women80": 15,
+    "women65": 31
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 36,
+   "walkSec": 7,
+   "flashSec": 8,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 10.2857,
+    "spareSecIfWalkStart": 7.7143,
+    "spareSecIfWalkEnd": 0.7143,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000006,
+     "walkEnd": 0.025412,
+     "uniform": 0.002743
+    },
+    "men65": {
+     "walkStart": 0.164599,
+     "walkEnd": 0.626588,
+     "uniform": 0.342357
+    },
+    "women80": {
+     "walkStart": 0.038877,
+     "walkEnd": 0.533256,
+     "uniform": 0.191215
+    },
+    "women65": {
+     "walkStart": 0.258217,
+     "walkEnd": 0.743274,
+     "uniform": 0.460769
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.868017,
+     "walkEnd": 0.999803,
+     "uniform": 0.963233
+    },
+    "cane_men90": {
+     "walkStart": 0.870298,
+     "walkEnd": 0.999899,
+     "uniform": 0.96585
+    },
+    "walker_women90": {
+     "walkStart": 0.950994,
+     "walkEnd": 0.999989,
+     "uniform": 0.989027
+    },
+    "walker_men90": {
+     "walkStart": 0.834929,
+     "walkEnd": 0.998285,
+     "uniform": 0.942762
+    },
+    "jp_men85": {
+     "walkStart": 0.020413,
+     "walkEnd": 0.359954,
+     "uniform": 0.114739
+    },
+    "jp_women85": {
+     "walkStart": 0.020313,
+     "walkEnd": 0.388217,
+     "uniform": 0.122214
+    },
+    "men76": {
+     "walkStart": 0.016494,
+     "walkEnd": 0.327966,
+     "uniform": 0.100382
+    },
+    "women76": {
+     "walkStart": 0.107616,
+     "walkEnd": 0.522845,
+     "uniform": 0.256764
+    }
+   },
+   "neededFlashSec": {
+    "men50": 8,
+    "men65": 24,
+    "women80": 15,
+    "women65": 31
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 36,
+   "walkSec": 7,
+   "flashSec": 12,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 10.2857,
+    "spareSecIfWalkStart": 11.7143,
+    "spareSecIfWalkEnd": 4.7143,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0,
+     "walkEnd": 0.00015,
+     "uniform": 0.000019
+    },
+    "men65": {
+     "walkStart": 0.088438,
+     "walkEnd": 0.285551,
+     "uniform": 0.162874
+    },
+    "women80": {
+     "walkStart": 0.01096,
+     "walkEnd": 0.118353,
+     "uniform": 0.042635
+    },
+    "women65": {
+     "walkStart": 0.152397,
+     "walkEnd": 0.406032,
+     "uniform": 0.253282
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.663366,
+     "walkEnd": 0.969988,
+     "uniform": 0.835273
+    },
+    "cane_men90": {
+     "walkStart": 0.650753,
+     "walkEnd": 0.973898,
+     "uniform": 0.834355
+    },
+    "walker_women90": {
+     "walkStart": 0.819033,
+     "walkEnd": 0.993241,
+     "uniform": 0.927471
+    },
+    "walker_men90": {
+     "walkStart": 0.659167,
+     "walkEnd": 0.944027,
+     "uniform": 0.809616
+    },
+    "jp_men85": {
+     "walkStart": 0.005746,
+     "walkEnd": 0.064866,
+     "uniform": 0.022696
+    },
+    "jp_women85": {
+     "walkStart": 0.005367,
+     "walkEnd": 0.067705,
+     "uniform": 0.022898
+    },
+    "men76": {
+     "walkStart": 0.004471,
+     "walkEnd": 0.054566,
+     "uniform": 0.01856
+    },
+    "women76": {
+     "walkStart": 0.053429,
+     "walkEnd": 0.202993,
+     "uniform": 0.107553
+    }
+   },
+   "neededFlashSec": {
+    "men50": 8,
+    "men65": 24,
+    "women80": 15,
+    "women65": 31
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 40,
+   "walkSec": 7,
+   "flashSec": 12,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 11.4286,
+    "spareSecIfWalkStart": 10.5714,
+    "spareSecIfWalkEnd": 3.5714,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000001,
+     "walkEnd": 0.000943,
+     "uniform": 0.000123
+    },
+    "men65": {
+     "walkStart": 0.122491,
+     "walkEnd": 0.384238,
+     "uniform": 0.223677
+    },
+    "women80": {
+     "walkStart": 0.021291,
+     "walkEnd": 0.212957,
+     "uniform": 0.080308
+    },
+    "women65": {
+     "walkStart": 0.201322,
+     "walkEnd": 0.513999,
+     "uniform": 0.329225
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.779229,
+     "walkEnd": 0.991559,
+     "uniform": 0.910091
+    },
+    "cane_men90": {
+     "walkStart": 0.775689,
+     "walkEnd": 0.993498,
+     "uniform": 0.912582
+    },
+    "walker_women90": {
+     "walkStart": 0.90033,
+     "walkEnd": 0.998705,
+     "uniform": 0.967122
+    },
+    "walker_men90": {
+     "walkStart": 0.755741,
+     "walkEnd": 0.977175,
+     "uniform": 0.881721
+    },
+    "jp_men85": {
+     "walkStart": 0.011119,
+     "walkEnd": 0.122667,
+     "uniform": 0.043943
+    },
+    "jp_women85": {
+     "walkStart": 0.010745,
+     "walkEnd": 0.130582,
+     "uniform": 0.045503
+    },
+    "men76": {
+     "walkStart": 0.008817,
+     "walkEnd": 0.105886,
+     "uniform": 0.036783
+    },
+    "women76": {
+     "walkStart": 0.077001,
+     "walkEnd": 0.287968,
+     "uniform": 0.154842
+    }
+   },
+   "neededFlashSec": {
+    "men50": 9,
+    "men65": 27,
+    "women80": 17,
+    "women65": 35
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 40,
+   "walkSec": 7,
+   "flashSec": 9,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 11.4286,
+    "spareSecIfWalkStart": 7.5714,
+    "spareSecIfWalkEnd": 0.5714,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000015,
+     "walkEnd": 0.033068,
+     "uniform": 0.00397
+    },
+    "men65": {
+     "walkStart": 0.192747,
+     "walkEnd": 0.649696,
+     "uniform": 0.375196
+    },
+    "women80": {
+     "walkStart": 0.053582,
+     "walkEnd": 0.568055,
+     "uniform": 0.223398
+    },
+    "women65": {
+     "walkStart": 0.294466,
+     "walkEnd": 0.762766,
+     "uniform": 0.496464
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.906264,
+     "walkEnd": 0.999874,
+     "uniform": 0.975201
+    },
+    "cane_men90": {
+     "walkStart": 0.910198,
+     "walkEnd": 0.999938,
+     "uniform": 0.977656
+    },
+    "walker_women90": {
+     "walkStart": 0.969205,
+     "walkEnd": 0.999994,
+     "uniform": 0.993447
+    },
+    "walker_men90": {
+     "walkStart": 0.872057,
+     "walkEnd": 0.998732,
+     "uniform": 0.957254
+    },
+    "jp_men85": {
+     "walkStart": 0.02834,
+     "walkEnd": 0.390404,
+     "uniform": 0.135946
+    },
+    "jp_women85": {
+     "walkStart": 0.02862,
+     "walkEnd": 0.420739,
+     "uniform": 0.145173
+    },
+    "men76": {
+     "walkStart": 0.023146,
+     "walkEnd": 0.357473,
+     "uniform": 0.11961
+    },
+    "women76": {
+     "walkStart": 0.128879,
+     "walkEnd": 0.547333,
+     "uniform": 0.285443
+    }
+   },
+   "neededFlashSec": {
+    "men50": 9,
+    "men65": 27,
+    "women80": 17,
+    "women65": 35
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 40,
+   "walkSec": 7,
+   "flashSec": 14,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 11.4286,
+    "spareSecIfWalkStart": 12.5714,
+    "spareSecIfWalkEnd": 5.5714,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0,
+     "walkEnd": 0.000106,
+     "uniform": 0.000015
+    },
+    "men65": {
+     "walkStart": 0.093576,
+     "walkEnd": 0.269445,
+     "uniform": 0.161985
+    },
+    "women80": {
+     "walkStart": 0.012296,
+     "walkEnd": 0.105364,
+     "uniform": 0.041315
+    },
+    "women65": {
+     "walkStart": 0.159978,
+     "walkEnd": 0.387441,
+     "uniform": 0.252622
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.684278,
+     "walkEnd": 0.96334,
+     "uniform": 0.839265
+    },
+    "cane_men90": {
+     "walkStart": 0.673323,
+     "walkEnd": 0.967536,
+     "uniform": 0.8388
+    },
+    "walker_women90": {
+     "walkStart": 0.834897,
+     "walkEnd": 0.991201,
+     "uniform": 0.930766
+    },
+    "walker_men90": {
+     "walkStart": 0.676302,
+     "walkEnd": 0.935395,
+     "uniform": 0.812429
+    },
+    "jp_men85": {
+     "walkStart": 0.006438,
+     "walkEnd": 0.057337,
+     "uniform": 0.021926
+    },
+    "jp_women85": {
+     "walkStart": 0.00605,
+     "walkEnd": 0.05958,
+     "uniform": 0.022055
+    },
+    "men76": {
+     "walkStart": 0.005025,
+     "walkEnd": 0.048009,
+     "uniform": 0.017883
+    },
+    "women76": {
+     "walkStart": 0.05691,
+     "walkEnd": 0.189714,
+     "uniform": 0.106656
+    }
+   },
+   "neededFlashSec": {
+    "men50": 9,
+    "men65": 27,
+    "women80": 17,
+    "women65": 35
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 48,
+   "walkSec": 7,
+   "flashSec": 14,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 13.7143,
+    "spareSecIfWalkStart": 10.2857,
+    "spareSecIfWalkEnd": 3.2857,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000006,
+     "walkEnd": 0.002487,
+     "uniform": 0.000373
+    },
+    "men65": {
+     "walkStart": 0.164599,
+     "walkEnd": 0.4465,
+     "uniform": 0.27889
+    },
+    "women80": {
+     "walkStart": 0.038877,
+     "walkEnd": 0.284839,
+     "uniform": 0.121726
+    },
+    "women65": {
+     "walkStart": 0.258217,
+     "walkEnd": 0.577434,
+     "uniform": 0.394707
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.868017,
+     "walkEnd": 0.99641,
+     "uniform": 0.951413
+    },
+    "cane_men90": {
+     "walkStart": 0.870298,
+     "walkEnd": 0.997465,
+     "uniform": 0.954752
+    },
+    "walker_women90": {
+     "walkStart": 0.950994,
+     "walkEnd": 0.999569,
+     "uniform": 0.985412
+    },
+    "walker_men90": {
+     "walkStart": 0.834929,
+     "walkEnd": 0.98742,
+     "uniform": 0.925649
+    },
+    "jp_men85": {
+     "walkStart": 0.020413,
+     "walkEnd": 0.170074,
+     "uniform": 0.068236
+    },
+    "jp_women85": {
+     "walkStart": 0.020313,
+     "walkEnd": 0.182384,
+     "uniform": 0.071628
+    },
+    "men76": {
+     "walkStart": 0.016494,
+     "walkEnd": 0.148978,
+     "uniform": 0.057985
+    },
+    "women76": {
+     "walkStart": 0.107616,
+     "walkEnd": 0.344704,
+     "uniform": 0.199605
+    }
+   },
+   "neededFlashSec": {
+    "men50": 11,
+    "men65": 33,
+    "women80": 21,
+    "women65": 43
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 48,
+   "walkSec": 7,
+   "flashSec": 11,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 13.7143,
+    "spareSecIfWalkStart": 7.2857,
+    "spareSecIfWalkEnd": 0.2857,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000063,
+     "walkEnd": 0.048854,
+     "uniform": 0.007068
+    },
+    "men65": {
+     "walkStart": 0.247244,
+     "walkEnd": 0.684883,
+     "uniform": 0.43215
+    },
+    "women80": {
+     "walkStart": 0.088646,
+     "walkEnd": 0.621588,
+     "uniform": 0.284189
+    },
+    "women65": {
+     "walkStart": 0.361314,
+     "walkEnd": 0.791675,
+     "uniform": 0.556208
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.951799,
+     "walkEnd": 0.999939,
+     "uniform": 0.988149
+    },
+    "cane_men90": {
+     "walkStart": 0.956278,
+     "walkEnd": 0.999972,
+     "uniform": 0.989966
+    },
+    "walker_women90": {
+     "walkStart": 0.987357,
+     "walkEnd": 0.999997,
+     "uniform": 0.997495
+    },
+    "walker_men90": {
+     "walkStart": 0.921305,
+     "walkEnd": 0.999223,
+     "uniform": 0.975015
+    },
+    "jp_men85": {
+     "walkStart": 0.047795,
+     "walkEnd": 0.439572,
+     "uniform": 0.177287
+    },
+    "jp_women85": {
+     "walkStart": 0.049323,
+     "walkEnd": 0.472871,
+     "uniform": 0.189968
+    },
+    "men76": {
+     "walkStart": 0.039752,
+     "walkEnd": 0.405549,
+     "uniform": 0.157441
+    },
+    "women76": {
+     "walkStart": 0.17169,
+     "walkEnd": 0.585416,
+     "uniform": 0.336569
+    }
+   },
+   "neededFlashSec": {
+    "men50": 11,
+    "men65": 33,
+    "women80": 21,
+    "women65": 43
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 48,
+   "walkSec": 7,
+   "flashSec": 16,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 13.7143,
+    "spareSecIfWalkStart": 12.2857,
+    "spareSecIfWalkEnd": 5.2857,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000002,
+     "walkEnd": 0.000369,
+     "uniform": 0.00006
+    },
+    "men65": {
+     "walkStart": 0.128435,
+     "walkEnd": 0.330873,
+     "uniform": 0.210267
+    },
+    "women80": {
+     "walkStart": 0.023451,
+     "walkEnd": 0.158676,
+     "uniform": 0.068735
+    },
+    "women65": {
+     "walkStart": 0.209572,
+     "walkEnd": 0.456828,
+     "uniform": 0.314064
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.794767,
+     "walkEnd": 0.983064,
+     "uniform": 0.906042
+    },
+    "cane_men90": {
+     "walkStart": 0.792368,
+     "walkEnd": 0.986036,
+     "uniform": 0.908851
+    },
+    "walker_women90": {
+     "walkStart": 0.909969,
+     "walkEnd": 0.996805,
+     "uniform": 0.966269
+    },
+    "walker_men90": {
+     "walkStart": 0.769134,
+     "walkEnd": 0.962739,
+     "uniform": 0.87588
+    },
+    "jp_men85": {
+     "walkStart": 0.012249,
+     "walkEnd": 0.088869,
+     "uniform": 0.037092
+    },
+    "jp_women85": {
+     "walkStart": 0.011895,
+     "walkEnd": 0.093735,
+     "uniform": 0.038086
+    },
+    "men76": {
+     "walkStart": 0.009742,
+     "walkEnd": 0.075685,
+     "uniform": 0.030769
+    },
+    "women76": {
+     "walkStart": 0.08123,
+     "walkEnd": 0.241257,
+     "uniform": 0.1436
+    }
+   },
+   "neededFlashSec": {
+    "men50": 11,
+    "men65": 33,
+    "women80": 21,
+    "women65": 43
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 60,
+   "walkSec": 7,
+   "flashSec": 18,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 17.1429,
+    "spareSecIfWalkStart": 10.8571,
+    "spareSecIfWalkEnd": 3.8571,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.00002,
+     "walkEnd": 0.003029,
+     "uniform": 0.000561
+    },
+    "men65": {
+     "walkStart": 0.203461,
+     "walkEnd": 0.460066,
+     "uniform": 0.312467
+    },
+    "women80": {
+     "walkStart": 0.059795,
+     "walkEnd": 0.301623,
+     "uniform": 0.148771
+    },
+    "women65": {
+     "walkStart": 0.307938,
+     "walkEnd": 0.590818,
+     "uniform": 0.433626
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.917716,
+     "walkEnd": 0.997043,
+     "uniform": 0.969519
+    },
+    "cane_men90": {
+     "walkStart": 0.921971,
+     "walkEnd": 0.997954,
+     "uniform": 0.972751
+    },
+    "walker_women90": {
+     "walkStart": 0.974166,
+     "walkEnd": 0.999664,
+     "uniform": 0.992231
+    },
+    "walker_men90": {
+     "walkStart": 0.883777,
+     "walkEnd": 0.989002,
+     "uniform": 0.946707
+    },
+    "jp_men85": {
+     "walkStart": 0.03173,
+     "walkEnd": 0.181588,
+     "uniform": 0.084259
+    },
+    "jp_women85": {
+     "walkStart": 0.032201,
+     "walkEnd": 0.194964,
+     "uniform": 0.088916
+    },
+    "men76": {
+     "walkStart": 0.026014,
+     "walkEnd": 0.159557,
+     "uniform": 0.072035
+    },
+    "women76": {
+     "walkStart": 0.13713,
+     "walkEnd": 0.357387,
+     "uniform": 0.227294
+    }
+   },
+   "neededFlashSec": {
+    "men50": 15,
+    "men65": 42,
+    "women80": 26,
+    "women65": 54
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 60,
+   "walkSec": 7,
+   "flashSec": 15,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 17.1429,
+    "spareSecIfWalkStart": 7.8571,
+    "spareSecIfWalkEnd": 0.8571,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.00015,
+     "walkEnd": 0.033068,
+     "uniform": 0.005926
+    },
+    "men65": {
+     "walkStart": 0.285551,
+     "walkEnd": 0.649696,
+     "uniform": 0.445053
+    },
+    "women80": {
+     "walkStart": 0.118353,
+     "walkEnd": 0.568055,
+     "uniform": 0.29441
+    },
+    "women65": {
+     "walkStart": 0.406032,
+     "walkEnd": 0.762766,
+     "uniform": 0.571315
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.969988,
+     "walkEnd": 0.999874,
+     "uniform": 0.992098
+    },
+    "cane_men90": {
+     "walkStart": 0.973898,
+     "walkEnd": 0.999938,
+     "uniform": 0.99361
+    },
+    "walker_women90": {
+     "walkStart": 0.993241,
+     "walkEnd": 0.999994,
+     "uniform": 0.998563
+    },
+    "walker_men90": {
+     "walkStart": 0.944027,
+     "walkEnd": 0.998732,
+     "uniform": 0.980808
+    },
+    "jp_men85": {
+     "walkStart": 0.064866,
+     "walkEnd": 0.390404,
+     "uniform": 0.182018
+    },
+    "jp_women85": {
+     "walkStart": 0.067705,
+     "walkEnd": 0.420739,
+     "uniform": 0.195214
+    },
+    "men76": {
+     "walkStart": 0.054566,
+     "walkEnd": 0.357473,
+     "uniform": 0.161233
+    },
+    "women76": {
+     "walkStart": 0.202993,
+     "walkEnd": 0.547333,
+     "uniform": 0.346904
+    }
+   },
+   "neededFlashSec": {
+    "men50": 15,
+    "men65": 42,
+    "women80": 26,
+    "women65": 54
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 60,
+   "walkSec": 7,
+   "flashSec": 20,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 17.1429,
+    "spareSecIfWalkStart": 12.8571,
+    "spareSecIfWalkEnd": 5.8571,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000006,
+     "walkEnd": 0.000646,
+     "uniform": 0.000127
+    },
+    "men65": {
+     "walkStart": 0.164599,
+     "walkEnd": 0.361865,
+     "uniform": 0.247938
+    },
+    "women80": {
+     "walkStart": 0.038877,
+     "walkEnd": 0.189336,
+     "uniform": 0.093648
+    },
+    "women65": {
+     "walkStart": 0.258217,
+     "walkEnd": 0.490361,
+     "uniform": 0.360161
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.868017,
+     "walkEnd": 0.988658,
+     "uniform": 0.940998
+    },
+    "cane_men90": {
+     "walkStart": 0.870298,
+     "walkEnd": 0.991005,
+     "uniform": 0.944754
+    },
+    "walker_women90": {
+     "walkStart": 0.950994,
+     "walkEnd": 0.998103,
+     "uniform": 0.982021
+    },
+    "walker_men90": {
+     "walkStart": 0.834929,
+     "walkEnd": 0.971917,
+     "uniform": 0.911977
+    },
+    "jp_men85": {
+     "walkStart": 0.020413,
+     "walkEnd": 0.10775,
+     "uniform": 0.051175
+    },
+    "jp_women85": {
+     "walkStart": 0.020313,
+     "walkEnd": 0.114302,
+     "uniform": 0.053116
+    },
+    "men76": {
+     "walkStart": 0.016494,
+     "walkEnd": 0.092497,
+     "uniform": 0.042878
+    },
+    "women76": {
+     "walkStart": 0.107616,
+     "walkEnd": 0.268169,
+     "uniform": 0.173326
+    }
+   },
+   "neededFlashSec": {
+    "men50": 15,
+    "men65": 42,
+    "women80": 26,
+    "women65": 54
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 72,
+   "walkSec": 7,
+   "flashSec": 21,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 20.5714,
+    "spareSecIfWalkStart": 10.4286,
+    "spareSecIfWalkEnd": 3.4286,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000084,
+     "walkEnd": 0.006709,
+     "uniform": 0.00145
+    },
+    "men65": {
+     "walkStart": 0.259298,
+     "walkEnd": 0.518036,
+     "uniform": 0.373282
+    },
+    "women80": {
+     "walkStart": 0.097551,
+     "walkEnd": 0.377373,
+     "uniform": 0.207925
+    },
+    "women65": {
+     "walkStart": 0.375573,
+     "walkEnd": 0.646327,
+     "uniform": 0.499901
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.958443,
+     "walkEnd": 0.998756,
+     "uniform": 0.985612
+    },
+    "cane_men90": {
+     "walkStart": 0.962789,
+     "walkEnd": 0.999215,
+     "uniform": 0.987944
+    },
+    "walker_women90": {
+     "walkStart": 0.989614,
+     "walkEnd": 0.999888,
+     "uniform": 0.997077
+    },
+    "walker_men90": {
+     "walkStart": 0.929297,
+     "walkEnd": 0.993948,
+     "uniform": 0.969039
+    },
+    "jp_men85": {
+     "walkStart": 0.052857,
+     "walkEnd": 0.23576,
+     "uniform": 0.121354
+    },
+    "jp_women85": {
+     "walkStart": 0.054758,
+     "walkEnd": 0.254042,
+     "uniform": 0.129237
+    },
+    "men76": {
+     "walkStart": 0.044124,
+     "walkEnd": 0.209844,
+     "uniform": 0.105218
+    },
+    "women76": {
+     "walkStart": 0.181436,
+     "walkEnd": 0.412897,
+     "uniform": 0.279974
+    }
+   },
+   "neededFlashSec": {
+    "men50": 18,
+    "men65": 51,
+    "women80": 32,
+    "women65": 65
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 72,
+   "walkSec": 7,
+   "flashSec": 18,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 20.5714,
+    "spareSecIfWalkStart": 7.4286,
+    "spareSecIfWalkEnd": 0.4286,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000503,
+     "walkEnd": 0.048854,
+     "uniform": 0.010498
+    },
+    "men65": {
+     "walkStart": 0.34772,
+     "walkEnd": 0.684883,
+     "uniform": 0.501115
+    },
+    "women80": {
+     "walkStart": 0.175039,
+     "walkEnd": 0.621588,
+     "uniform": 0.362895
+    },
+    "women65": {
+     "walkStart": 0.475171,
+     "walkEnd": 0.791675,
+     "uniform": 0.626582
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.986365,
+     "walkEnd": 0.999939,
+     "uniform": 0.996541
+    },
+    "cane_men90": {
+     "walkStart": 0.98899,
+     "walkEnd": 0.999972,
+     "uniform": 0.997417
+    },
+    "walker_women90": {
+     "walkStart": 0.99759,
+     "walkEnd": 0.999997,
+     "uniform": 0.999505
+    },
+    "walker_men90": {
+     "walkStart": 0.96803,
+     "walkEnd": 0.999223,
+     "uniform": 0.989267
+    },
+    "jp_men85": {
+     "walkStart": 0.098878,
+     "walkEnd": 0.439572,
+     "uniform": 0.230938
+    },
+    "jp_women85": {
+     "walkStart": 0.104631,
+     "walkEnd": 0.472871,
+     "uniform": 0.248314
+    },
+    "men76": {
+     "walkStart": 0.084578,
+     "walkEnd": 0.405549,
+     "uniform": 0.20661
+    },
+    "women76": {
+     "walkStart": 0.255811,
+     "walkEnd": 0.585416,
+     "uniform": 0.399613
+    }
+   },
+   "neededFlashSec": {
+    "men50": 18,
+    "men65": 51,
+    "women80": 32,
+    "women65": 65
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 72,
+   "walkSec": 7,
+   "flashSec": 24,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 20.5714,
+    "spareSecIfWalkStart": 13.4286,
+    "spareSecIfWalkEnd": 6.4286,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000016,
+     "walkEnd": 0.000943,
+     "uniform": 0.000216
+    },
+    "men65": {
+     "walkStart": 0.196238,
+     "walkEnd": 0.384238,
+     "uniform": 0.278111
+    },
+    "women80": {
+     "walkStart": 0.05557,
+     "walkEnd": 0.212957,
+     "uniform": 0.116266
+    },
+    "women65": {
+     "walkStart": 0.298875,
+     "walkEnd": 0.513999,
+     "uniform": 0.395822
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.91016,
+     "walkEnd": 0.991559,
+     "uniform": 0.959881
+    },
+    "cane_men90": {
+     "walkStart": 0.914214,
+     "walkEnd": 0.993498,
+     "uniform": 0.963637
+    },
+    "walker_women90": {
+     "walkStart": 0.97092,
+     "walkEnd": 0.998705,
+     "uniform": 0.989297
+    },
+    "walker_men90": {
+     "walkStart": 0.876006,
+     "walkEnd": 0.977175,
+     "uniform": 0.933412
+    },
+    "jp_men85": {
+     "walkStart": 0.029422,
+     "walkEnd": 0.122667,
+     "uniform": 0.064242
+    },
+    "jp_women85": {
+     "walkStart": 0.029762,
+     "walkEnd": 0.130582,
+     "uniform": 0.067163
+    },
+    "men76": {
+     "walkStart": 0.02406,
+     "walkEnd": 0.105886,
+     "uniform": 0.054226
+    },
+    "women76": {
+     "walkStart": 0.131559,
+     "walkEnd": 0.287968,
+     "uniform": 0.197791
+    }
+   },
+   "neededFlashSec": {
+    "men50": 18,
+    "men65": 51,
+    "women80": 32,
+    "women65": 65
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 84,
+   "walkSec": 7,
+   "flashSec": 24,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 24,
+    "spareSecIfWalkStart": 10,
+    "spareSecIfWalkEnd": 3,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.00025,
+     "walkEnd": 0.011885,
+     "uniform": 0.002938
+    },
+    "men65": {
+     "walkStart": 0.310523,
+     "walkEnd": 0.562907,
+     "uniform": 0.424762
+    },
+    "women80": {
+     "walkStart": 0.139892,
+     "walkEnd": 0.439941,
+     "uniform": 0.264543
+    },
+    "women65": {
+     "walkStart": 0.434288,
+     "walkEnd": 0.687486,
+     "uniform": 0.553383
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.978062,
+     "walkEnd": 0.999395,
+     "uniform": 0.992709
+    },
+    "cane_men90": {
+     "walkStart": 0.981465,
+     "walkEnd": 0.999647,
+     "uniform": 0.994265
+    },
+    "walker_women90": {
+     "walkStart": 0.99552,
+     "walkEnd": 0.999955,
+     "uniform": 0.998787
+    },
+    "walker_men90": {
+     "walkStart": 0.955235,
+     "walkEnd": 0.996309,
+     "uniform": 0.980906
+    },
+    "jp_men85": {
+     "walkStart": 0.07757,
+     "walkEnd": 0.283403,
+     "uniform": 0.158651
+    },
+    "jp_women85": {
+     "walkStart": 0.081462,
+     "walkEnd": 0.305768,
+     "uniform": 0.169877
+    },
+    "men76": {
+     "walkStart": 0.065706,
+     "walkEnd": 0.254718,
+     "uniform": 0.139087
+    },
+    "women76": {
+     "walkStart": 0.223914,
+     "walkEnd": 0.457365,
+     "uniform": 0.326289
+    }
+   },
+   "neededFlashSec": {
+    "men50": 22,
+    "men65": 60,
+    "women80": 38,
+    "women65": 77
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 84,
+   "walkSec": 7,
+   "flashSec": 21,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 24,
+    "spareSecIfWalkStart": 7,
+    "spareSecIfWalkEnd": 0,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.001241,
+     "walkEnd": 0.064255,
+     "uniform": 0.016069
+    },
+    "men65": {
+     "walkStart": 0.40109,
+     "walkEnd": 0.710232,
+     "uniform": 0.545474
+    },
+    "women80": {
+     "walkStart": 0.231543,
+     "walkEnd": 0.660317,
+     "uniform": 0.421061
+    },
+    "women65": {
+     "walkStart": 0.531504,
+     "walkEnd": 0.811921,
+     "uniform": 0.668558
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.993269,
+     "walkEnd": 0.999965,
+     "uniform": 0.998316
+    },
+    "cane_men90": {
+     "walkStart": 0.994931,
+     "walkEnd": 0.999985,
+     "uniform": 0.998832
+    },
+    "walker_women90": {
+     "walkStart": 0.999033,
+     "walkEnd": 0.999999,
+     "uniform": 0.999804
+    },
+    "walker_men90": {
+     "walkStart": 0.980516,
+     "walkEnd": 0.999469,
+     "uniform": 0.993481
+    },
+    "jp_men85": {
+     "walkStart": 0.134633,
+     "walkEnd": 0.477115,
+     "uniform": 0.274586
+    },
+    "jp_women85": {
+     "walkStart": 0.143652,
+     "walkEnd": 0.512328,
+     "uniform": 0.295571
+    },
+    "men76": {
+     "walkStart": 0.116688,
+     "walkEnd": 0.442612,
+     "uniform": 0.247579
+    },
+    "women76": {
+     "walkStart": 0.303087,
+     "walkEnd": 0.613477,
+     "uniform": 0.442668
+    }
+   },
+   "neededFlashSec": {
+    "men50": 22,
+    "men65": 60,
+    "women80": 38,
+    "women65": 77
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 84,
+   "walkSec": 7,
+   "flashSec": 28,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 24,
+    "spareSecIfWalkStart": 14,
+    "spareSecIfWalkEnd": 7,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000035,
+     "walkEnd": 0.001241,
+     "uniform": 0.000324
+    },
+    "men65": {
+     "walkStart": 0.223606,
+     "walkEnd": 0.40109,
+     "uniform": 0.302612
+    },
+    "women80": {
+     "walkStart": 0.072382,
+     "walkEnd": 0.231543,
+     "uniform": 0.136375
+    },
+    "women65": {
+     "walkStart": 0.332818,
+     "walkEnd": 0.531504,
+     "uniform": 0.424014
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.935625,
+     "walkEnd": 0.993269,
+     "uniform": 0.970928
+    },
+    "cane_men90": {
+     "walkStart": 0.940158,
+     "walkEnd": 0.994931,
+     "uniform": 0.974404
+    },
+    "walker_women90": {
+     "walkStart": 0.981411,
+     "walkEnd": 0.999033,
+     "uniform": 0.993048
+    },
+    "walker_men90": {
+     "walkStart": 0.9029,
+     "walkEnd": 0.980516,
+     "uniform": 0.947078
+    },
+    "jp_men85": {
+     "walkStart": 0.038676,
+     "walkEnd": 0.134633,
+     "uniform": 0.076081
+    },
+    "jp_women85": {
+     "walkStart": 0.039576,
+     "walkEnd": 0.143652,
+     "uniform": 0.079951
+    },
+    "men76": {
+     "walkStart": 0.031926,
+     "walkEnd": 0.116688,
+     "uniform": 0.064592
+    },
+    "women76": {
+     "walkStart": 0.152865,
+     "walkEnd": 0.303087,
+     "uniform": 0.218079
+    }
+   },
+   "neededFlashSec": {
+    "men50": 22,
+    "men65": 60,
+    "women80": 38,
+    "women65": 77
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 96,
+   "walkSec": 7,
+   "flashSec": 28,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 27.4286,
+    "spareSecIfWalkStart": 10.5714,
+    "spareSecIfWalkEnd": 3.5714,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000369,
+     "walkEnd": 0.011065,
+     "uniform": 0.003086
+    },
+    "men65": {
+     "walkStart": 0.330873,
+     "walkEnd": 0.557151,
+     "uniform": 0.434759
+    },
+    "women80": {
+     "walkStart": 0.158676,
+     "walkEnd": 0.431747,
+     "uniform": 0.275185
+    },
+    "women65": {
+     "walkStart": 0.456828,
+     "walkEnd": 0.682292,
+     "uniform": 0.563914
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.983064,
+     "walkEnd": 0.999335,
+     "uniform": 0.994051
+    },
+    "cane_men90": {
+     "walkStart": 0.986036,
+     "walkEnd": 0.999607,
+     "uniform": 0.995434
+    },
+    "walker_women90": {
+     "walkStart": 0.996805,
+     "walkEnd": 0.999949,
+     "uniform": 0.999082
+    },
+    "walker_men90": {
+     "walkStart": 0.962739,
+     "walkEnd": 0.99606,
+     "uniform": 0.98327
+    },
+    "jp_men85": {
+     "walkStart": 0.088869,
+     "walkEnd": 0.277005,
+     "uniform": 0.165424
+    },
+    "jp_women85": {
+     "walkStart": 0.093735,
+     "walkEnd": 0.298838,
+     "uniform": 0.177269
+    },
+    "men76": {
+     "walkStart": 0.075685,
+     "walkEnd": 0.248659,
+     "uniform": 0.14518
+    },
+    "women76": {
+     "walkStart": 0.241257,
+     "walkEnd": 0.451585,
+     "uniform": 0.335162
+    }
+   },
+   "neededFlashSec": {
+    "men50": 25,
+    "men65": 68,
+    "women80": 44,
+    "women65": 88
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 96,
+   "walkSec": 7,
+   "flashSec": 25,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 27.4286,
+    "spareSecIfWalkStart": 7.5714,
+    "spareSecIfWalkEnd": 0.5714,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.001526,
+     "walkEnd": 0.048854,
+     "uniform": 0.013691
+    },
+    "men65": {
+     "walkStart": 0.414217,
+     "walkEnd": 0.684883,
+     "uniform": 0.5415
+    },
+    "women80": {
+     "walkStart": 0.246477,
+     "walkEnd": 0.621588,
+     "uniform": 0.414262
+    },
+    "women65": {
+     "walkStart": 0.544964,
+     "walkEnd": 0.791675,
+     "uniform": 0.665659
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.994371,
+     "walkEnd": 0.999939,
+     "uniform": 0.998457
+    },
+    "cane_men90": {
+     "walkStart": 0.995837,
+     "walkEnd": 0.999972,
+     "uniform": 0.998949
+    },
+    "walker_women90": {
+     "walkStart": 0.999232,
+     "walkEnd": 0.999997,
+     "uniform": 0.999829
+    },
+    "walker_men90": {
+     "walkStart": 0.982801,
+     "walkEnd": 0.999223,
+     "uniform": 0.993724
+    },
+    "jp_men85": {
+     "walkStart": 0.144394,
+     "walkEnd": 0.439572,
+     "uniform": 0.267872
+    },
+    "jp_women85": {
+     "walkStart": 0.154319,
+     "walkEnd": 0.472871,
+     "uniform": 0.288477
+    },
+    "men76": {
+     "walkStart": 0.125539,
+     "walkEnd": 0.405549,
+     "uniform": 0.240932
+    },
+    "women76": {
+     "walkStart": 0.314985,
+     "walkEnd": 0.585416,
+     "uniform": 0.438059
+    }
+   },
+   "neededFlashSec": {
+    "men50": 25,
+    "men65": 68,
+    "women80": 44,
+    "women65": 88
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 96,
+   "walkSec": 7,
+   "flashSec": 32,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 27.4286,
+    "spareSecIfWalkStart": 14.5714,
+    "spareSecIfWalkEnd": 7.5714,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000063,
+     "walkEnd": 0.001526,
+     "uniform": 0.000445
+    },
+    "men65": {
+     "walkStart": 0.247244,
+     "walkEnd": 0.414217,
+     "uniform": 0.322801
+    },
+    "women80": {
+     "walkStart": 0.088646,
+     "walkEnd": 0.246477,
+     "uniform": 0.154116
+    },
+    "women65": {
+     "walkStart": 0.361314,
+     "walkEnd": 0.544964,
+     "uniform": 0.446756
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.951799,
+     "walkEnd": 0.994371,
+     "uniform": 0.977841
+    },
+    "cane_men90": {
+     "walkStart": 0.956278,
+     "walkEnd": 0.995837,
+     "uniform": 0.980983
+    },
+    "walker_women90": {
+     "walkStart": 0.987357,
+     "walkEnd": 0.999232,
+     "uniform": 0.995162
+    },
+    "walker_men90": {
+     "walkStart": 0.921305,
+     "walkEnd": 0.982801,
+     "uniform": 0.956305
+    },
+    "jp_men85": {
+     "walkStart": 0.047795,
+     "walkEnd": 0.144394,
+     "uniform": 0.086701
+    },
+    "jp_women85": {
+     "walkStart": 0.049323,
+     "walkEnd": 0.154319,
+     "uniform": 0.091459
+    },
+    "men76": {
+     "walkStart": 0.039752,
+     "walkEnd": 0.125539,
+     "uniform": 0.073949
+    },
+    "women76": {
+     "walkStart": 0.17169,
+     "walkEnd": 0.314985,
+     "uniform": 0.235079
+    }
+   },
+   "neededFlashSec": {
+    "men50": 25,
+    "men65": 68,
+    "women80": 44,
+    "women65": 88
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 108,
+   "walkSec": 7,
+   "flashSec": 31,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 30.8571,
+    "spareSecIfWalkStart": 10.1429,
+    "spareSecIfWalkEnd": 3.1429,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000764,
+     "walkEnd": 0.016327,
+     "uniform": 0.005027
+    },
+    "men65": {
+     "walkStart": 0.371635,
+     "walkEnd": 0.58896,
+     "uniform": 0.473016
+    },
+    "women80": {
+     "walkStart": 0.199501,
+     "walkEnd": 0.47757,
+     "uniform": 0.321807
+    },
+    "women65": {
+     "walkStart": 0.500741,
+     "walkEnd": 0.710679,
+     "uniform": 0.601847
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.990024,
+     "walkEnd": 0.999612,
+     "uniform": 0.996553
+    },
+    "cane_men90": {
+     "walkStart": 0.992187,
+     "walkEnd": 0.999784,
+     "uniform": 0.997495
+    },
+    "walker_women90": {
+     "walkStart": 0.998393,
+     "walkEnd": 0.999974,
+     "uniform": 0.999545
+    },
+    "walker_men90": {
+     "walkStart": 0.974338,
+     "walkEnd": 0.997274,
+     "uniform": 0.988576
+    },
+    "jp_men85": {
+     "walkStart": 0.11413,
+     "walkEnd": 0.313432,
+     "uniform": 0.197728
+    },
+    "jp_women85": {
+     "walkStart": 0.121262,
+     "walkEnd": 0.338218,
+     "uniform": 0.21248
+    },
+    "men76": {
+     "walkStart": 0.098212,
+     "walkEnd": 0.283289,
+     "uniform": 0.174925
+    },
+    "women76": {
+     "walkStart": 0.276777,
+     "walkEnd": 0.483809,
+     "uniform": 0.37086
+    }
+   },
+   "neededFlashSec": {
+    "men50": 29,
+    "men65": 77,
+    "women80": 49,
+    "women65": 99
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 108,
+   "walkSec": 7,
+   "flashSec": 28,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 30.8571,
+    "spareSecIfWalkStart": 7.1429,
+    "spareSecIfWalkEnd": 0.1429,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.002775,
+     "walkEnd": 0.060484,
+     "uniform": 0.018883
+    },
+    "men65": {
+     "walkStart": 0.453991,
+     "walkEnd": 0.704593,
+     "uniform": 0.573597
+    },
+    "women80": {
+     "walkStart": 0.29406,
+     "walkEnd": 0.651702,
+     "uniform": 0.458554
+    },
+    "women65": {
+     "walkStart": 0.584843,
+     "walkEnd": 0.807459,
+     "uniform": 0.695052
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.996773,
+     "walkEnd": 0.99996,
+     "uniform": 0.999113
+    },
+    "cane_men90": {
+     "walkStart": 0.997747,
+     "walkEnd": 0.999983,
+     "uniform": 0.999431
+    },
+    "walker_women90": {
+     "walkStart": 0.999624,
+     "walkEnd": 0.999999,
+     "uniform": 0.999916
+    },
+    "walker_men90": {
+     "walkStart": 0.988317,
+     "walkEnd": 0.999421,
+     "uniform": 0.995704
+    },
+    "jp_men85": {
+     "walkStart": 0.176378,
+     "walkEnd": 0.468608,
+     "uniform": 0.302385
+    },
+    "jp_women85": {
+     "walkStart": 0.189272,
+     "walkEnd": 0.503415,
+     "uniform": 0.325767
+    },
+    "men76": {
+     "walkStart": 0.154765,
+     "walkEnd": 0.434187,
+     "uniform": 0.273603
+    },
+    "women76": {
+     "walkStart": 0.351692,
+     "walkEnd": 0.607187,
+     "uniform": 0.469998
+    }
+   },
+   "neededFlashSec": {
+    "men50": 29,
+    "men65": 77,
+    "women80": 49,
+    "women65": 99
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 108,
+   "walkSec": 7,
+   "flashSec": 36,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 30.8571,
+    "spareSecIfWalkStart": 15.1429,
+    "spareSecIfWalkEnd": 8.1429,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000102,
+     "walkEnd": 0.001795,
+     "uniform": 0.000575
+    },
+    "men65": {
+     "walkStart": 0.267722,
+     "walkEnd": 0.42472,
+     "uniform": 0.339671
+    },
+    "women80": {
+     "walkStart": 0.104017,
+     "walkEnd": 0.258707,
+     "uniform": 0.169746
+    },
+    "women65": {
+     "walkStart": 0.385434,
+     "walkEnd": 0.555625,
+     "uniform": 0.465432
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.96255,
+     "walkEnd": 0.995129,
+     "uniform": 0.982413
+    },
+    "cane_men90": {
+     "walkStart": 0.966773,
+     "walkEnd": 0.996451,
+     "uniform": 0.985244
+    },
+    "walker_women90": {
+     "walkStart": 0.990949,
+     "walkEnd": 0.999362,
+     "uniform": 0.996444
+    },
+    "walker_men90": {
+     "walkStart": 0.934397,
+     "walkEnd": 0.984449,
+     "uniform": 0.962833
+    },
+    "jp_men85": {
+     "walkStart": 0.056562,
+     "walkEnd": 0.152485,
+     "uniform": 0.096196
+    },
+    "jp_women85": {
+     "walkStart": 0.058745,
+     "walkEnd": 0.163162,
+     "uniform": 0.101771
+    },
+    "men76": {
+     "walkStart": 0.047336,
+     "walkEnd": 0.1329,
+     "uniform": 0.08236
+    },
+    "women76": {
+     "walkStart": 0.188303,
+     "walkEnd": 0.324582,
+     "uniform": 0.249479
+    }
+   },
+   "neededFlashSec": {
+    "men50": 29,
+    "men65": 77,
+    "women80": 49,
+    "women65": 99
+   }
+  },
+  {
+   "id": "usual",
+   "about": "Flashing hand = width / 3.5 ft/s, buffer on top",
+   "widthFt": 120,
+   "walkSec": 7,
+   "flashSec": 35,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 34.2857,
+    "spareSecIfWalkStart": 10.7143,
+    "spareSecIfWalkEnd": 3.7143,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.000943,
+     "walkEnd": 0.014939,
+     "uniform": 0.005022
+    },
+    "men65": {
+     "walkStart": 0.384238,
+     "walkEnd": 0.58159,
+     "uniform": 0.477001
+    },
+    "women80": {
+     "walkStart": 0.212957,
+     "walkEnd": 0.466841,
+     "uniform": 0.326211
+    },
+    "women65": {
+     "walkStart": 0.513999,
+     "walkEnd": 0.70417,
+     "uniform": 0.605995
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.991559,
+     "walkEnd": 0.999559,
+     "uniform": 0.996913
+    },
+    "cane_men90": {
+     "walkStart": 0.993498,
+     "walkEnd": 0.999751,
+     "uniform": 0.997791
+    },
+    "walker_women90": {
+     "walkStart": 0.998705,
+     "walkEnd": 0.99997,
+     "uniform": 0.99961
+    },
+    "walker_men90": {
+     "walkStart": 0.977175,
+     "walkEnd": 0.997026,
+     "uniform": 0.98932
+    },
+    "jp_men85": {
+     "walkStart": 0.122667,
+     "walkEnd": 0.304759,
+     "uniform": 0.200493
+    },
+    "jp_women85": {
+     "walkStart": 0.130582,
+     "walkEnd": 0.328859,
+     "uniform": 0.215512
+    },
+    "men76": {
+     "walkStart": 0.105886,
+     "walkEnd": 0.275015,
+     "uniform": 0.177405
+    },
+    "women76": {
+     "walkStart": 0.287968,
+     "walkEnd": 0.476281,
+     "uniform": 0.37442
+    }
+   },
+   "neededFlashSec": {
+    "men50": 32,
+    "men65": 86,
+    "women80": 55,
+    "women65": 111
+   }
+  },
+  {
+   "id": "tight",
+   "about": "Flashing hand + buffer = width / 3.5 ft/s",
+   "widthFt": 120,
+   "walkSec": 7,
+   "flashSec": 32,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 34.2857,
+    "spareSecIfWalkStart": 7.7143,
+    "spareSecIfWalkEnd": 0.7143,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.003029,
+     "walkEnd": 0.048854,
+     "uniform": 0.016566
+    },
+    "men65": {
+     "walkStart": 0.460066,
+     "walkEnd": 0.684883,
+     "uniform": 0.567684
+    },
+    "women80": {
+     "walkStart": 0.301623,
+     "walkEnd": 0.621588,
+     "uniform": 0.449523
+    },
+    "women65": {
+     "walkStart": 0.590818,
+     "walkEnd": 0.791675,
+     "uniform": 0.690159
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.997043,
+     "walkEnd": 0.999939,
+     "uniform": 0.999117
+    },
+    "cane_men90": {
+     "walkStart": 0.997954,
+     "walkEnd": 0.999972,
+     "uniform": 0.999437
+    },
+    "walker_women90": {
+     "walkStart": 0.999664,
+     "walkEnd": 0.999997,
+     "uniform": 0.999918
+    },
+    "walker_men90": {
+     "walkStart": 0.989002,
+     "walkEnd": 0.999223,
+     "uniform": 0.995641
+    },
+    "jp_men85": {
+     "walkStart": 0.181588,
+     "walkEnd": 0.439572,
+     "uniform": 0.294271
+    },
+    "jp_women85": {
+     "walkStart": 0.194964,
+     "walkEnd": 0.472871,
+     "uniform": 0.317131
+    },
+    "men76": {
+     "walkStart": 0.159557,
+     "walkEnd": 0.405549,
+     "uniform": 0.265701
+    },
+    "women76": {
+     "walkStart": 0.357387,
+     "walkEnd": 0.585416,
+     "uniform": 0.463642
+    }
+   },
+   "neededFlashSec": {
+    "men50": 32,
+    "men65": 86,
+    "women80": 55,
+    "women65": 111
+   }
+  },
+  {
+   "id": "slower",
+   "about": "Flashing hand = width / 3 ft/s, buffer on top",
+   "widthFt": 120,
+   "walkSec": 7,
+   "flashSec": 40,
+   "bufferSec": 3,
+   "onePersonAt3_5fps": {
+    "crossingSec": 34.2857,
+    "spareSecIfWalkStart": 15.7143,
+    "spareSecIfWalkEnd": 8.7143,
+    "makesItIfWalkEnd": true
+   },
+   "late": {
+    "men50": {
+     "walkStart": 0.00015,
+     "walkEnd": 0.002044,
+     "uniform": 0.000711
+    },
+    "men65": {
+     "walkStart": 0.285551,
+     "walkEnd": 0.433307,
+     "uniform": 0.353948
+    },
+    "women80": {
+     "walkStart": 0.118353,
+     "walkEnd": 0.268888,
+     "uniform": 0.183545
+    },
+    "women65": {
+     "walkStart": 0.406032,
+     "walkEnd": 0.564272,
+     "uniform": 0.481012
+    }
+   },
+   "lateOtherGroups": {
+    "cane_women90": {
+     "walkStart": 0.969988,
+     "walkEnd": 0.995677,
+     "uniform": 0.985581
+    },
+    "cane_men90": {
+     "walkStart": 0.973898,
+     "walkEnd": 0.996889,
+     "uniform": 0.98814
+    },
+    "walker_women90": {
+     "walkStart": 0.993241,
+     "walkEnd": 0.999453,
+     "uniform": 0.997269
+    },
+    "walker_men90": {
+     "walkStart": 0.944027,
+     "walkEnd": 0.985689,
+     "uniform": 0.967632
+    },
+    "jp_men85": {
+     "walkStart": 0.064866,
+     "walkEnd": 0.159289,
+     "uniform": 0.104686
+    },
+    "jp_women85": {
+     "walkStart": 0.067705,
+     "walkEnd": 0.170598,
+     "uniform": 0.111007
+    },
+    "men76": {
+     "walkStart": 0.054566,
+     "walkEnd": 0.139108,
+     "uniform": 0.089914
+    },
+    "women76": {
+     "walkStart": 0.202993,
+     "walkEnd": 0.332481,
+     "uniform": 0.261805
+    }
+   },
+   "neededFlashSec": {
+    "men50": 32,
+    "men65": 86,
+    "women80": 55,
+    "women65": 111
+   }
+  }
+ ],
+ "mainPoint": {
+  "olderLateMeans": "women65 late share at walkEnd >= 0.25",
+  "adultFineMeans": "men50 late share at walkEnd <= 0.05",
+  "countedOver": "each spread times 0.8, 0.9, 1, 1.1, 1.2",
+  "verdict": [
+   "At 48 ft with the usual timing the main point holds in 5 of 5 settings: women65 leaving in the last instant of WALK are late in 56% to 60% of cases, men50 in 0% to 1%.",
+   "Over all widths with the usual timing it holds in 55 of 55.",
+   "The part about adults of 50 to 59 weakens when the buffer is counted into the clearance time: it holds in 35 of 55, and at 48 ft men50 are late in 2% to 8%.",
+   "Other older groups, last instant at 48 ft: women80 (no walking aid) 28%, women76 34%, jp_women85 18%. Volunteers walk faster than the whole population, so always name the group.",
+   "The clock starts with a foot already on the road: no time is added for the first step."
+  ],
+  "summary": {
+   "usual": {
+    "allWidths": {
+     "cases": 55,
+     "olderLate": 55,
+     "adultFine": 55,
+     "both": 55
+    },
+    "at48ft": {
+     "cases": 5,
+     "olderLate": 5,
+     "adultFine": 5,
+     "both": 5
+    },
+    "women65WalkEndAt48ft": [
+     0.558667,
+     0.599335
+    ],
+    "women65WalkStartAt48ft": [
+     0.213092,
+     0.285152
+    ],
+    "men50WalkEndAt48ft": [
+     0.000223,
+     0.009627
+    ],
+    "women65WalkEndAllWidths": [
+     0.38715,
+     0.758066
+    ],
+    "men50WalkEndAllWidths": [
+     0.000003,
+     0.037516
+    ]
+   },
+   "tight": {
+    "allWidths": {
+     "cases": 55,
+     "olderLate": 55,
+     "adultFine": 35,
+     "both": 35
+    },
+    "at48ft": {
+     "cases": 5,
+     "olderLate": 5,
+     "adultFine": 3,
+     "both": 3
+    },
+    "women65WalkEndAt48ft": [
+     0.747283,
+     0.846225
+    ],
+    "women65WalkStartAt48ft": [
+     0.332832,
+     0.375458
+    ],
+    "men50WalkEndAt48ft": [
+     0.019222,
+     0.083784
+    ],
+    "women65WalkEndAllWidths": [
+     0.702896,
+     0.866741
+    ],
+    "men50WalkEndAllWidths": [
+     0.007319,
+     0.102637
+    ]
+   },
+   "slower": {
+    "allWidths": {
+     "cases": 55,
+     "olderLate": 55,
+     "adultFine": 55,
+     "both": 55
+    },
+    "at48ft": {
+     "cases": 5,
+     "olderLate": 5,
+     "adultFine": 5,
+     "both": 5
+    },
+    "women65WalkEndAt48ft": [
+     0.449807,
+     0.457563
+    ],
+    "women65WalkStartAt48ft": [
+     0.160654,
+     0.240784
+    ],
+    "men50WalkEndAt48ft": [
+     0.000012,
+     0.002459
+    ],
+    "women65WalkEndAllWidths": [
+     0.286279,
+     0.583128
+    ],
+    "men50WalkEndAllWidths": [
+     0,
+     0.008363
+    ]
+   }
+  }
+ },
+ "sensitivity": [
+  {
+   "widthFt": 24,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.060898,
+    "walkEnd": 0.38715,
+    "uniform": 0.167136
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000003,
+    "uniform": 0
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.082953,
+    "walkEnd": 0.398244,
+    "uniform": 0.19088
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000029,
+    "uniform": 0.000002
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.103348,
+    "walkEnd": 0.406032,
+    "uniform": 0.210731
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.00015,
+    "uniform": 0.000013
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.121172,
+    "walkEnd": 0.411023,
+    "uniform": 0.226753
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000507,
+    "uniform": 0.000053
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.136158,
+    "walkEnd": 0.413677,
+    "uniform": 0.239293
+   },
+   "men50": {
+    "walkStart": 0.000002,
+    "walkEnd": 0.001294,
+    "uniform": 0.000161
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.123022,
+    "walkEnd": 0.846225,
+    "uniform": 0.389404
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.019222,
+    "uniform": 0.00094
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.149713,
+    "walkEnd": 0.817433,
+    "uniform": 0.397923
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.032878,
+    "uniform": 0.001979
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.172356,
+    "walkEnd": 0.791675,
+    "uniform": 0.40415
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.048854,
+    "uniform": 0.00354
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.190892,
+    "walkEnd": 0.768452,
+    "uniform": 0.408182
+   },
+   "men50": {
+    "walkStart": 0.000004,
+    "walkEnd": 0.066095,
+    "uniform": 0.005662
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 24,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.205642,
+    "walkEnd": 0.747283,
+    "uniform": 0.410242
+   },
+   "men50": {
+    "walkStart": 0.000021,
+    "walkEnd": 0.083784,
+    "uniform": 0.008364
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 24,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.049658,
+    "walkEnd": 0.286279,
+    "uniform": 0.127264
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0,
+    "uniform": 0
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.069906,
+    "walkEnd": 0.306664,
+    "uniform": 0.15172
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000004,
+    "uniform": 0
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.089104,
+    "walkEnd": 0.322168,
+    "uniform": 0.172692
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000028,
+    "uniform": 0.000003
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.106191,
+    "walkEnd": 0.333582,
+    "uniform": 0.190005
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000124,
+    "uniform": 0.000014
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 24,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.120767,
+    "walkEnd": 0.341613,
+    "uniform": 0.20387
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.000391,
+    "uniform": 0.000054
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.09127,
+    "walkEnd": 0.436596,
+    "uniform": 0.21428
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000009,
+    "uniform": 0.000001
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.116482,
+    "walkEnd": 0.442512,
+    "uniform": 0.236964
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000071,
+    "uniform": 0.000006
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.138666,
+    "walkEnd": 0.446164,
+    "uniform": 0.255326
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000307,
+    "uniform": 0.000032
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.157348,
+    "walkEnd": 0.447805,
+    "uniform": 0.269703
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.000924,
+    "uniform": 0.000115
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.172586,
+    "walkEnd": 0.447712,
+    "uniform": 0.280591
+   },
+   "men50": {
+    "walkStart": 0.000008,
+    "walkEnd": 0.002157,
+    "uniform": 0.00032
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.169789,
+    "walkEnd": 0.815776,
+    "uniform": 0.426027
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.010813,
+    "uniform": 0.000652
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.196495,
+    "walkEnd": 0.787563,
+    "uniform": 0.431937
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.020592,
+    "uniform": 0.001536
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.218276,
+    "walkEnd": 0.762766,
+    "uniform": 0.435835
+   },
+   "men50": {
+    "walkStart": 0.000002,
+    "walkEnd": 0.033068,
+    "uniform": 0.002979
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.23553,
+    "walkEnd": 0.74064,
+    "uniform": 0.437824
+   },
+   "men50": {
+    "walkStart": 0.000014,
+    "walkEnd": 0.047415,
+    "uniform": 0.005066
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.248838,
+    "walkEnd": 0.720583,
+    "uniform": 0.438109
+   },
+   "men50": {
+    "walkStart": 0.00006,
+    "walkEnd": 0.062854,
+    "uniform": 0.007846
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 30,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.075776,
+    "walkEnd": 0.34305,
+    "uniform": 0.170733
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000001,
+    "uniform": 0
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.099644,
+    "walkEnd": 0.358478,
+    "uniform": 0.19536
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000013,
+    "uniform": 0.000001
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.121131,
+    "walkEnd": 0.369794,
+    "uniform": 0.215745
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000075,
+    "uniform": 0.000008
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.13954,
+    "walkEnd": 0.377682,
+    "uniform": 0.232073
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.000284,
+    "uniform": 0.000038
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 30,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.15477,
+    "walkEnd": 0.382737,
+    "uniform": 0.244769
+   },
+   "men50": {
+    "walkStart": 0.000004,
+    "walkEnd": 0.00079,
+    "uniform": 0.000127
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.123022,
+    "walkEnd": 0.472576,
+    "uniform": 0.255806
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.00002,
+    "uniform": 0.000002
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.149713,
+    "walkEnd": 0.474598,
+    "uniform": 0.276563
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000129,
+    "uniform": 0.000013
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.172356,
+    "walkEnd": 0.475171,
+    "uniform": 0.292935
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000503,
+    "uniform": 0.000061
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.190892,
+    "walkEnd": 0.474338,
+    "uniform": 0.305409
+   },
+   "men50": {
+    "walkStart": 0.000004,
+    "walkEnd": 0.001395,
+    "uniform": 0.000203
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.205642,
+    "walkEnd": 0.472224,
+    "uniform": 0.31454
+   },
+   "men50": {
+    "walkStart": 0.000021,
+    "walkEnd": 0.003065,
+    "uniform": 0.000528
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.213092,
+    "walkEnd": 0.794572,
+    "uniform": 0.455573
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.007319,
+    "uniform": 0.000527
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.238263,
+    "walkEnd": 0.767151,
+    "uniform": 0.458991
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.015005,
+    "uniform": 0.001338
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.258217,
+    "walkEnd": 0.743274,
+    "uniform": 0.460769
+   },
+   "men50": {
+    "walkStart": 0.000006,
+    "walkEnd": 0.025412,
+    "uniform": 0.002743
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.273614,
+    "walkEnd": 0.722075,
+    "uniform": 0.460963
+   },
+   "men50": {
+    "walkStart": 0.000035,
+    "walkEnd": 0.037915,
+    "uniform": 0.004861
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.285152,
+    "walkEnd": 0.702896,
+    "uniform": 0.459724
+   },
+   "men50": {
+    "walkStart": 0.000132,
+    "walkEnd": 0.05182,
+    "uniform": 0.007766
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 36,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.103915,
+    "walkEnd": 0.38715,
+    "uniform": 0.210738
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000003,
+    "uniform": 0
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.129896,
+    "walkEnd": 0.398244,
+    "uniform": 0.234298
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000029,
+    "uniform": 0.000003
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.152397,
+    "walkEnd": 0.406032,
+    "uniform": 0.253282
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.00015,
+    "uniform": 0.000019
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.171116,
+    "walkEnd": 0.411023,
+    "uniform": 0.268109
+   },
+   "men50": {
+    "walkStart": 0.000002,
+    "walkEnd": 0.000507,
+    "uniform": 0.000079
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 36,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.186226,
+    "walkEnd": 0.413677,
+    "uniform": 0.279327
+   },
+   "men50": {
+    "walkStart": 0.000012,
+    "walkEnd": 0.001294,
+    "uniform": 0.000238
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.152107,
+    "walkEnd": 0.520841,
+    "uniform": 0.297545
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000051,
+    "uniform": 0.000004
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.179049,
+    "walkEnd": 0.517586,
+    "uniform": 0.31544
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000277,
+    "uniform": 0.000029
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.201322,
+    "walkEnd": 0.513999,
+    "uniform": 0.329225
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.000943,
+    "uniform": 0.000123
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.219171,
+    "walkEnd": 0.509828,
+    "uniform": 0.339413
+   },
+   "men50": {
+    "walkStart": 0.000009,
+    "walkEnd": 0.002364,
+    "uniform": 0.00037
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.233097,
+    "walkEnd": 0.504995,
+    "uniform": 0.346547
+   },
+   "men50": {
+    "walkStart": 0.000041,
+    "walkEnd": 0.004805,
+    "uniform": 0.000888
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.254076,
+    "walkEnd": 0.815776,
+    "uniform": 0.498483
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.010813,
+    "uniform": 0.00087
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.27684,
+    "walkEnd": 0.787563,
+    "uniform": 0.497958
+   },
+   "men50": {
+    "walkStart": 0.000002,
+    "walkEnd": 0.020592,
+    "uniform": 0.002047
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.294466,
+    "walkEnd": 0.762766,
+    "uniform": 0.496464
+   },
+   "men50": {
+    "walkStart": 0.000015,
+    "walkEnd": 0.033068,
+    "uniform": 0.00397
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.307732,
+    "walkEnd": 0.74064,
+    "uniform": 0.493936
+   },
+   "men50": {
+    "walkStart": 0.000073,
+    "walkEnd": 0.047415,
+    "uniform": 0.006743
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.317365,
+    "walkEnd": 0.720583,
+    "uniform": 0.490418
+   },
+   "men50": {
+    "walkStart": 0.00025,
+    "walkEnd": 0.062854,
+    "uniform": 0.010418
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 40,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.111075,
+    "walkEnd": 0.364445,
+    "uniform": 0.209442
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000002,
+    "uniform": 0
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.137381,
+    "walkEnd": 0.377813,
+    "uniform": 0.233376
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000019,
+    "uniform": 0.000002
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.159978,
+    "walkEnd": 0.387441,
+    "uniform": 0.252622
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000106,
+    "uniform": 0.000015
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.178658,
+    "walkEnd": 0.393936,
+    "uniform": 0.267635
+   },
+   "men50": {
+    "walkStart": 0.000003,
+    "walkEnd": 0.000378,
+    "uniform": 0.000066
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 40,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.193654,
+    "walkEnd": 0.397834,
+    "uniform": 0.278987
+   },
+   "men50": {
+    "walkStart": 0.000015,
+    "walkEnd": 0.001009,
+    "uniform": 0.000209
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.213092,
+    "walkEnd": 0.599335,
+    "uniform": 0.375079
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000223,
+    "uniform": 0.000022
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.238263,
+    "walkEnd": 0.587683,
+    "uniform": 0.386464
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.000902,
+    "uniform": 0.000111
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.258217,
+    "walkEnd": 0.577434,
+    "uniform": 0.394707
+   },
+   "men50": {
+    "walkStart": 0.000006,
+    "walkEnd": 0.002487,
+    "uniform": 0.000373
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.273614,
+    "walkEnd": 0.567892,
+    "uniform": 0.4002
+   },
+   "men50": {
+    "walkStart": 0.000035,
+    "walkEnd": 0.005335,
+    "uniform": 0.000958
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.285152,
+    "walkEnd": 0.558667,
+    "uniform": 0.403347
+   },
+   "men50": {
+    "walkStart": 0.000132,
+    "walkEnd": 0.009627,
+    "uniform": 0.002028
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.332832,
+    "walkEnd": 0.846225,
+    "uniform": 0.570702
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.019222,
+    "uniform": 0.00188
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.34921,
+    "walkEnd": 0.817433,
+    "uniform": 0.563328
+   },
+   "men50": {
+    "walkStart": 0.00001,
+    "walkEnd": 0.032878,
+    "uniform": 0.003957
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.361314,
+    "walkEnd": 0.791675,
+    "uniform": 0.556208
+   },
+   "men50": {
+    "walkStart": 0.000063,
+    "walkEnd": 0.048854,
+    "uniform": 0.007068
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.369856,
+    "walkEnd": 0.768452,
+    "uniform": 0.549029
+   },
+   "men50": {
+    "walkStart": 0.000246,
+    "walkEnd": 0.066095,
+    "uniform": 0.01127
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 48,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.375458,
+    "walkEnd": 0.747283,
+    "uniform": 0.541636
+   },
+   "men50": {
+    "walkStart": 0.000701,
+    "walkEnd": 0.083784,
+    "uniform": 0.016552
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 48,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.160654,
+    "walkEnd": 0.449807,
+    "uniform": 0.278886
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000012,
+    "uniform": 0.000001
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.187515,
+    "walkEnd": 0.454302,
+    "uniform": 0.298722
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000088,
+    "uniform": 0.000012
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.209572,
+    "walkEnd": 0.456828,
+    "uniform": 0.314064
+   },
+   "men50": {
+    "walkStart": 0.000002,
+    "walkEnd": 0.000369,
+    "uniform": 0.00006
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.227148,
+    "walkEnd": 0.457563,
+    "uniform": 0.325516
+   },
+   "men50": {
+    "walkStart": 0.000011,
+    "walkEnd": 0.001077,
+    "uniform": 0.00021
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 48,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.240784,
+    "walkEnd": 0.456729,
+    "uniform": 0.333687
+   },
+   "men50": {
+    "walkStart": 0.00005,
+    "walkEnd": 0.002459,
+    "uniform": 0.000563
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.269651,
+    "walkEnd": 0.615752,
+    "uniform": 0.42194
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000301,
+    "uniform": 0.000037
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.29131,
+    "walkEnd": 0.602419,
+    "uniform": 0.428979
+   },
+   "men50": {
+    "walkStart": 0.000003,
+    "walkEnd": 0.001146,
+    "uniform": 0.000174
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.307938,
+    "walkEnd": 0.590818,
+    "uniform": 0.433626
+   },
+   "men50": {
+    "walkStart": 0.00002,
+    "walkEnd": 0.003029,
+    "uniform": 0.000561
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.320325,
+    "walkEnd": 0.580176,
+    "uniform": 0.43613
+   },
+   "men50": {
+    "walkStart": 0.000095,
+    "walkEnd": 0.006296,
+    "uniform": 0.001388
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.329193,
+    "walkEnd": 0.570045,
+    "uniform": 0.436779
+   },
+   "men50": {
+    "walkStart": 0.000312,
+    "walkEnd": 0.011092,
+    "uniform": 0.002845
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.38715,
+    "walkEnd": 0.815776,
+    "uniform": 0.589847
+   },
+   "men50": {
+    "walkStart": 0.000003,
+    "walkEnd": 0.010813,
+    "uniform": 0.001304
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.398244,
+    "walkEnd": 0.787563,
+    "uniform": 0.580196
+   },
+   "men50": {
+    "walkStart": 0.000029,
+    "walkEnd": 0.020592,
+    "uniform": 0.003066
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.406032,
+    "walkEnd": 0.762766,
+    "uniform": 0.571315
+   },
+   "men50": {
+    "walkStart": 0.00015,
+    "walkEnd": 0.033068,
+    "uniform": 0.005926
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.411023,
+    "walkEnd": 0.74064,
+    "uniform": 0.562745
+   },
+   "men50": {
+    "walkStart": 0.000507,
+    "walkEnd": 0.047415,
+    "uniform": 0.010005
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.413677,
+    "walkEnd": 0.720583,
+    "uniform": 0.554232
+   },
+   "men50": {
+    "walkStart": 0.001294,
+    "walkEnd": 0.062854,
+    "uniform": 0.015315
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 60,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.213092,
+    "walkEnd": 0.491454,
+    "uniform": 0.332785
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000029,
+    "uniform": 0.000004
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.238263,
+    "walkEnd": 0.491414,
+    "uniform": 0.34846
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.000175,
+    "uniform": 0.000028
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.258217,
+    "walkEnd": 0.490361,
+    "uniform": 0.360161
+   },
+   "men50": {
+    "walkStart": 0.000006,
+    "walkEnd": 0.000646,
+    "uniform": 0.000127
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.273614,
+    "walkEnd": 0.488222,
+    "uniform": 0.36847
+   },
+   "men50": {
+    "walkStart": 0.000035,
+    "walkEnd": 0.00172,
+    "uniform": 0.000402
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 60,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.285152,
+    "walkEnd": 0.485045,
+    "uniform": 0.373941
+   },
+   "men50": {
+    "walkStart": 0.000132,
+    "walkEnd": 0.003663,
+    "uniform": 0.000998
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.350039,
+    "walkEnd": 0.682918,
+    "uniform": 0.503214
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.000999,
+    "uniform": 0.000143
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.364803,
+    "walkEnd": 0.663187,
+    "uniform": 0.501939
+   },
+   "men50": {
+    "walkStart": 0.000015,
+    "walkEnd": 0.003005,
+    "uniform": 0.000537
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.375573,
+    "walkEnd": 0.646327,
+    "uniform": 0.499901
+   },
+   "men50": {
+    "walkStart": 0.000084,
+    "walkEnd": 0.006709,
+    "uniform": 0.00145
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.383009,
+    "walkEnd": 0.631339,
+    "uniform": 0.496966
+   },
+   "men50": {
+    "walkStart": 0.000312,
+    "walkEnd": 0.012297,
+    "uniform": 0.003133
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.387688,
+    "walkEnd": 0.617587,
+    "uniform": 0.493134
+   },
+   "men50": {
+    "walkStart": 0.000857,
+    "walkEnd": 0.019679,
+    "uniform": 0.005781
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.472576,
+    "walkEnd": 0.846225,
+    "uniform": 0.656599
+   },
+   "men50": {
+    "walkStart": 0.00002,
+    "walkEnd": 0.019222,
+    "uniform": 0.002816
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.474598,
+    "walkEnd": 0.817433,
+    "uniform": 0.640643
+   },
+   "men50": {
+    "walkStart": 0.000129,
+    "walkEnd": 0.032878,
+    "uniform": 0.005913
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.475171,
+    "walkEnd": 0.791675,
+    "uniform": 0.626582
+   },
+   "men50": {
+    "walkStart": 0.000503,
+    "walkEnd": 0.048854,
+    "uniform": 0.010498
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.474338,
+    "walkEnd": 0.768452,
+    "uniform": 0.613729
+   },
+   "men50": {
+    "walkStart": 0.001395,
+    "walkEnd": 0.066095,
+    "uniform": 0.016579
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 72,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.472224,
+    "walkEnd": 0.747283,
+    "uniform": 0.601645
+   },
+   "men50": {
+    "walkStart": 0.003065,
+    "walkEnd": 0.083784,
+    "uniform": 0.024036
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 72,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.259155,
+    "walkEnd": 0.520841,
+    "uniform": 0.375497
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000051,
+    "uniform": 0.000008
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.281568,
+    "walkEnd": 0.517586,
+    "uniform": 0.387331
+   },
+   "men50": {
+    "walkStart": 0.000002,
+    "walkEnd": 0.000277,
+    "uniform": 0.000052
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.298875,
+    "walkEnd": 0.513999,
+    "uniform": 0.395822
+   },
+   "men50": {
+    "walkStart": 0.000016,
+    "walkEnd": 0.000943,
+    "uniform": 0.000216
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.311858,
+    "walkEnd": 0.509828,
+    "uniform": 0.401448
+   },
+   "men50": {
+    "walkStart": 0.00008,
+    "walkEnd": 0.002364,
+    "uniform": 0.000641
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 72,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.321244,
+    "walkEnd": 0.504995,
+    "uniform": 0.404664
+   },
+   "men50": {
+    "walkStart": 0.000269,
+    "walkEnd": 0.004805,
+    "uniform": 0.001503
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.421914,
+    "walkEnd": 0.7314,
+    "uniform": 0.568969
+   },
+   "men50": {
+    "walkStart": 0.000007,
+    "walkEnd": 0.002356,
+    "uniform": 0.000392
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.429394,
+    "walkEnd": 0.707744,
+    "uniform": 0.560879
+   },
+   "men50": {
+    "walkStart": 0.000055,
+    "walkEnd": 0.006002,
+    "uniform": 0.001236
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.434288,
+    "walkEnd": 0.687486,
+    "uniform": 0.553383
+   },
+   "men50": {
+    "walkStart": 0.00025,
+    "walkEnd": 0.011885,
+    "uniform": 0.002938
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.436932,
+    "walkEnd": 0.66959,
+    "uniform": 0.546018
+   },
+   "men50": {
+    "walkStart": 0.000777,
+    "walkEnd": 0.019925,
+    "uniform": 0.005756
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.437659,
+    "walkEnd": 0.653358,
+    "uniform": 0.538547
+   },
+   "men50": {
+    "walkStart": 0.001861,
+    "walkEnd": 0.029781,
+    "uniform": 0.009827
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.542578,
+    "walkEnd": 0.866741,
+    "uniform": 0.706505
+   },
+   "men50": {
+    "walkStart": 0.000078,
+    "walkEnd": 0.028717,
+    "uniform": 0.004967
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.536957,
+    "walkEnd": 0.838017,
+    "uniform": 0.686247
+   },
+   "men50": {
+    "walkStart": 0.000387,
+    "walkEnd": 0.04562,
+    "uniform": 0.009622
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.531504,
+    "walkEnd": 0.811921,
+    "uniform": 0.668558
+   },
+   "men50": {
+    "walkStart": 0.001241,
+    "walkEnd": 0.064255,
+    "uniform": 0.016069
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 84,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.525833,
+    "walkEnd": 0.788162,
+    "uniform": 0.652648
+   },
+   "men50": {
+    "walkStart": 0.002975,
+    "walkEnd": 0.083514,
+    "uniform": 0.024167
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 84,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.519777,
+    "walkEnd": 0.766378,
+    "uniform": 0.637981
+   },
+   "men50": {
+    "walkStart": 0.005846,
+    "walkEnd": 0.102637,
+    "uniform": 0.033655
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 84,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.298833,
+    "walkEnd": 0.542578,
+    "uniform": 0.40975
+   },
+   "men50": {
+    "walkStart": 0,
+    "walkEnd": 0.000078,
+    "uniform": 0.000014
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.318197,
+    "walkEnd": 0.536957,
+    "uniform": 0.418246
+   },
+   "men50": {
+    "walkStart": 0.000005,
+    "walkEnd": 0.000387,
+    "uniform": 0.000084
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.332818,
+    "walkEnd": 0.531504,
+    "uniform": 0.424014
+   },
+   "men50": {
+    "walkStart": 0.000035,
+    "walkEnd": 0.001241,
+    "uniform": 0.000324
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.343478,
+    "walkEnd": 0.525833,
+    "uniform": 0.427402
+   },
+   "men50": {
+    "walkStart": 0.00015,
+    "walkEnd": 0.002975,
+    "uniform": 0.000911
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 84,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.350865,
+    "walkEnd": 0.519777,
+    "uniform": 0.42876
+   },
+   "men50": {
+    "walkStart": 0.00046,
+    "walkEnd": 0.005846,
+    "uniform": 0.002048
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.449807,
+    "walkEnd": 0.725359,
+    "uniform": 0.582031
+   },
+   "men50": {
+    "walkStart": 0.000012,
+    "walkEnd": 0.002117,
+    "uniform": 0.000401
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.454302,
+    "walkEnd": 0.702151,
+    "uniform": 0.572528
+   },
+   "men50": {
+    "walkStart": 0.000088,
+    "walkEnd": 0.005505,
+    "uniform": 0.001287
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.456828,
+    "walkEnd": 0.682292,
+    "uniform": 0.563914
+   },
+   "men50": {
+    "walkStart": 0.000369,
+    "walkEnd": 0.011065,
+    "uniform": 0.003086
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.457563,
+    "walkEnd": 0.664745,
+    "uniform": 0.555651
+   },
+   "men50": {
+    "walkStart": 0.001077,
+    "walkEnd": 0.018757,
+    "uniform": 0.006071
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.456729,
+    "walkEnd": 0.648813,
+    "uniform": 0.547446
+   },
+   "men50": {
+    "walkStart": 0.002459,
+    "walkEnd": 0.028274,
+    "uniform": 0.010376
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.559263,
+    "walkEnd": 0.846225,
+    "uniform": 0.703781
+   },
+   "men50": {
+    "walkStart": 0.000107,
+    "walkEnd": 0.019222,
+    "uniform": 0.003738
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.551842,
+    "walkEnd": 0.817433,
+    "uniform": 0.683379
+   },
+   "men50": {
+    "walkStart": 0.000498,
+    "walkEnd": 0.032878,
+    "uniform": 0.007793
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.544964,
+    "walkEnd": 0.791675,
+    "uniform": 0.665659
+   },
+   "men50": {
+    "walkStart": 0.001526,
+    "walkEnd": 0.048854,
+    "uniform": 0.013691
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.538147,
+    "walkEnd": 0.768452,
+    "uniform": 0.649778
+   },
+   "men50": {
+    "walkStart": 0.00354,
+    "walkEnd": 0.066095,
+    "uniform": 0.02134
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 96,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.531154,
+    "walkEnd": 0.747283,
+    "uniform": 0.635169
+   },
+   "men50": {
+    "walkStart": 0.006782,
+    "walkEnd": 0.083784,
+    "uniform": 0.030493
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 96,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.332832,
+    "walkEnd": 0.559263,
+    "uniform": 0.437624
+   },
+   "men50": {
+    "walkStart": 0.000001,
+    "walkEnd": 0.000107,
+    "uniform": 0.000021
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.34921,
+    "walkEnd": 0.551842,
+    "uniform": 0.443276
+   },
+   "men50": {
+    "walkStart": 0.00001,
+    "walkEnd": 0.000498,
+    "uniform": 0.000121
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.361314,
+    "walkEnd": 0.544964,
+    "uniform": 0.446756
+   },
+   "men50": {
+    "walkStart": 0.000063,
+    "walkEnd": 0.001526,
+    "uniform": 0.000445
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.369856,
+    "walkEnd": 0.538147,
+    "uniform": 0.44828
+   },
+   "men50": {
+    "walkStart": 0.000246,
+    "walkEnd": 0.00354,
+    "uniform": 0.001201
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 96,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.375458,
+    "walkEnd": 0.531154,
+    "uniform": 0.448103
+   },
+   "men50": {
+    "walkStart": 0.000701,
+    "walkEnd": 0.006782,
+    "uniform": 0.00261
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.50436,
+    "walkEnd": 0.758066,
+    "uniform": 0.628337
+   },
+   "men50": {
+    "walkStart": 0.000037,
+    "walkEnd": 0.003788,
+    "uniform": 0.000805
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.502907,
+    "walkEnd": 0.7326,
+    "uniform": 0.614206
+   },
+   "men50": {
+    "walkStart": 0.000214,
+    "walkEnd": 0.008806,
+    "uniform": 0.00229
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.500741,
+    "walkEnd": 0.710679,
+    "uniform": 0.601847
+   },
+   "men50": {
+    "walkStart": 0.000764,
+    "walkEnd": 0.016327,
+    "uniform": 0.005027
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.49771,
+    "walkEnd": 0.691307,
+    "uniform": 0.590521
+   },
+   "men50": {
+    "walkStart": 0.00198,
+    "walkEnd": 0.026062,
+    "uniform": 0.009236
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.493805,
+    "walkEnd": 0.673781,
+    "uniform": 0.579784
+   },
+   "men50": {
+    "walkStart": 0.004131,
+    "walkEnd": 0.037516,
+    "uniform": 0.014953
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.608432,
+    "walkEnd": 0.862281,
+    "uniform": 0.738127
+   },
+   "men50": {
+    "walkStart": 0.000264,
+    "walkEnd": 0.026287,
+    "uniform": 0.005784
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.595843,
+    "walkEnd": 0.833506,
+    "uniform": 0.715083
+   },
+   "men50": {
+    "walkStart": 0.00103,
+    "walkEnd": 0.042442,
+    "uniform": 0.011299
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.584843,
+    "walkEnd": 0.807459,
+    "uniform": 0.695052
+   },
+   "men50": {
+    "walkStart": 0.002775,
+    "walkEnd": 0.060484,
+    "uniform": 0.018883
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 108,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.57469,
+    "walkEnd": 0.7838,
+    "uniform": 0.677176
+   },
+   "men50": {
+    "walkStart": 0.005848,
+    "walkEnd": 0.079307,
+    "uniform": 0.028284
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 108,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.564962,
+    "walkEnd": 0.762138,
+    "uniform": 0.660851
+   },
+   "men50": {
+    "walkStart": 0.010414,
+    "walkEnd": 0.098132,
+    "uniform": 0.039127
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 108,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.362004,
+    "walkEnd": 0.572452,
+    "uniform": 0.460637
+   },
+   "men50": {
+    "walkStart": 0.000002,
+    "walkEnd": 0.000136,
+    "uniform": 0.00003
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.375611,
+    "walkEnd": 0.563622,
+    "uniform": 0.463878
+   },
+   "men50": {
+    "walkStart": 0.000018,
+    "walkEnd": 0.000607,
+    "uniform": 0.000164
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.385434,
+    "walkEnd": 0.555625,
+    "uniform": 0.465432
+   },
+   "men50": {
+    "walkStart": 0.000102,
+    "walkEnd": 0.001795,
+    "uniform": 0.000575
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.39209,
+    "walkEnd": 0.547906,
+    "uniform": 0.465398
+   },
+   "men50": {
+    "walkStart": 0.000366,
+    "walkEnd": 0.004056,
+    "uniform": 0.0015
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 108,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.39612,
+    "walkEnd": 0.540176,
+    "uniform": 0.463942
+   },
+   "men50": {
+    "walkStart": 0.000982,
+    "walkEnd": 0.007617,
+    "uniform": 0.003173
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "usual",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.520841,
+    "walkEnd": 0.750637,
+    "uniform": 0.633525
+   },
+   "men50": {
+    "walkStart": 0.000051,
+    "walkEnd": 0.003317,
+    "uniform": 0.000779
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "usual",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.517586,
+    "walkEnd": 0.725645,
+    "uniform": 0.618811
+   },
+   "men50": {
+    "walkStart": 0.000277,
+    "walkEnd": 0.007911,
+    "uniform": 0.00226
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "usual",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.513999,
+    "walkEnd": 0.70417,
+    "uniform": 0.605995
+   },
+   "men50": {
+    "walkStart": 0.000943,
+    "walkEnd": 0.014939,
+    "uniform": 0.005022
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "usual",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.509828,
+    "walkEnd": 0.685199,
+    "uniform": 0.594305
+   },
+   "men50": {
+    "walkStart": 0.002364,
+    "walkEnd": 0.024175,
+    "uniform": 0.009294
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "usual",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.504995,
+    "walkEnd": 0.668027,
+    "uniform": 0.583273
+   },
+   "men50": {
+    "walkStart": 0.004805,
+    "walkEnd": 0.035167,
+    "uniform": 0.015108
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "tight",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.615752,
+    "walkEnd": 0.846225,
+    "uniform": 0.732908
+   },
+   "men50": {
+    "walkStart": 0.000301,
+    "walkEnd": 0.019222,
+    "uniform": 0.004626
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "tight",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.602419,
+    "walkEnd": 0.817433,
+    "uniform": 0.71
+   },
+   "men50": {
+    "walkStart": 0.001146,
+    "walkEnd": 0.032878,
+    "uniform": 0.009547
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "tight",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.590818,
+    "walkEnd": 0.791675,
+    "uniform": 0.690159
+   },
+   "men50": {
+    "walkStart": 0.003029,
+    "walkEnd": 0.048854,
+    "uniform": 0.016566
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "tight",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.580176,
+    "walkEnd": 0.768452,
+    "uniform": 0.672488
+   },
+   "men50": {
+    "walkStart": 0.006296,
+    "walkEnd": 0.066095,
+    "uniform": 0.025479
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 120,
+   "signal": "tight",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.570045,
+    "walkEnd": 0.747283,
+    "uniform": 0.656365
+   },
+   "men50": {
+    "walkStart": 0.011092,
+    "walkEnd": 0.083784,
+    "uniform": 0.035928
+   },
+   "olderLate": true,
+   "adultFine": false
+  },
+  {
+   "widthFt": 120,
+   "signal": "slower",
+   "sdScale": 0.8,
+   "women65": {
+    "walkStart": 0.38715,
+    "walkEnd": 0.583128,
+    "uniform": 0.479898
+   },
+   "men50": {
+    "walkStart": 0.000003,
+    "walkEnd": 0.000166,
+    "uniform": 0.00004
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "slower",
+   "sdScale": 0.9,
+   "women65": {
+    "walkStart": 0.398244,
+    "walkEnd": 0.573168,
+    "uniform": 0.481087
+   },
+   "men50": {
+    "walkStart": 0.000029,
+    "walkEnd": 0.000711,
+    "uniform": 0.000209
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "slower",
+   "sdScale": 1,
+   "women65": {
+    "walkStart": 0.406032,
+    "walkEnd": 0.564272,
+    "uniform": 0.481012
+   },
+   "men50": {
+    "walkStart": 0.00015,
+    "walkEnd": 0.002044,
+    "uniform": 0.000711
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "slower",
+   "sdScale": 1.1,
+   "women65": {
+    "walkStart": 0.411023,
+    "walkEnd": 0.555827,
+    "uniform": 0.479662
+   },
+   "men50": {
+    "walkStart": 0.000507,
+    "walkEnd": 0.004524,
+    "uniform": 0.001802
+   },
+   "olderLate": true,
+   "adultFine": true
+  },
+  {
+   "widthFt": 120,
+   "signal": "slower",
+   "sdScale": 1.2,
+   "women65": {
+    "walkStart": 0.413677,
+    "walkEnd": 0.547501,
+    "uniform": 0.47713
+   },
+   "men50": {
+    "walkStart": 0.001294,
+    "walkEnd": 0.008363,
+    "uniform": 0.003726
+   },
+   "olderLate": true,
+   "adultFine": true
+  }
+ ]
+}

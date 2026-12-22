@@ -1,0 +1,22 @@
+<section class="wrap st-sec" id="numbers" aria-labelledby="numT">
+  <div class="st-head">
+    <h2 id="numT">Wide streets leave more people behind.</h2>
+    <p class="st-lead" id="numSay" aria-live="polite">A wider street gets a longer countdown, and still more people are late.</p>
+  </div>
+  <div class="st-chart" id="numChart">
+    <fieldset class="st-when">
+      <legend>Step off</legend>
+      <label><input type="radio" name="numWhen" value="walkStart"><span>as WALK lights</span></label>
+      <label><input type="radio" name="numWhen" value="walkEnd" checked><span>as WALK ends</span></label>
+    </fieldset>
+    <div class="st-plot" id="numPlot">
+      <canvas id="numCanvas" aria-hidden="true"></canvas>
+      <div class="st-hit" id="numHit" role="slider" tabindex="0" aria-label="Street width in feet" aria-valuemin="24" aria-valuemax="120" aria-valuenow="96"></div>
+    </div>
+    <p class="st-from" id="numFrom">Estimate from published walking speeds.</p>
+    <details class="st-details">
+      <summary>All the numbers</summary>
+      <div class="st-scroll" id="numTable" tabindex="0" role="region" aria-label="Late share by street width"></div>
+    </details>
+  </div>
+</section>
