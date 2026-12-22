@@ -2,7 +2,7 @@
 
 Ambler shows who is still on the road when a crosswalk signal runs out of time, and drafts a letter asking the city to check it.
 
-**Site:** https://praywallah.github.io/ambler/ · **Review it in 5 minutes:** [JUDGES.md](JUDGES.md) · **Every number:** [CLAIMS.md](CLAIMS.md)
+**Site:** https://praywallah.github.io/ambler/ · **Video (1:56):** https://youtu.be/BIYoFG6gEpw · **Review it in 5 minutes:** [JUDGES.md](JUDGES.md) · **Every number:** [CLAIMS.md](CLAIMS.md)
 
 ## Try it in 30 seconds
 
